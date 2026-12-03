@@ -1,0 +1,474 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="robots" content="noindex, nofollow, noarchive" />
+  <meta name="referrer" content="no-referrer" />
+  <meta name="theme-color" content="#fce8ec" />
+  <title>Prescription</title>
+  <link rel="icon" type="image/jpeg" href="/images/dr-sanchari-pal.jpg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=DM+Serif+Display&display=swap" rel="stylesheet" />
+  <style>
+    :root { --bg:#fff6f7; --tint:#fce8ec; --ink:#33202a; --muted:#76606a; --brand:#a8405f; --brand-dark:#8c3350; --card:#fff; --line:#f3d4dc; }
+    * { box-sizing: border-box; }
+    body { margin:0; background:var(--bg); color:var(--ink); font:16px/1.5 "DM Sans", system-ui, -apple-system, sans-serif; }
+    main { max-width:640px; margin:0 auto; padding:20px 14px 48px; }
+    h1, h2 { font-family:"DM Serif Display", Georgia, serif; font-weight:400; line-height:1.2; margin:0; }
+    h1 { font-size:1.9rem; }
+    h2 { font-size:1.25rem; margin-bottom:6px; }
+    .top { display:flex; justify-content:space-between; align-items:center; gap:12px; margin-bottom:14px; }
+    .card, details { background:var(--card); border:1px solid var(--line); border-radius:16px; padding:16px; margin-bottom:14px; }
+    summary { cursor:pointer; font-family:"DM Serif Display", Georgia, serif; font-size:1.25rem; }
+    .sub { color:var(--muted); font-size:.85rem; margin:4px 0 0; }
+    label, legend { display:block; font-weight:500; font-size:.9rem; margin:12px 0 4px; }
+    input[type=text], input[type=number], input[type=tel], input[type=email], textarea {
+      width:100%; font:inherit; font-size:16px; color:inherit; background:#fff; border:1px solid #dcb8c3; border-radius:10px; padding:11px 12px; }
+    textarea { min-height:120px; resize:vertical; }
+    input:focus, textarea:focus, button:focus-visible, .chips input:focus-visible + span { outline:2px solid var(--brand); outline-offset:1px; }
+    fieldset { border:0; padding:0; margin:0; min-width:0; }
+    legend { padding:0; }
+    .chips { display:flex; gap:8px; }
+    .chips label { flex:1; margin:0; position:relative; }
+    .chips input { position:absolute; opacity:0; pointer-events:none; }
+    .chips span { display:flex; align-items:center; justify-content:center; min-height:44px; padding:6px 8px; text-align:center; border:1px solid #dcb8c3; border-radius:10px; font-size:.9rem; font-weight:400; cursor:pointer; }
+    .chips input:checked + span { background:var(--brand); border-color:var(--brand); color:#fff; font-weight:500; }
+    .slot { margin-top:8px; }
+    .slot > div:first-child { font-size:.85rem; color:var(--muted); margin-bottom:4px; }
+    .slot .chips { display:grid; grid-template-columns:.6fr 1fr 1fr; gap:6px; }
+    .slot .chips span { height:100%; line-height:1.25; }
+    #gender { margin-top:4px; }
+    .two { display:grid; grid-template-columns:1fr 1fr; gap:10px; }
+    .med { border:1px solid var(--line); border-radius:14px; padding:12px; margin-top:12px; background:var(--bg); }
+    .med-head { display:flex; justify-content:space-between; align-items:center; }
+    .med-head strong { color:var(--brand-dark); }
+    button { font:inherit; font-weight:700; cursor:pointer; border-radius:999px; border:1px solid var(--brand); background:var(--brand); color:#fff; padding:12px 18px; min-height:46px; }
+    button.ghost { background:transparent; color:var(--brand); }
+    button.small { padding:6px 12px; min-height:36px; font-size:.85rem; }
+    button.wide { width:100%; margin-top:12px; }
+    button:disabled { opacity:.6; cursor:wait; }
+    #error { color:#a30022; font-weight:500; margin:8px 0; }
+    #result img { width:100%; border:1px solid var(--line); border-radius:8px; display:block; margin-top:10px; }
+    .actions { display:flex; gap:10px; margin-top:4px; }
+    .actions button { flex:1; }
+    [hidden] { display:none !important; }
+  </style>
+</head>
+<body>
+<main>
+  <div class="top">
+    <h1>Prescription</h1>
+    <button type="button" class="ghost small" id="new-patient">New patient</button>
+  </div>
+
+  <form id="form" novalidate autocomplete="off">
+    <details id="doctor">
+      <summary>Letterhead (doctor details)</summary>
+      <p class="sub">Changes are saved only on this phone or computer.</p>
+      <label for="d-name">Doctor name</label>
+      <input type="text" id="d-name" data-doctor="name" value="Dr. Sanchari Pal" />
+      <label for="d-qual">Qualifications</label>
+      <input type="text" id="d-qual" data-doctor="qual" value="MBBS, MS (OBGY), DNB" />
+      <label for="d-reg">MMC Reg No</label>
+      <input type="text" id="d-reg" data-doctor="reg" value="2022/09/8222" />
+    </details>
+
+    <section class="card">
+      <h2>Patient</h2>
+      <label for="p-name">Name</label>
+      <input type="text" id="p-name" autocapitalize="words" />
+      <label for="p-age">Age</label>
+      <input type="text" id="p-age" inputmode="numeric" />
+      <fieldset id="gender">
+        <legend>Gender</legend>
+        <div class="chips">
+          <label><input type="radio" name="gender" value="Female" /><span>Female</span></label>
+          <label><input type="radio" name="gender" value="Male" /><span>Male</span></label>
+          <label><input type="radio" name="gender" value="Other" /><span>Other</span></label>
+        </div>
+      </fieldset>
+    </section>
+
+    <section class="card">
+      <h2>Medicines</h2>
+      <div id="meds"></div>
+      <button type="button" class="ghost wide" id="add-med">+ Add medicine</button>
+    </section>
+
+    <section class="card">
+      <h2><label for="note" style="font:inherit;margin:0">Note</label></h2>
+      <textarea id="note" placeholder="Advice, tests, follow-up date…"></textarea>
+    </section>
+
+    <section class="card">
+      <fieldset>
+        <legend style="margin-top:0">Download as</legend>
+        <div class="chips">
+          <label><input type="radio" name="format" value="pdf" checked /><span>PDF</span></label>
+          <label><input type="radio" name="format" value="jpeg" /><span>JPEG</span></label>
+        </div>
+      </fieldset>
+      <p id="error" role="alert" hidden></p>
+      <button type="submit" class="wide" id="submit">Submit</button>
+    </section>
+  </form>
+
+  <section class="card" id="result" hidden>
+    <h2>Ready</h2>
+    <p class="sub">Check the preview before sending it to the patient.</p>
+    <div class="actions">
+      <button type="button" id="download">Download</button>
+      <button type="button" class="ghost" id="share" hidden>Share</button>
+    </div>
+    <div id="preview"></div>
+  </section>
+</main>
+
+<template id="med-template">
+  <div class="med">
+    <div class="med-head">
+      <strong class="med-title"></strong>
+      <button type="button" class="ghost small remove">Remove</button>
+    </div>
+    <label>Medicine name <input type="text" class="m-name" /></label>
+    <div class="two">
+      <label>Dosage (mg) <input type="number" class="m-mg" inputmode="decimal" min="0" step="any" /></label>
+      <label>How many days <input type="text" class="m-days" /></label>
+    </div>
+    <fieldset>
+      <legend>When to take</legend>
+      <div class="slots"></div>
+    </fieldset>
+  </div>
+</template>
+
+<script>
+(function () {
+  "use strict";
+  const $ = (s, el = document) => el.querySelector(s);
+  const $$ = (s, el = document) => Array.from(el.querySelectorAll(s));
+  const SLOTS = [["Morning", "breakfast"], ["Afternoon", "lunch"], ["Evening", "dinner"]];
+  const form = $("#form"), meds = $("#meds"), errorBox = $("#error"), result = $("#result");
+  let uid = 0, output = null, previewUrls = [], version = 0;
+
+  /* ---------- Doctor details: remembered on this device only ---------- */
+  const KEY = "rx-doctor";
+  try {
+    const saved = JSON.parse(localStorage.getItem(KEY) || "{}");
+    $$("[data-doctor]").forEach((i) => { if (saved[i.dataset.doctor]) i.value = saved[i.dataset.doctor]; });
+  } catch (e) {}
+  $$("[data-doctor]").forEach((i) => i.addEventListener("input", () => {
+    const data = {};
+    $$("[data-doctor]").forEach((x) => (data[x.dataset.doctor] = x.value));
+    try { localStorage.setItem(KEY, JSON.stringify(data)); } catch (e) {}
+  }));
+
+  /* ---------- Medicine rows ---------- */
+  function addMed() {
+    const node = $("#med-template").content.firstElementChild.cloneNode(true);
+    const id = ++uid;
+    SLOTS.forEach(([slot, meal]) => {
+      const row = document.createElement("div");
+      row.className = "slot";
+      row.dataset.slot = slot;
+      row.dataset.meal = meal;
+      row.innerHTML = "<div>" + slot + '</div><div class="chips" role="radiogroup" aria-label="' + slot + '">' +
+        [["", "No"], ["Before", "Before " + meal], ["After", "After " + meal]].map(([v, t]) =>
+          '<label><input type="radio" name="s' + id + slot + '" value="' + v + '"' + (v ? "" : " checked") + "><span>" + t + "</span></label>"
+        ).join("") + "</div>";
+      $(".slots", node).appendChild(row);
+    });
+    $(".remove", node).addEventListener("click", () => { node.remove(); renumber(); invalidate(); });
+    meds.appendChild(node);
+    renumber();
+  }
+  function renumber() {
+    $$(".med", meds).forEach((m, i, all) => {
+      $(".med-title", m).textContent = "Medicine " + (i + 1);
+      $(".remove", m).hidden = all.length === 1;
+    });
+  }
+  $("#add-med").addEventListener("click", () => { addMed(); invalidate(); });
+
+  // Any edit makes an earlier file out of date, so hide it.
+  function invalidate() {
+    version++;
+    output = null;
+    result.hidden = true;
+    errorBox.hidden = true;
+    previewUrls.forEach((u) => URL.revokeObjectURL(u));
+    previewUrls = [];
+    $("#preview").textContent = "";
+  }
+  form.addEventListener("input", invalidate);
+  form.addEventListener("change", invalidate);
+
+  $("#new-patient").addEventListener("click", () => {
+    if (!confirm("Clear this patient's details?")) return;
+    ["#p-name", "#p-age", "#note"].forEach((s) => ($(s).value = ""));
+    $$("input[name=gender]").forEach((r) => (r.checked = false));
+    meds.textContent = "";
+    addMed();
+    invalidate();
+    window.scrollTo(0, 0);
+  });
+
+  /* ---------- Read and check the form ---------- */
+  function fail(message, el) {
+    const d = el && el.closest("details");
+    if (d) d.open = true;
+    errorBox.textContent = message;
+    errorBox.hidden = false;
+    if (el) { el.scrollIntoView({ block: "center", behavior: "smooth" }); el.focus({ preventScroll: true }); }
+    return null;
+  }
+  function read() {
+    const doctor = {};
+    for (const [k, label] of [["name", "doctor name"], ["reg", "MMC registration number"]]) {
+      const el = $('[data-doctor="' + k + '"]');
+      if (!el.value.trim()) return fail("Please enter the " + label + ".", el);
+      doctor[k] = el.value.trim();
+    }
+    doctor.qual = $("#d-qual").value.trim();
+    const name = $("#p-name").value.trim(), age = $("#p-age").value.trim();
+    const gender = $("input[name=gender]:checked");
+    if (!name) return fail("Please enter the patient's name.", $("#p-name"));
+    if (!age) return fail("Please enter the patient's age.", $("#p-age"));
+    if (!gender) return fail("Please select the patient's gender.", $("input[name=gender]"));
+    const list = [];
+    for (const [i, m] of $$(".med", meds).entries()) {
+      const n = "medicine " + (i + 1);
+      const med = { name: $(".m-name", m).value.trim(), mg: $(".m-mg", m).value.trim(), days: $(".m-days", m).value.trim() };
+      if (!med.name) return fail("Please enter the name of " + n + ".", $(".m-name", m));
+      // A number field reports "" for text it cannot parse; never drop a dose silently.
+      if ($(".m-mg", m).validity.badInput || Number(med.mg) < 0) return fail("Please check the dosage of " + n + ".", $(".m-mg", m));
+      med.when = $$(".slot", m).map((row) => {
+        const v = $("input:checked", row).value;
+        return v ? row.dataset.slot + ": " + v.toLowerCase() + " " + row.dataset.meal : "";
+      }).filter(Boolean);
+      if (!med.when.length) return fail("Please choose when to take " + n + ".", $(".slot input", m));
+      if (!med.days) return fail("Please enter how many days for " + n + ".", $(".m-days", m));
+      list.push(med);
+    }
+    const now = new Date(); // always today's date on this device
+    const date = now.toLocaleDateString("en-GB", { day: "2-digit", month: "short", year: "numeric" });
+    const iso = [now.getFullYear(), now.getMonth() + 1, now.getDate()].map((x) => String(x).padStart(2, "0")).join("-");
+    return { doctor, patient: { name, age, gender: gender.value }, date, iso, meds: list, note: $("#note").value.trim() };
+  }
+
+  /* ---------- Draw the prescription (A4 pages on canvas) ---------- */
+  const W = 1240, H = 1754, M = 90, BOTTOM = H - 130;
+  const SANS = '"DM Sans", system-ui, sans-serif', SERIF = '"DM Serif Display", Georgia, serif';
+  const font = (size, weight = 400, family = SANS) => weight + " " + size + "px " + family;
+  const graphemes = (s) => window.Intl && Intl.Segmenter ? Array.from(new Intl.Segmenter().segment(s), (x) => x.segment) : Array.from(s);
+
+  function wrap(ctx, text, f, width) {
+    ctx.font = f;
+    const out = [];
+    String(text).split(/\r?\n/).forEach((para) => {
+      let line = "";
+      para.split(/\s+/).filter(Boolean).forEach((word) => {
+        const next = line ? line + " " + word : word;
+        if (ctx.measureText(next).width <= width) { line = next; return; }
+        if (line) out.push(line);
+        line = "";
+        graphemes(word).forEach((ch) => {
+          if (line && ctx.measureText(line + ch).width > width) { out.push(line); line = ""; }
+          line += ch;
+        });
+      });
+      out.push(line);
+    });
+    return out;
+  }
+
+  function draw(data) {
+    const pages = [];
+    let ctx, y;
+    function text(str, x, yy, f, color = "#33202a", align = "left") {
+      ctx.font = f; ctx.fillStyle = color; ctx.textAlign = align; ctx.fillText(str, x, yy);
+    }
+    function rule(yy, color = "#f3d4dc", h = 2) { ctx.fillStyle = color; ctx.fillRect(M, yy, W - 2 * M, h); }
+    function block(str, x, width, size, weight, color, family, align = "left") {
+      const f = font(size, weight, family);
+      wrap(ctx, str, f, width).forEach((l) => { y += size * 1.4; text(l, x, y, f, color, align); });
+    }
+    function newPage() {
+      const c = document.createElement("canvas");
+      c.width = W; c.height = H;
+      pages.push(c);
+      ctx = c.getContext("2d");
+      ctx.textBaseline = "alphabetic";
+      ctx.fillStyle = "#fff"; ctx.fillRect(0, 0, W, H);
+      ctx.fillStyle = "#a8405f"; ctx.fillRect(0, 0, W, 18);
+    }
+    // Writes lines one by one, moving to a new page when the current one is full.
+    function flow(str, x, size, weight, color) {
+      const f = font(size, weight);
+      wrap(ctx, str, f, W - M - x).forEach((l) => {
+        if (y + size * 1.45 > BOTTOM) continuation();
+        y += size * 1.45; text(l, x, y, f, color);
+      });
+    }
+    function continuation() {
+      newPage(); y = 60;
+      block(data.patient.name + "  ·  " + data.date + "  (continued)", M, W - 2 * M, 26, 500, "#76606a");
+      y += 20; rule(y); y += 20;
+    }
+    const room = (h) => { if (y + h > BOTTOM) continuation(); };
+
+    // Letterhead
+    newPage();
+    const d = data.doctor;
+    y = 55; block(d.name, M, 590, 54, 400, "#a8405f", SERIF);
+    if (d.qual) { y += 6; block(d.qual, M, 590, 25, 400, "#76606a"); }
+    const left = y;
+    y = 70;
+    block("MMC Reg No: " + d.reg, W - M, 430, 24, 400, "#33202a", SANS, "right");
+    y = Math.max(left, y) + 30; rule(y, "#a8405f", 4); y += 20;
+
+    // Patient
+    const p = data.patient;
+    block("Patient: " + p.name, M, W - 2 * M, 30, 700, "#33202a");
+    y += 6;
+    block("Age: " + p.age + "   |   Gender: " + p.gender + "   |   Date: " + data.date, M, W - 2 * M, 27, 400, "#33202a");
+    y += 26; rule(y); y += 20;
+
+    // Medicines
+    y += 14;
+    data.meds.forEach((m, i) => {
+      const title = m.name + (m.mg ? "  —  " + m.mg + " mg" : "");
+      const days = /^\d+$/.test(m.days) ? m.days + (Number(m.days) === 1 ? " day" : " days") : m.days;
+      const h = wrap(ctx, title, font(31, 700), W - 2 * M - 50).length * 45 + (m.when.length + 1) * 39 + 30;
+      room(Math.min(h, 500)); // keep one medicine together on a page
+      y += 14;
+      const num = (i + 1) + ".";
+      room(45); text(num, M, y + 45, font(31, 700));
+      flow(title, M + 50, 31, 700, "#33202a");
+      m.when.forEach((w) => flow(w, M + 50, 27, 400, "#33202a"));
+      flow("Duration: " + days, M + 50, 27, 400, "#76606a");
+      y += 16;
+    });
+
+    // Note
+    if (data.note) {
+      y += 16; room(140); rule(y); y += 12;
+      flow("Note", M, 31, 700, "#a8405f");
+      y += 6;
+      flow(data.note, M, 27, 400, "#33202a");
+    }
+
+    if (pages.length > 1) pages.forEach((c, i) => {
+      ctx = c.getContext("2d");
+      text("Page " + (i + 1) + " of " + pages.length, W / 2, H - 50, font(22), "#76606a", "center");
+    });
+    return pages;
+  }
+
+  /* ---------- Export ---------- */
+  const toJpeg = (canvas) => new Promise((ok, no) => canvas.toBlob((b) => (b ? ok(b) : no(new Error("export failed"))), "image/jpeg", 0.92));
+
+  // Minimal A4 PDF with one full-page JPEG per page (no external library).
+  function toPdf(jpegs) {
+    const enc = new TextEncoder(), parts = [], offsets = [];
+    let length = 0;
+    const push = (x) => { const b = typeof x === "string" ? enc.encode(x) : x; parts.push(b); length += b.length; };
+    const obj = (n, body, stream) => {
+      offsets[n] = length;
+      push(n + " 0 obj\n" + body + "\n");
+      if (stream) { push("stream\n"); push(stream); push("\nendstream\n"); }
+      push("endobj\n");
+    };
+    push("%PDF-1.4\n");
+    obj(1, "<< /Type /Catalog /Pages 2 0 R >>");
+    obj(2, "<< /Type /Pages /Count " + jpegs.length + " /Kids [" + jpegs.map((_, i) => 3 + i * 3 + " 0 R").join(" ") + "] >>");
+    jpegs.forEach((jpg, i) => {
+      const page = 3 + i * 3, content = "q 595.28 0 0 841.89 0 0 cm /Im0 Do Q";
+      obj(page, "<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595.28 841.89] /Resources << /XObject << /Im0 " + (page + 2) + " 0 R >> >> /Contents " + (page + 1) + " 0 R >>");
+      obj(page + 1, "<< /Length " + content.length + " >>", content);
+      obj(page + 2, "<< /Type /XObject /Subtype /Image /Width " + W + " /Height " + H + " /ColorSpace /DeviceRGB /BitsPerComponent 8 /Filter /DCTDecode /Length " + jpg.length + " >>", jpg);
+    });
+    const xref = length, count = offsets.length;
+    push("xref\n0 " + count + "\n0000000000 65535 f \n");
+    for (let n = 1; n < count; n++) push(String(offsets[n]).padStart(10, "0") + " 00000 n \n");
+    push("trailer\n<< /Size " + count + " /Root 1 0 R >>\nstartxref\n" + xref + "\n%%EOF");
+    return new Blob(parts, { type: "application/pdf" });
+  }
+
+  async function build(data, format) {
+    const pages = draw(data);
+    const safe = data.patient.name.replace(/[^\p{L}\p{M}\p{N}]+/gu, "-").replace(/^-|-$/g, "").slice(0, 40) || "patient";
+    const base = "Prescription-" + safe + "-" + data.iso;
+    const previews = await Promise.all(pages.map(toJpeg));
+    if (format === "pdf") {
+      const bytes = await Promise.all(previews.map(async (b) => new Uint8Array(await b.arrayBuffer())));
+      return { file: new File([toPdf(bytes)], base + ".pdf", { type: "application/pdf" }), previews };
+    }
+    let blob = previews[0];
+    if (pages.length > 1) { // one tall image, so there is a single file to send
+      const tall = document.createElement("canvas");
+      tall.width = W; tall.height = H * pages.length;
+      const t = tall.getContext("2d");
+      pages.forEach((c, i) => t.drawImage(c, 0, i * H));
+      blob = await toJpeg(tall);
+    }
+    return { file: new File([blob], base + ".jpg", { type: "image/jpeg" }), previews };
+  }
+
+  function download() {
+    if (!output) return;
+    const url = URL.createObjectURL(output.file);
+    const a = document.createElement("a");
+    a.href = url; a.download = output.file.name;
+    document.body.appendChild(a); a.click(); a.remove();
+    setTimeout(() => URL.revokeObjectURL(url), 60000);
+  }
+  $("#download").addEventListener("click", download);
+  $("#share").addEventListener("click", async () => {
+    if (!output) return;
+    try { await navigator.share({ files: [output.file] }); }
+    catch (e) { if (e.name !== "AbortError") alert("Sharing didn't work. Please use Download."); }
+  });
+
+  form.addEventListener("submit", async (event) => {
+    event.preventDefault();
+    invalidate();
+    const data = read();
+    if (!data) return;
+    const started = version, button = $("#submit");
+    button.disabled = true;
+    try {
+      // Wait briefly for the web fonts; fall back to system fonts if they are slow.
+      if (document.fonts) await Promise.race([
+        Promise.all([font(20), font(20, 500), font(20, 700), font(20, 400, SERIF)].map((f) => document.fonts.load(f))).catch(() => {}),
+        new Promise((r) => setTimeout(r, 3000)),
+      ]);
+      const built = await build(data, $("input[name=format]:checked").value);
+      if (started !== version) return; // form changed while working
+      output = built;
+      built.previews.forEach((b, i) => {
+        const img = new Image();
+        img.src = URL.createObjectURL(b);
+        img.alt = "Prescription page " + (i + 1);
+        previewUrls.push(img.src);
+        $("#preview").appendChild(img);
+      });
+      $("#share").hidden = !(navigator.canShare && navigator.canShare({ files: [built.file] }));
+      result.hidden = false;
+      download();
+      result.scrollIntoView({ behavior: "smooth" });
+    } catch (e) {
+      console.error(e);
+      fail("Could not create the file. Please try again.");
+    } finally {
+      button.disabled = false;
+    }
+  });
+
+  addMed();
+})();
+</script>
+</body>
+</html>
