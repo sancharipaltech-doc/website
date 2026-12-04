@@ -1,0 +1,24 @@
+{
+  "byline": "[Dummy] Medically reviewed by Dr. Sanchari Pal, MS (OBGY), DNB",
+  "how_it_works_h": "How a phone consultation works",
+  "how_it_works": [
+    "[Dummy] Step 1 of booking and the call. This placeholder will be replaced with.",
+    "[Dummy] Step 2 of booking and the call. This placeholder will be replaced with.",
+    "[Dummy] Step 3 of booking and the call. This placeholder will be replaced with.",
+    "[Dummy] Step 4 of booking and the call. This placeholder will be replaced with."
+  ],
+  "languages": "[Dummy] Consultation languages",
+  "telemedicine_note": "[Dummy] Telemedicine note. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so the layout, spacing and line length can be checked with a realistic amount of text. This placeholder will be replaced.",
+  "in_person_note": "[Dummy] What needs an in-person visit. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so the layout, spacing and line length can.",
+  "emergency": "[Dummy] Emergency note. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so the layout, spacing and line length can be checked with a realistic amount of text.",
+  "pcpndt": "Sex determination of the foetus is prohibited by law in India (PCPNDT Act, 1994) and is not done or disclosed.",
+  "cta_heading": "Book a phone consultation",
+  "cta_text": "[Dummy] Booking box text. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here.",
+  "cta_clinic": "[Dummy] Prefer to meet in person? Visit my clinic in Mumbai.",
+  "disclaimer": "Information on this site is for general awareness and is not a substitute for a consultation.",
+  "online_badge": {
+    "Yes": "Available as a phone consultation",
+    "Partly": "Start with a phone consultation",
+    "Clinic only": "In-person at my Mumbai clinic"
+  }
+}

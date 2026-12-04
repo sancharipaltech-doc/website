@@ -1,0 +1,31 @@
+{
+  "_readme": "Site-wide settings for the generated pages. While draft is true, every generated page is marked noindex, carries a 'Draft' banner, and is left out of sitemap.xml. Set draft to false only once all content in data/ is reviewed: the build then refuses to run if any [Dummy] or [Please confirm] text is left.",
+  "draft": true,
+  "domain": "https://www.drsancharipal.com",
+  "name": "Dr. Sanchari Pal",
+  "credentials": "MS (OBGY), DNB",
+  "jobTitle": "Obstetrician, Gynaecologist & Fertility Consultant",
+  "lastReviewed": "",
+  "topmateUrl": "https://topmate.io/dr_sanchari_pal/2343437",
+  "instagramUrl": "https://www.instagram.com/iamdrsancharipal/",
+  "linkedinUrl": "https://www.linkedin.com/in/sancharipal/",
+  "phone": "+918017405355",
+  "clinic": {
+    "name": "Dr. Sanchari Pal's Clinic",
+    "address": "",
+    "city": "Mumbai",
+    "region": "Maharashtra",
+    "hours": "",
+    "mapsLink": "https://share.google/4KmeWMh4wgE3LYRk8"
+  },
+  "categories": [
+    { "id": "pregnancy", "name": "Pregnancy & birth" },
+    { "id": "fertility", "name": "Fertility & IVF" },
+    { "id": "gynae", "name": "Gynae surgery & conditions" },
+    { "id": "scans", "name": "Scans" },
+    { "id": "contraception", "name": "Contraception" },
+    { "id": "womens-health", "name": "Women's health" }
+  ],
+  "pcpndtCategories": ["pregnancy", "scans"],
+  "pcpndtSlugs": ["genetic-counselling"]
+}

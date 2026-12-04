@@ -1,0 +1,2371 @@
+[
+  {
+    "slug": "high-risk-pregnancy",
+    "name": "High-risk pregnancy care",
+    "category": "pregnancy",
+    "schemaType": "MedicalTherapy",
+    "online": "Partly",
+    "onlineNote": "[Dummy] Note on what can be done by phone for high-risk pregnancy care.",
+    "title": "High-risk pregnancy care | Dr. Sanchari Pal",
+    "meta": "[Dummy] Meta description for High-risk pregnancy care. This placeholder will be replaced with the reviewed text from the Google Sheet. It is.",
+    "h1": "High-risk pregnancy care",
+    "intro": "[Dummy] Intro for High-risk pregnancy care. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so the layout, spacing and line length can be checked with a realistic amount of text. This placeholder will be.",
+    "what_h": "[Dummy] What is high-risk pregnancy care?",
+    "what": "[Dummy] What it is. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so the layout, spacing and line length can be checked with a realistic amount of text. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so the layout, spacing and line length can be checked with a realistic amount of text. This placeholder will be replaced.",
+    "signs_h": "[Dummy] Who this is for",
+    "signs": [
+      "[Dummy] Bullet point 1. This placeholder will be replaced with the reviewed.",
+      "[Dummy] Bullet point 2. This placeholder will be replaced with the reviewed.",
+      "[Dummy] Bullet point 3. This placeholder will be replaced with the reviewed.",
+      "[Dummy] Bullet point 4. This placeholder will be replaced with the reviewed.",
+      "[Dummy] Bullet point 5. This placeholder will be replaced with the reviewed.",
+      "[Dummy] Bullet point 6. This placeholder will be replaced with the reviewed."
+    ],
+    "approach_h": "[Dummy] My approach",
+    "approach": "[Dummy] Approach. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so the layout, spacing and line length can be checked with a realistic amount of text. This placeholder will be replaced with.",
+    "approach_points": [
+      "[Dummy] Treatment option 1. This placeholder will be replaced with the reviewed.",
+      "[Dummy] Treatment option 2. This placeholder will be replaced with the reviewed.",
+      "[Dummy] Treatment option 3. This placeholder will be replaced with the reviewed.",
+      "[Dummy] Treatment option 4. This placeholder will be replaced with the reviewed.",
+      "[Dummy] Treatment option 5. This placeholder will be replaced with the reviewed."
+    ],
+    "expect_h": "What to expect",
+    "expect": [
+      "[Dummy] Step 1. This placeholder will be replaced with the reviewed text.",
+      "[Dummy] Step 2. This placeholder will be replaced with the reviewed text.",
+      "[Dummy] Step 3. This placeholder will be replaced with the reviewed text.",
+      "[Dummy] Step 4. This placeholder will be replaced with the reviewed text."
+    ],
+    "online_h": "Phone consultation or clinic visit?",
+    "online_text": "[Dummy] Phone or clinic. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so the layout, spacing and line length can be checked with a realistic amount of text. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so the layout, spacing.",
+    "faqs": [
+      {
+        "q": "[Dummy] Frequently asked question 1 about high-risk pregnancy care?",
+        "a": "[Dummy] Answer 1. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so the layout, spacing and line length."
+      },
+      {
+        "q": "[Dummy] Frequently asked question 2 about high-risk pregnancy care?",
+        "a": "[Dummy] Answer 2. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so the layout, spacing and line length can be checked with."
+      },
+      {
+        "q": "[Dummy] Frequently asked question 3 about high-risk pregnancy care?",
+        "a": "[Dummy] Answer 3. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so the."
+      },
+      {
+        "q": "[Dummy] Frequently asked question 4 about high-risk pregnancy care?",
+        "a": "[Dummy] Answer 4. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so the layout, spacing and line length can be checked."
+      },
+      {
+        "q": "[Dummy] Frequently asked question 5 about high-risk pregnancy care?",
+        "a": "[Dummy] Answer 5. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so the layout, spacing and line length."
+      }
+    ],
+    "related": [
+      "hypertension-in-pregnancy",
+      "diabetes-in-pregnancy",
+      "recurrent-miscarriage",
+      "obstetric-intensive-care"
+    ],
+    "keywords": []
+  },
+  {
+    "slug": "hypertension-in-pregnancy",
+    "name": "High blood pressure in pregnancy",
+    "category": "pregnancy",
+    "schemaType": "MedicalTherapy",
+    "online": "Partly",
+    "onlineNote": "[Dummy] Note on what can be done by phone for high blood pressure in pregnancy.",
+    "title": "High blood pressure in pregnancy | Dr. Sanchari Pal",
+    "meta": "[Dummy] Meta description for High blood pressure in pregnancy. This placeholder will be replaced with the reviewed text from the Google Sheet.",
+    "h1": "High blood pressure in pregnancy",
+    "intro": "[Dummy] Intro for High blood pressure in pregnancy. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so the layout, spacing and line length can be checked with a realistic.",
+    "what_h": "[Dummy] What is high blood pressure in pregnancy?",
+    "what": "[Dummy] What it is. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so the layout, spacing and line length can be checked with a realistic amount of text. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so the layout, spacing and line length.",
+    "signs_h": "[Dummy] Who this is for",
+    "signs": [
+      "[Dummy] Bullet point 1. This placeholder will be replaced with the reviewed.",
+      "[Dummy] Bullet point 2. This placeholder will be replaced with the reviewed.",
+      "[Dummy] Bullet point 3. This placeholder will be replaced with the reviewed.",
+      "[Dummy] Bullet point 4. This placeholder will be replaced with the reviewed.",
+      "[Dummy] Bullet point 5. This placeholder will be replaced with the reviewed.",
+      "[Dummy] Bullet point 6. This placeholder will be replaced with the reviewed."
+    ],
+    "approach_h": "[Dummy] My approach",
+    "approach": "[Dummy] Approach. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so the layout, spacing and line length can be checked.",
+    "approach_points": [
+      "[Dummy] Treatment option 1. This placeholder will be replaced with the reviewed.",
+      "[Dummy] Treatment option 2. This placeholder will be replaced with the reviewed.",
+      "[Dummy] Treatment option 3. This placeholder will be replaced with the reviewed.",
+      "[Dummy] Treatment option 4. This placeholder will be replaced with the reviewed.",
+      "[Dummy] Treatment option 5. This placeholder will be replaced with the reviewed."
+    ],
+    "expect_h": "What to expect",
+    "expect": [
+      "[Dummy] Step 1. This placeholder will be replaced with the reviewed text.",
+      "[Dummy] Step 2. This placeholder will be replaced with the reviewed text.",
+      "[Dummy] Step 3. This placeholder will be replaced with the reviewed text.",
+      "[Dummy] Step 4. This placeholder will be replaced with the reviewed text.",
+      "[Dummy] Step 5. This placeholder will be replaced with the reviewed text."
+    ],
+    "online_h": "Phone consultation or clinic visit?",
+    "online_text": "[Dummy] Phone or clinic. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so the layout, spacing and line length can be checked with a realistic amount of text. This placeholder.",
+    "faqs": [
+      {
+        "q": "[Dummy] Frequently asked question 1 about high blood pressure in pregnancy?",
+        "a": "[Dummy] Answer 1. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so the layout, spacing and line."
+      },
+      {
+        "q": "[Dummy] Frequently asked question 2 about high blood pressure in pregnancy?",
+        "a": "[Dummy] Answer 2. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so the layout, spacing and."
+      },
+      {
+        "q": "[Dummy] Frequently asked question 3 about high blood pressure in pregnancy?",
+        "a": "[Dummy] Answer 3. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so the layout, spacing and line."
+      },
+      {
+        "q": "[Dummy] Frequently asked question 4 about high blood pressure in pregnancy?",
+        "a": "[Dummy] Answer 4. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so the layout, spacing and line length can be checked with a realistic."
+      },
+      {
+        "q": "[Dummy] Frequently asked question 5 about high blood pressure in pregnancy?",
+        "a": "[Dummy] Answer 5. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so the layout, spacing and line."
+      }
+    ],
+    "related": [
+      "high-risk-pregnancy",
+      "diabetes-in-pregnancy",
+      "obstetric-intensive-care"
+    ],
+    "keywords": []
+  },
+  {
+    "slug": "diabetes-in-pregnancy",
+    "name": "Diabetes in pregnancy (gestational diabetes)",
+    "category": "pregnancy",
+    "schemaType": "MedicalTherapy",
+    "online": "Partly",
+    "onlineNote": "[Dummy] Note on what can be done by phone for diabetes in pregnancy (gestational diabetes).",
+    "title": "Diabetes in pregnancy (gestational diabetes) | Dr. Sanchari Pal",
+    "meta": "[Dummy] Meta description for Diabetes in pregnancy (gestational diabetes). This placeholder will be replaced with the reviewed text from the Google Sh",
+    "h1": "Diabetes in pregnancy (gestational diabetes)",
+    "intro": "[Dummy] Intro for Diabetes in pregnancy (gestational diabetes). This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so the layout.",
+    "what_h": "[Dummy] What is diabetes in pregnancy (gestational diabetes)?",
+    "what": "[Dummy] What it is. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so the layout, spacing and line length can be checked with a realistic amount of text. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so the layout, spacing and line length can be checked with a realistic amount of text. This placeholder will be replaced with the reviewed text from the Google.",
+    "signs_h": "[Dummy] Who this is for",
+    "signs": [
+      "[Dummy] Bullet point 1. This placeholder will be replaced with the reviewed.",
+      "[Dummy] Bullet point 2. This placeholder will be replaced with the reviewed.",
+      "[Dummy] Bullet point 3. This placeholder will be replaced with the reviewed.",
+      "[Dummy] Bullet point 4. This placeholder will be replaced with the reviewed.",
+      "[Dummy] Bullet point 5. This placeholder will be replaced with the reviewed."
+    ],
+    "approach_h": "[Dummy] My approach",
+    "approach": "[Dummy] Approach. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so the layout, spacing and line length can be checked with a realistic amount.",
+    "approach_points": [
+      "[Dummy] Treatment option 1. This placeholder will be replaced with the reviewed.",
+      "[Dummy] Treatment option 2. This placeholder will be replaced with the reviewed.",
+      "[Dummy] Treatment option 3. This placeholder will be replaced with the reviewed.",
+      "[Dummy] Treatment option 4. This placeholder will be replaced with the reviewed.",
+      "[Dummy] Treatment option 5. This placeholder will be replaced with the reviewed.",
+      "[Dummy] Treatment option 6. This placeholder will be replaced with the reviewed."
+    ],
+    "expect_h": "What to expect",
+    "expect": [
+      "[Dummy] Step 1. This placeholder will be replaced with the reviewed text.",
+      "[Dummy] Step 2. This placeholder will be replaced with the reviewed text.",
+      "[Dummy] Step 3. This placeholder will be replaced with the reviewed text.",
+      "[Dummy] Step 4. This placeholder will be replaced with the reviewed text.",
+      "[Dummy] Step 5. This placeholder will be replaced with the reviewed text."
+    ],
+    "online_h": "Phone consultation or clinic visit?",
+    "online_text": "[Dummy] Phone or clinic. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so the layout, spacing and line length can be checked with a realistic amount of.",
+    "faqs": [
+      {
+        "q": "[Dummy] Frequently asked question 1 about diabetes in pregnancy (gestational diabetes)?",
+        "a": "[Dummy] Answer 1. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so the layout, spacing and line length can."
+      },
+      {
+        "q": "[Dummy] Frequently asked question 2 about diabetes in pregnancy (gestational diabetes)?",
+        "a": "[Dummy] Answer 2. This placeholder will be replaced with the reviewed text from the Google Sheet. It is."
+      },
+      {
+        "q": "[Dummy] Frequently asked question 3 about diabetes in pregnancy (gestational diabetes)?",
+        "a": "[Dummy] Answer 3. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so the layout, spacing and line length can."
+      },
+      {
+        "q": "[Dummy] Frequently asked question 4 about diabetes in pregnancy (gestational diabetes)?",
+        "a": "[Dummy] Answer 4. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so the layout."
+      },
+      {
+        "q": "[Dummy] Frequently asked question 5 about diabetes in pregnancy (gestational diabetes)?",
+        "a": "[Dummy] Answer 5. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so the layout, spacing and line length."
+      }
+    ],
+    "related": [
+      "high-risk-pregnancy",
+      "pcos-management",
+      "preconception-counselling"
+    ],
+    "keywords": []
+  },
+  {
+    "slug": "natural-birth",
+    "name": "Natural birth and normal delivery",
+    "category": "pregnancy",
+    "schemaType": "MedicalTherapy",
+    "online": "Partly",
+    "onlineNote": "[Dummy] Note on what can be done by phone for natural birth and normal delivery.",
+    "title": "Natural birth and normal delivery | Dr. Sanchari Pal",
+    "meta": "[Dummy] Meta description for Natural birth and normal delivery. This placeholder will be replaced with the reviewed text from the Google Sheet.",
+    "h1": "Natural birth and normal delivery",
+    "intro": "[Dummy] Intro for Natural birth and normal delivery. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so the layout, spacing and line length can.",
+    "what_h": "[Dummy] What is natural birth and normal delivery?",
+    "what": "[Dummy] What it is. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so the layout, spacing and line length can be checked with a realistic amount of text. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so the layout, spacing and line length can be checked with a realistic amount of.",
+    "signs_h": "[Dummy] Who this is for",
+    "signs": [
+      "[Dummy] Bullet point 1. This placeholder will be replaced with the reviewed.",
+      "[Dummy] Bullet point 2. This placeholder will be replaced with the reviewed.",
+      "[Dummy] Bullet point 3. This placeholder will be replaced with the reviewed.",
+      "[Dummy] Bullet point 4. This placeholder will be replaced with the reviewed."
+    ],
+    "approach_h": "[Dummy] My approach",
+    "approach": "[Dummy] Approach. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so the layout.",
+    "approach_points": [
+      "[Dummy] Treatment option 1. This placeholder will be replaced with the reviewed.",
+      "[Dummy] Treatment option 2. This placeholder will be replaced with the reviewed.",
+      "[Dummy] Treatment option 3. This placeholder will be replaced with the reviewed.",
+      "[Dummy] Treatment option 4. This placeholder will be replaced with the reviewed.",
+      "[Dummy] Treatment option 5. This placeholder will be replaced with the reviewed."
+    ],
+    "expect_h": "What to expect",
+    "expect": [
+      "[Dummy] Step 1. This placeholder will be replaced with the reviewed text.",
+      "[Dummy] Step 2. This placeholder will be replaced with the reviewed text.",
+      "[Dummy] Step 3. This placeholder will be replaced with the reviewed text.",
+      "[Dummy] Step 4. This placeholder will be replaced with the reviewed text."
+    ],
+    "online_h": "Phone consultation or clinic visit?",
+    "online_text": "[Dummy] Phone or clinic. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so the layout, spacing and line length can.",
+    "faqs": [
+      {
+        "q": "[Dummy] Frequently asked question 1 about natural birth and normal delivery?",
+        "a": "[Dummy] Answer 1. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so the layout, spacing and line length can be checked with a realistic."
+      },
+      {
+        "q": "[Dummy] Frequently asked question 2 about natural birth and normal delivery?",
+        "a": "[Dummy] Answer 2. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so."
+      },
+      {
+        "q": "[Dummy] Frequently asked question 3 about natural birth and normal delivery?",
+        "a": "[Dummy] Answer 3. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so."
+      },
+      {
+        "q": "[Dummy] Frequently asked question 4 about natural birth and normal delivery?",
+        "a": "[Dummy] Answer 4. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here."
+      },
+      {
+        "q": "[Dummy] Frequently asked question 5 about natural birth and normal delivery?",
+        "a": "[Dummy] Answer 5. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so the layout, spacing and line length can be checked with."
+      }
+    ],
+    "related": [
+      "caesarean-section",
+      "operative-vaginal-delivery",
+      "prenatal-counselling",
+      "lactation-consultation"
+    ],
+    "keywords": []
+  },
+  {
+    "slug": "caesarean-section",
+    "name": "Caesarean section (C-section)",
+    "category": "pregnancy",
+    "schemaType": "MedicalTherapy",
+    "online": "Partly",
+    "onlineNote": "[Dummy] Note on what can be done by phone for caesarean section (c-section).",
+    "title": "Caesarean section (C-section) | Dr. Sanchari Pal",
+    "meta": "[Dummy] Meta description for Caesarean section (C-section). This placeholder will be replaced with the reviewed text from the Google Sheet. It is.",
+    "h1": "Caesarean section (C-section)",
+    "intro": "[Dummy] Intro for Caesarean section (C-section). This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so the layout, spacing and line length can be.",
+    "what_h": "[Dummy] What is caesarean section (c-section)?",
+    "what": "[Dummy] What it is. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so the layout, spacing and line length can be checked with a realistic amount of text. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so the layout, spacing and line length can be checked with a realistic amount of text. This placeholder will be replaced with the reviewed text from the.",
+    "signs_h": "[Dummy] Who this is for",
+    "signs": [
+      "[Dummy] Bullet point 1. This placeholder will be replaced with the reviewed.",
+      "[Dummy] Bullet point 2. This placeholder will be replaced with the reviewed.",
+      "[Dummy] Bullet point 3. This placeholder will be replaced with the reviewed.",
+      "[Dummy] Bullet point 4. This placeholder will be replaced with the reviewed.",
+      "[Dummy] Bullet point 5. This placeholder will be replaced with the reviewed.",
+      "[Dummy] Bullet point 6. This placeholder will be replaced with the reviewed."
+    ],
+    "approach_h": "[Dummy] My approach",
+    "approach": "[Dummy] Approach. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so the layout, spacing and line length can.",
+    "approach_points": [
+      "[Dummy] Treatment option 1. This placeholder will be replaced with the reviewed.",
+      "[Dummy] Treatment option 2. This placeholder will be replaced with the reviewed.",
+      "[Dummy] Treatment option 3. This placeholder will be replaced with the reviewed.",
+      "[Dummy] Treatment option 4. This placeholder will be replaced with the reviewed.",
+      "[Dummy] Treatment option 5. This placeholder will be replaced with the reviewed."
+    ],
+    "expect_h": "What to expect",
+    "expect": [
+      "[Dummy] Step 1. This placeholder will be replaced with the reviewed text.",
+      "[Dummy] Step 2. This placeholder will be replaced with the reviewed text.",
+      "[Dummy] Step 3. This placeholder will be replaced with the reviewed text.",
+      "[Dummy] Step 4. This placeholder will be replaced with the reviewed text."
+    ],
+    "online_h": "Phone consultation or clinic visit?",
+    "online_text": "[Dummy] Phone or clinic. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so the layout, spacing and line length can be checked with a realistic amount of text. This.",
+    "faqs": [
+      {
+        "q": "[Dummy] Frequently asked question 1 about caesarean section (c-section)?",
+        "a": "[Dummy] Answer 1. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so."
+      },
+      {
+        "q": "[Dummy] Frequently asked question 2 about caesarean section (c-section)?",
+        "a": "[Dummy] Answer 2. This placeholder will be replaced with the reviewed text from the Google."
+      },
+      {
+        "q": "[Dummy] Frequently asked question 3 about caesarean section (c-section)?",
+        "a": "[Dummy] Answer 3. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so."
+      },
+      {
+        "q": "[Dummy] Frequently asked question 4 about caesarean section (c-section)?",
+        "a": "[Dummy] Answer 4. This placeholder will be replaced with the reviewed text from the Google."
+      },
+      {
+        "q": "[Dummy] Frequently asked question 5 about caesarean section (c-section)?",
+        "a": "[Dummy] Answer 5. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so."
+      }
+    ],
+    "related": [
+      "natural-birth",
+      "operative-vaginal-delivery",
+      "high-risk-pregnancy"
+    ],
+    "keywords": []
+  },
+  {
+    "slug": "operative-vaginal-delivery",
+    "name": "Difficult and operative deliveries",
+    "category": "pregnancy",
+    "schemaType": "MedicalTherapy",
+    "online": "Clinic only",
+    "onlineNote": "[Dummy] Note on what can be done by phone for difficult and operative deliveries.",
+    "title": "Difficult and operative deliveries | Dr. Sanchari Pal",
+    "meta": "[Dummy] Meta description for Difficult and operative deliveries. This placeholder will be replaced with the reviewed text from the Google Sheet. It.",
+    "h1": "Difficult and operative deliveries",
+    "intro": "[Dummy] Intro for Difficult and operative deliveries. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so the layout, spacing and line length can be.",
+    "what_h": "[Dummy] What is difficult and operative deliveries?",
+    "what": "[Dummy] What it is. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so the layout, spacing and line length can be checked with a realistic amount of text. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so the layout, spacing and line length can be checked with a realistic amount of text. This placeholder will be replaced with the reviewed.",
+    "signs_h": "[Dummy] Who this is for",
+    "signs": [
+      "[Dummy] Bullet point 1. This placeholder will be replaced with the reviewed.",
+      "[Dummy] Bullet point 2. This placeholder will be replaced with the reviewed.",
+      "[Dummy] Bullet point 3. This placeholder will be replaced with the reviewed.",
+      "[Dummy] Bullet point 4. This placeholder will be replaced with the reviewed."
+    ],
+    "approach_h": "[Dummy] My approach",
+    "approach": "[Dummy] Approach. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so the layout, spacing and line length can be checked.",
+    "approach_points": [
+      "[Dummy] Treatment option 1. This placeholder will be replaced with the reviewed.",
+      "[Dummy] Treatment option 2. This placeholder will be replaced with the reviewed.",
+      "[Dummy] Treatment option 3. This placeholder will be replaced with the reviewed.",
+      "[Dummy] Treatment option 4. This placeholder will be replaced with the reviewed.",
+      "[Dummy] Treatment option 5. This placeholder will be replaced with the reviewed."
+    ],
+    "expect_h": "What to expect",
+    "expect": [
+      "[Dummy] Step 1. This placeholder will be replaced with the reviewed text.",
+      "[Dummy] Step 2. This placeholder will be replaced with the reviewed text.",
+      "[Dummy] Step 3. This placeholder will be replaced with the reviewed text.",
+      "[Dummy] Step 4. This placeholder will be replaced with the reviewed text."
+    ],
+    "online_h": "Phone consultation or clinic visit?",
+    "online_text": "[Dummy] Phone or clinic. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so the layout, spacing and line length can be checked.",
+    "faqs": [
+      {
+        "q": "[Dummy] Frequently asked question 1 about difficult and operative deliveries?",
+        "a": "[Dummy] Answer 1. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so the layout, spacing and line."
+      },
+      {
+        "q": "[Dummy] Frequently asked question 2 about difficult and operative deliveries?",
+        "a": "[Dummy] Answer 2. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so."
+      },
+      {
+        "q": "[Dummy] Frequently asked question 3 about difficult and operative deliveries?",
+        "a": "[Dummy] Answer 3. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so the layout, spacing and line length."
+      },
+      {
+        "q": "[Dummy] Frequently asked question 4 about difficult and operative deliveries?",
+        "a": "[Dummy] Answer 4. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so."
+      },
+      {
+        "q": "[Dummy] Frequently asked question 5 about difficult and operative deliveries?",
+        "a": "[Dummy] Answer 5. This placeholder will be replaced with the reviewed text from the."
+      }
+    ],
+    "related": [
+      "natural-birth",
+      "caesarean-section",
+      "obstetric-intensive-care"
+    ],
+    "keywords": []
+  },
+  {
+    "slug": "obstetric-intensive-care",
+    "name": "Obstetric intensive care",
+    "category": "pregnancy",
+    "schemaType": "MedicalTherapy",
+    "online": "Clinic only",
+    "onlineNote": "[Dummy] Note on what can be done by phone for obstetric intensive care.",
+    "title": "Obstetric intensive care | Dr. Sanchari Pal",
+    "meta": "[Dummy] Meta description for Obstetric intensive care. This placeholder will be replaced with the reviewed text from the Google Sheet. It is.",
+    "h1": "Obstetric intensive care",
+    "intro": "[Dummy] Intro for Obstetric intensive care. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so.",
+    "what_h": "[Dummy] What is obstetric intensive care?",
+    "what": "[Dummy] What it is. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so the layout, spacing and line length can be checked with a realistic amount of text. This placeholder will be replaced with the.",
+    "signs_h": "[Dummy] Who this is for",
+    "signs": [
+      "[Dummy] Bullet point 1. This placeholder will be replaced with the reviewed.",
+      "[Dummy] Bullet point 2. This placeholder will be replaced with the reviewed.",
+      "[Dummy] Bullet point 3. This placeholder will be replaced with the reviewed.",
+      "[Dummy] Bullet point 4. This placeholder will be replaced with the reviewed.",
+      "[Dummy] Bullet point 5. This placeholder will be replaced with the reviewed."
+    ],
+    "approach_h": "[Dummy] My approach",
+    "approach": "[Dummy] Approach. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so the layout, spacing and line length can be.",
+    "approach_points": [
+      "[Dummy] Treatment option 1. This placeholder will be replaced with the reviewed.",
+      "[Dummy] Treatment option 2. This placeholder will be replaced with the reviewed.",
+      "[Dummy] Treatment option 3. This placeholder will be replaced with the reviewed.",
+      "[Dummy] Treatment option 4. This placeholder will be replaced with the reviewed.",
+      "[Dummy] Treatment option 5. This placeholder will be replaced with the reviewed."
+    ],
+    "expect_h": "What to expect",
+    "expect": [
+      "[Dummy] Step 1. This placeholder will be replaced with the reviewed text.",
+      "[Dummy] Step 2. This placeholder will be replaced with the reviewed text.",
+      "[Dummy] Step 3. This placeholder will be replaced with the reviewed text.",
+      "[Dummy] Step 4. This placeholder will be replaced with the reviewed text."
+    ],
+    "online_h": "Phone consultation or clinic visit?",
+    "online_text": "[Dummy] Phone or clinic. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so the layout, spacing and line length can be.",
+    "faqs": [
+      {
+        "q": "[Dummy] Frequently asked question 1 about obstetric intensive care?",
+        "a": "[Dummy] Answer 1. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so the."
+      },
+      {
+        "q": "[Dummy] Frequently asked question 2 about obstetric intensive care?",
+        "a": "[Dummy] Answer 2. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here."
+      },
+      {
+        "q": "[Dummy] Frequently asked question 3 about obstetric intensive care?",
+        "a": "[Dummy] Answer 3. This placeholder will be replaced with the reviewed text from."
+      },
+      {
+        "q": "[Dummy] Frequently asked question 4 about obstetric intensive care?",
+        "a": "[Dummy] Answer 4. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so the layout, spacing and line."
+      }
+    ],
+    "related": [
+      "high-risk-pregnancy",
+      "hypertension-in-pregnancy",
+      "preconception-counselling"
+    ],
+    "keywords": []
+  },
+  {
+    "slug": "prenatal-counselling",
+    "name": "Prenatal counselling",
+    "category": "pregnancy",
+    "schemaType": "MedicalTherapy",
+    "online": "Yes",
+    "onlineNote": "[Dummy] Note on what can be done by phone for prenatal counselling.",
+    "title": "Prenatal counselling | Dr. Sanchari Pal",
+    "meta": "[Dummy] Meta description for Prenatal counselling. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here.",
+    "h1": "Prenatal counselling",
+    "intro": "[Dummy] Intro for Prenatal counselling. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so the layout, spacing and line length.",
+    "what_h": "[Dummy] What is prenatal counselling?",
+    "what": "[Dummy] What it is. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so the layout, spacing and line length can be checked with a realistic amount of text. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so the layout, spacing and line length can be.",
+    "signs_h": "[Dummy] Who this is for",
+    "signs": [
+      "[Dummy] Bullet point 1. This placeholder will be replaced with the reviewed.",
+      "[Dummy] Bullet point 2. This placeholder will be replaced with the reviewed.",
+      "[Dummy] Bullet point 3. This placeholder will be replaced with the reviewed.",
+      "[Dummy] Bullet point 4. This placeholder will be replaced with the reviewed.",
+      "[Dummy] Bullet point 5. This placeholder will be replaced with the reviewed."
+    ],
+    "approach_h": "[Dummy] My approach",
+    "approach": "[Dummy] Approach. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so the layout.",
+    "approach_points": [
+      "[Dummy] Treatment option 1. This placeholder will be replaced with the reviewed.",
+      "[Dummy] Treatment option 2. This placeholder will be replaced with the reviewed.",
+      "[Dummy] Treatment option 3. This placeholder will be replaced with the reviewed.",
+      "[Dummy] Treatment option 4. This placeholder will be replaced with the reviewed.",
+      "[Dummy] Treatment option 5. This placeholder will be replaced with the reviewed."
+    ],
+    "expect_h": "What to expect",
+    "expect": [
+      "[Dummy] Step 1. This placeholder will be replaced with the reviewed text.",
+      "[Dummy] Step 2. This placeholder will be replaced with the reviewed text.",
+      "[Dummy] Step 3. This placeholder will be replaced with the reviewed text."
+    ],
+    "online_h": "Phone consultation or clinic visit?",
+    "online_text": "[Dummy] Phone or clinic. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so the layout, spacing and line length can be checked with a realistic.",
+    "faqs": [
+      {
+        "q": "[Dummy] Frequently asked question 1 about prenatal counselling?",
+        "a": "[Dummy] Answer 1. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so the."
+      },
+      {
+        "q": "[Dummy] Frequently asked question 2 about prenatal counselling?",
+        "a": "[Dummy] Answer 2. This placeholder will be replaced with the reviewed text from the Google."
+      },
+      {
+        "q": "[Dummy] Frequently asked question 3 about prenatal counselling?",
+        "a": "[Dummy] Answer 3. This placeholder will be replaced with the reviewed text from the Google Sheet. It is."
+      },
+      {
+        "q": "[Dummy] Frequently asked question 4 about prenatal counselling?",
+        "a": "[Dummy] Answer 4. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here."
+      }
+    ],
+    "related": [
+      "preconception-counselling",
+      "genetic-counselling",
+      "high-risk-pregnancy"
+    ],
+    "keywords": []
+  },
+  {
+    "slug": "lactation-consultation",
+    "name": "Lactation consultation",
+    "category": "pregnancy",
+    "schemaType": "MedicalTherapy",
+    "online": "Yes",
+    "onlineNote": "[Dummy] Note on what can be done by phone for lactation consultation.",
+    "title": "Lactation consultation | Dr. Sanchari Pal",
+    "meta": "[Dummy] Meta description for Lactation consultation. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here.",
+    "h1": "Lactation consultation",
+    "intro": "[Dummy] Intro for Lactation consultation. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here.",
+    "what_h": "[Dummy] What is lactation consultation?",
+    "what": "[Dummy] What it is. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so the layout, spacing and line length can be checked with a realistic amount of text. This placeholder will be replaced with the reviewed text from the Google.",
+    "signs_h": "[Dummy] Who this is for",
+    "signs": [
+      "[Dummy] Bullet point 1. This placeholder will be replaced with the reviewed.",
+      "[Dummy] Bullet point 2. This placeholder will be replaced with the reviewed.",
+      "[Dummy] Bullet point 3. This placeholder will be replaced with the reviewed.",
+      "[Dummy] Bullet point 4. This placeholder will be replaced with the reviewed.",
+      "[Dummy] Bullet point 5. This placeholder will be replaced with the reviewed.",
+      "[Dummy] Bullet point 6. This placeholder will be replaced with the reviewed."
+    ],
+    "approach_h": "[Dummy] My approach",
+    "approach": "[Dummy] Approach. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so the layout, spacing.",
+    "approach_points": [
+      "[Dummy] Treatment option 1. This placeholder will be replaced with the reviewed.",
+      "[Dummy] Treatment option 2. This placeholder will be replaced with the reviewed.",
+      "[Dummy] Treatment option 3. This placeholder will be replaced with the reviewed.",
+      "[Dummy] Treatment option 4. This placeholder will be replaced with the reviewed.",
+      "[Dummy] Treatment option 5. This placeholder will be replaced with the reviewed."
+    ],
+    "expect_h": "What to expect",
+    "expect": [
+      "[Dummy] Step 1. This placeholder will be replaced with the reviewed text.",
+      "[Dummy] Step 2. This placeholder will be replaced with the reviewed text.",
+      "[Dummy] Step 3. This placeholder will be replaced with the reviewed text."
+    ],
+    "online_h": "Phone consultation or clinic visit?",
+    "online_text": "[Dummy] Phone or clinic. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so the layout, spacing and line length can be checked.",
+    "faqs": [
+      {
+        "q": "[Dummy] Frequently asked question 1 about lactation consultation?",
+        "a": "[Dummy] Answer 1. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so."
+      },
+      {
+        "q": "[Dummy] Frequently asked question 2 about lactation consultation?",
+        "a": "[Dummy] Answer 2. This placeholder will be replaced with the reviewed text."
+      },
+      {
+        "q": "[Dummy] Frequently asked question 3 about lactation consultation?",
+        "a": "[Dummy] Answer 3. This placeholder will be replaced with the reviewed text from."
+      },
+      {
+        "q": "[Dummy] Frequently asked question 4 about lactation consultation?",
+        "a": "[Dummy] Answer 4. This placeholder will be replaced with the reviewed text from the Google Sheet. It."
+      }
+    ],
+    "related": [
+      "natural-birth",
+      "caesarean-section",
+      "prenatal-counselling"
+    ],
+    "keywords": []
+  },
+  {
+    "slug": "infertility-treatment",
+    "name": "Infertility treatment",
+    "category": "fertility",
+    "schemaType": "MedicalTherapy",
+    "online": "Partly",
+    "onlineNote": "[Dummy] Note on what can be done by phone for infertility treatment.",
+    "title": "Infertility treatment | Dr. Sanchari Pal",
+    "meta": "[Dummy] Meta description for Infertility treatment. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here.",
+    "h1": "Infertility treatment",
+    "intro": "[Dummy] Intro for Infertility treatment. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so the layout.",
+    "what_h": "[Dummy] What is infertility treatment?",
+    "what": "[Dummy] What it is. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so the layout, spacing and line length can be checked with a realistic amount of text. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so the layout, spacing and line length can be checked with a realistic amount of text. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so.",
+    "signs_h": "[Dummy] Who this is for",
+    "signs": [
+      "[Dummy] Bullet point 1. This placeholder will be replaced with the reviewed.",
+      "[Dummy] Bullet point 2. This placeholder will be replaced with the reviewed.",
+      "[Dummy] Bullet point 3. This placeholder will be replaced with the reviewed.",
+      "[Dummy] Bullet point 4. This placeholder will be replaced with the reviewed.",
+      "[Dummy] Bullet point 5. This placeholder will be replaced with the reviewed.",
+      "[Dummy] Bullet point 6. This placeholder will be replaced with the reviewed."
+    ],
+    "approach_h": "[Dummy] My approach",
+    "approach": "[Dummy] Approach. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so the layout, spacing.",
+    "approach_points": [
+      "[Dummy] Treatment option 1. This placeholder will be replaced with the reviewed.",
+      "[Dummy] Treatment option 2. This placeholder will be replaced with the reviewed.",
+      "[Dummy] Treatment option 3. This placeholder will be replaced with the reviewed.",
+      "[Dummy] Treatment option 4. This placeholder will be replaced with the reviewed.",
+      "[Dummy] Treatment option 5. This placeholder will be replaced with the reviewed.",
+      "[Dummy] Treatment option 6. This placeholder will be replaced with the reviewed."
+    ],
+    "expect_h": "What to expect",
+    "expect": [
+      "[Dummy] Step 1. This placeholder will be replaced with the reviewed text.",
+      "[Dummy] Step 2. This placeholder will be replaced with the reviewed text.",
+      "[Dummy] Step 3. This placeholder will be replaced with the reviewed text.",
+      "[Dummy] Step 4. This placeholder will be replaced with the reviewed text."
+    ],
+    "online_h": "Phone consultation or clinic visit?",
+    "online_text": "[Dummy] Phone or clinic. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so the layout, spacing and line length can be checked with a realistic.",
+    "faqs": [
+      {
+        "q": "[Dummy] Frequently asked question 1 about infertility treatment?",
+        "a": "[Dummy] Answer 1. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so the layout."
+      },
+      {
+        "q": "[Dummy] Frequently asked question 2 about infertility treatment?",
+        "a": "[Dummy] Answer 2. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so the layout."
+      },
+      {
+        "q": "[Dummy] Frequently asked question 3 about infertility treatment?",
+        "a": "[Dummy] Answer 3. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so."
+      },
+      {
+        "q": "[Dummy] Frequently asked question 4 about infertility treatment?",
+        "a": "[Dummy] Answer 4. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so the layout."
+      },
+      {
+        "q": "[Dummy] Frequently asked question 5 about infertility treatment?",
+        "a": "[Dummy] Answer 5. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so."
+      }
+    ],
+    "related": [
+      "ivf-icsi",
+      "male-infertility",
+      "pcos-management",
+      "repeated-ivf-failure"
+    ],
+    "keywords": []
+  },
+  {
+    "slug": "ivf-icsi",
+    "name": "IVF and ICSI",
+    "category": "fertility",
+    "schemaType": "MedicalTherapy",
+    "online": "Partly",
+    "onlineNote": "[Dummy] Note on what can be done by phone for ivf and icsi.",
+    "title": "IVF and ICSI | Dr. Sanchari Pal",
+    "meta": "[Dummy] Meta description for IVF and ICSI. This placeholder will be replaced with the reviewed text from the Google Sheet. It is.",
+    "h1": "IVF and ICSI",
+    "intro": "[Dummy] Intro for IVF and ICSI. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so.",
+    "what_h": "[Dummy] What is ivf and icsi?",
+    "what": "[Dummy] What it is. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so the layout, spacing and line length can be checked with a realistic amount of text. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so the layout, spacing and line length can be checked with a realistic amount of text. This placeholder.",
+    "signs_h": "[Dummy] Who this is for",
+    "signs": [
+      "[Dummy] Bullet point 1. This placeholder will be replaced with the reviewed.",
+      "[Dummy] Bullet point 2. This placeholder will be replaced with the reviewed.",
+      "[Dummy] Bullet point 3. This placeholder will be replaced with the reviewed.",
+      "[Dummy] Bullet point 4. This placeholder will be replaced with the reviewed.",
+      "[Dummy] Bullet point 5. This placeholder will be replaced with the reviewed.",
+      "[Dummy] Bullet point 6. This placeholder will be replaced with the reviewed."
+    ],
+    "approach_h": "[Dummy] My approach",
+    "approach": "[Dummy] Approach. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so the layout, spacing and.",
+    "approach_points": [
+      "[Dummy] Treatment option 1. This placeholder will be replaced with the reviewed.",
+      "[Dummy] Treatment option 2. This placeholder will be replaced with the reviewed.",
+      "[Dummy] Treatment option 3. This placeholder will be replaced with the reviewed.",
+      "[Dummy] Treatment option 4. This placeholder will be replaced with the reviewed.",
+      "[Dummy] Treatment option 5. This placeholder will be replaced with the reviewed.",
+      "[Dummy] Treatment option 6. This placeholder will be replaced with the reviewed."
+    ],
+    "expect_h": "What to expect",
+    "expect": [
+      "[Dummy] Step 1. This placeholder will be replaced with the reviewed text.",
+      "[Dummy] Step 2. This placeholder will be replaced with the reviewed text.",
+      "[Dummy] Step 3. This placeholder will be replaced with the reviewed text.",
+      "[Dummy] Step 4. This placeholder will be replaced with the reviewed text.",
+      "[Dummy] Step 5. This placeholder will be replaced with the reviewed text."
+    ],
+    "online_h": "Phone consultation or clinic visit?",
+    "online_text": "[Dummy] Phone or clinic. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so the layout, spacing and line length can be checked with a realistic amount of text. This placeholder will be replaced with the reviewed.",
+    "faqs": [
+      {
+        "q": "[Dummy] Frequently asked question 1 about ivf and icsi?",
+        "a": "[Dummy] Answer 1. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so the layout, spacing and line length can."
+      },
+      {
+        "q": "[Dummy] Frequently asked question 2 about ivf and icsi?",
+        "a": "[Dummy] Answer 2. This placeholder will be replaced with the reviewed text from the Google Sheet. It is."
+      },
+      {
+        "q": "[Dummy] Frequently asked question 3 about ivf and icsi?",
+        "a": "[Dummy] Answer 3. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so the layout, spacing and line length can."
+      },
+      {
+        "q": "[Dummy] Frequently asked question 4 about ivf and icsi?",
+        "a": "[Dummy] Answer 4. This placeholder will be replaced with the reviewed text from the Google Sheet. It is."
+      },
+      {
+        "q": "[Dummy] Frequently asked question 5 about ivf and icsi?",
+        "a": "[Dummy] Answer 5. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so the."
+      }
+    ],
+    "related": [
+      "infertility-treatment",
+      "egg-freezing",
+      "repeated-ivf-failure",
+      "male-infertility"
+    ],
+    "keywords": []
+  },
+  {
+    "slug": "male-infertility",
+    "name": "Male infertility",
+    "category": "fertility",
+    "schemaType": "MedicalTherapy",
+    "online": "Partly",
+    "onlineNote": "[Dummy] Note on what can be done by phone for male infertility.",
+    "title": "Male infertility | Dr. Sanchari Pal",
+    "meta": "[Dummy] Meta description for Male infertility. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here.",
+    "h1": "Male infertility",
+    "intro": "[Dummy] Intro for Male infertility. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so the layout, spacing and.",
+    "what_h": "[Dummy] What is male infertility?",
+    "what": "[Dummy] What it is. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so the layout, spacing and line length can be checked with a realistic amount of text. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here.",
+    "signs_h": "[Dummy] Who this is for",
+    "signs": [
+      "[Dummy] Bullet point 1. This placeholder will be replaced with the reviewed.",
+      "[Dummy] Bullet point 2. This placeholder will be replaced with the reviewed.",
+      "[Dummy] Bullet point 3. This placeholder will be replaced with the reviewed.",
+      "[Dummy] Bullet point 4. This placeholder will be replaced with the reviewed.",
+      "[Dummy] Bullet point 5. This placeholder will be replaced with the reviewed."
+    ],
+    "approach_h": "[Dummy] My approach",
+    "approach": "[Dummy] Approach. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so the layout, spacing.",
+    "approach_points": [
+      "[Dummy] Treatment option 1. This placeholder will be replaced with the reviewed.",
+      "[Dummy] Treatment option 2. This placeholder will be replaced with the reviewed.",
+      "[Dummy] Treatment option 3. This placeholder will be replaced with the reviewed.",
+      "[Dummy] Treatment option 4. This placeholder will be replaced with the reviewed.",
+      "[Dummy] Treatment option 5. This placeholder will be replaced with the reviewed.",
+      "[Dummy] Treatment option 6. This placeholder will be replaced with the reviewed."
+    ],
+    "expect_h": "What to expect",
+    "expect": [
+      "[Dummy] Step 1. This placeholder will be replaced with the reviewed text.",
+      "[Dummy] Step 2. This placeholder will be replaced with the reviewed text.",
+      "[Dummy] Step 3. This placeholder will be replaced with the reviewed text."
+    ],
+    "online_h": "Phone consultation or clinic visit?",
+    "online_text": "[Dummy] Phone or clinic. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so the layout, spacing and line length can be checked with a realistic amount.",
+    "faqs": [
+      {
+        "q": "[Dummy] Frequently asked question 1 about male infertility?",
+        "a": "[Dummy] Answer 1. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so the layout."
+      },
+      {
+        "q": "[Dummy] Frequently asked question 2 about male infertility?",
+        "a": "[Dummy] Answer 2. This placeholder will be replaced with the reviewed text from the Google."
+      },
+      {
+        "q": "[Dummy] Frequently asked question 3 about male infertility?",
+        "a": "[Dummy] Answer 3. This placeholder will be replaced with the reviewed text from the Google Sheet. It."
+      },
+      {
+        "q": "[Dummy] Frequently asked question 4 about male infertility?",
+        "a": "[Dummy] Answer 4. This placeholder will be replaced with the reviewed text from the Google Sheet. It."
+      }
+    ],
+    "related": [
+      "infertility-treatment",
+      "ivf-icsi",
+      "genetic-counselling"
+    ],
+    "keywords": []
+  },
+  {
+    "slug": "egg-freezing",
+    "name": "Egg freezing and egg retrieval",
+    "category": "fertility",
+    "schemaType": "MedicalTherapy",
+    "online": "Partly",
+    "onlineNote": "[Dummy] Note on what can be done by phone for egg freezing and egg retrieval.",
+    "title": "Egg freezing and egg retrieval | Dr. Sanchari Pal",
+    "meta": "[Dummy] Meta description for Egg freezing and egg retrieval. This placeholder will be replaced with the reviewed text from the Google Sheet.",
+    "h1": "Egg freezing and egg retrieval",
+    "intro": "[Dummy] Intro for Egg freezing and egg retrieval. This placeholder will be replaced with the reviewed text from the Google Sheet. It.",
+    "what_h": "[Dummy] What is egg freezing and egg retrieval?",
+    "what": "[Dummy] What it is. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so the layout, spacing and line length can be checked with a realistic amount of text. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so the layout, spacing and line length can be checked with a realistic amount of text. This placeholder will be replaced with the.",
+    "signs_h": "[Dummy] Who this is for",
+    "signs": [
+      "[Dummy] Bullet point 1. This placeholder will be replaced with the reviewed.",
+      "[Dummy] Bullet point 2. This placeholder will be replaced with the reviewed.",
+      "[Dummy] Bullet point 3. This placeholder will be replaced with the reviewed.",
+      "[Dummy] Bullet point 4. This placeholder will be replaced with the reviewed.",
+      "[Dummy] Bullet point 5. This placeholder will be replaced with the reviewed."
+    ],
+    "approach_h": "[Dummy] My approach",
+    "approach": "[Dummy] Approach. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so the layout, spacing and line length can.",
+    "approach_points": [
+      "[Dummy] Treatment option 1. This placeholder will be replaced with the reviewed.",
+      "[Dummy] Treatment option 2. This placeholder will be replaced with the reviewed.",
+      "[Dummy] Treatment option 3. This placeholder will be replaced with the reviewed.",
+      "[Dummy] Treatment option 4. This placeholder will be replaced with the reviewed.",
+      "[Dummy] Treatment option 5. This placeholder will be replaced with the reviewed."
+    ],
+    "expect_h": "What to expect",
+    "expect": [
+      "[Dummy] Step 1. This placeholder will be replaced with the reviewed text.",
+      "[Dummy] Step 2. This placeholder will be replaced with the reviewed text.",
+      "[Dummy] Step 3. This placeholder will be replaced with the reviewed text.",
+      "[Dummy] Step 4. This placeholder will be replaced with the reviewed text."
+    ],
+    "online_h": "Phone consultation or clinic visit?",
+    "online_text": "[Dummy] Phone or clinic. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so the layout, spacing and line length can.",
+    "faqs": [
+      {
+        "q": "[Dummy] Frequently asked question 1 about egg freezing and egg retrieval?",
+        "a": "[Dummy] Answer 1. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here."
+      },
+      {
+        "q": "[Dummy] Frequently asked question 2 about egg freezing and egg retrieval?",
+        "a": "[Dummy] Answer 2. This placeholder will be replaced with the reviewed text from the Google Sheet. It is."
+      },
+      {
+        "q": "[Dummy] Frequently asked question 3 about egg freezing and egg retrieval?",
+        "a": "[Dummy] Answer 3. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so."
+      },
+      {
+        "q": "[Dummy] Frequently asked question 4 about egg freezing and egg retrieval?",
+        "a": "[Dummy] Answer 4. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here."
+      }
+    ],
+    "related": [
+      "ivf-icsi",
+      "infertility-treatment",
+      "endometriosis-treatment"
+    ],
+    "keywords": []
+  },
+  {
+    "slug": "repeated-ivf-failure",
+    "name": "Repeated IVF failure",
+    "category": "fertility",
+    "schemaType": "MedicalTherapy",
+    "online": "Partly",
+    "onlineNote": "[Dummy] Note on what can be done by phone for repeated ivf failure.",
+    "title": "Repeated IVF failure | Dr. Sanchari Pal",
+    "meta": "[Dummy] Meta description for Repeated IVF failure. This placeholder will be replaced with the reviewed text from the Google Sheet. It is.",
+    "h1": "Repeated IVF failure",
+    "intro": "[Dummy] Intro for Repeated IVF failure. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so the layout, spacing.",
+    "what_h": "[Dummy] What is repeated ivf failure?",
+    "what": "[Dummy] What it is. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so the layout, spacing and line length can be checked with a realistic amount of text. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so the layout, spacing and line length can be checked with a realistic amount of text. This placeholder will.",
+    "signs_h": "[Dummy] Who this is for",
+    "signs": [
+      "[Dummy] Bullet point 1. This placeholder will be replaced with the reviewed.",
+      "[Dummy] Bullet point 2. This placeholder will be replaced with the reviewed.",
+      "[Dummy] Bullet point 3. This placeholder will be replaced with the reviewed.",
+      "[Dummy] Bullet point 4. This placeholder will be replaced with the reviewed.",
+      "[Dummy] Bullet point 5. This placeholder will be replaced with the reviewed."
+    ],
+    "approach_h": "[Dummy] My approach",
+    "approach": "[Dummy] Approach. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so the layout, spacing and line length can be checked with a realistic amount.",
+    "approach_points": [
+      "[Dummy] Treatment option 1. This placeholder will be replaced with the reviewed.",
+      "[Dummy] Treatment option 2. This placeholder will be replaced with the reviewed.",
+      "[Dummy] Treatment option 3. This placeholder will be replaced with the reviewed.",
+      "[Dummy] Treatment option 4. This placeholder will be replaced with the reviewed.",
+      "[Dummy] Treatment option 5. This placeholder will be replaced with the reviewed.",
+      "[Dummy] Treatment option 6. This placeholder will be replaced with the reviewed."
+    ],
+    "expect_h": "What to expect",
+    "expect": [
+      "[Dummy] Step 1. This placeholder will be replaced with the reviewed text.",
+      "[Dummy] Step 2. This placeholder will be replaced with the reviewed text.",
+      "[Dummy] Step 3. This placeholder will be replaced with the reviewed text."
+    ],
+    "online_h": "Phone consultation or clinic visit?",
+    "online_text": "[Dummy] Phone or clinic. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so the layout, spacing and line length can be checked.",
+    "faqs": [
+      {
+        "q": "[Dummy] Frequently asked question 1 about repeated ivf failure?",
+        "a": "[Dummy] Answer 1. This placeholder will be replaced with the reviewed text from the Google Sheet. It is."
+      },
+      {
+        "q": "[Dummy] Frequently asked question 2 about repeated ivf failure?",
+        "a": "[Dummy] Answer 2. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so the layout."
+      },
+      {
+        "q": "[Dummy] Frequently asked question 3 about repeated ivf failure?",
+        "a": "[Dummy] Answer 3. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so the."
+      },
+      {
+        "q": "[Dummy] Frequently asked question 4 about repeated ivf failure?",
+        "a": "[Dummy] Answer 4. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so the layout, spacing and line."
+      },
+      {
+        "q": "[Dummy] Frequently asked question 5 about repeated ivf failure?",
+        "a": "[Dummy] Answer 5. This placeholder will be replaced with the reviewed text from the Google."
+      }
+    ],
+    "related": [
+      "ivf-icsi",
+      "recurrent-miscarriage",
+      "infertility-treatment",
+      "genetic-counselling"
+    ],
+    "keywords": []
+  },
+  {
+    "slug": "recurrent-miscarriage",
+    "name": "Recurrent miscarriage",
+    "category": "fertility",
+    "schemaType": "MedicalTherapy",
+    "online": "Partly",
+    "onlineNote": "[Dummy] Note on what can be done by phone for recurrent miscarriage.",
+    "title": "Recurrent miscarriage | Dr. Sanchari Pal",
+    "meta": "[Dummy] Meta description for Recurrent miscarriage. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here.",
+    "h1": "Recurrent miscarriage",
+    "intro": "[Dummy] Intro for Recurrent miscarriage. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so the layout, spacing and line length can be checked with a.",
+    "what_h": "[Dummy] What is recurrent miscarriage?",
+    "what": "[Dummy] What it is. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so the layout, spacing and line length can be checked with a realistic amount of text. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so the layout, spacing and line length can be checked with a.",
+    "signs_h": "[Dummy] Who this is for",
+    "signs": [
+      "[Dummy] Bullet point 1. This placeholder will be replaced with the reviewed.",
+      "[Dummy] Bullet point 2. This placeholder will be replaced with the reviewed.",
+      "[Dummy] Bullet point 3. This placeholder will be replaced with the reviewed.",
+      "[Dummy] Bullet point 4. This placeholder will be replaced with the reviewed."
+    ],
+    "approach_h": "[Dummy] My approach",
+    "approach": "[Dummy] Approach. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so the layout, spacing and line length.",
+    "approach_points": [
+      "[Dummy] Treatment option 1. This placeholder will be replaced with the reviewed.",
+      "[Dummy] Treatment option 2. This placeholder will be replaced with the reviewed.",
+      "[Dummy] Treatment option 3. This placeholder will be replaced with the reviewed.",
+      "[Dummy] Treatment option 4. This placeholder will be replaced with the reviewed.",
+      "[Dummy] Treatment option 5. This placeholder will be replaced with the reviewed.",
+      "[Dummy] Treatment option 6. This placeholder will be replaced with the reviewed."
+    ],
+    "expect_h": "What to expect",
+    "expect": [
+      "[Dummy] Step 1. This placeholder will be replaced with the reviewed text.",
+      "[Dummy] Step 2. This placeholder will be replaced with the reviewed text.",
+      "[Dummy] Step 3. This placeholder will be replaced with the reviewed text.",
+      "[Dummy] Step 4. This placeholder will be replaced with the reviewed text."
+    ],
+    "online_h": "Phone consultation or clinic visit?",
+    "online_text": "[Dummy] Phone or clinic. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so.",
+    "faqs": [
+      {
+        "q": "[Dummy] Frequently asked question 1 about recurrent miscarriage?",
+        "a": "[Dummy] Answer 1. This placeholder will be replaced with the reviewed text from the Google Sheet."
+      },
+      {
+        "q": "[Dummy] Frequently asked question 2 about recurrent miscarriage?",
+        "a": "[Dummy] Answer 2. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so the."
+      },
+      {
+        "q": "[Dummy] Frequently asked question 3 about recurrent miscarriage?",
+        "a": "[Dummy] Answer 3. This placeholder will be replaced with the reviewed text from."
+      },
+      {
+        "q": "[Dummy] Frequently asked question 4 about recurrent miscarriage?",
+        "a": "[Dummy] Answer 4. This placeholder will be replaced with the reviewed text from the Google Sheet."
+      },
+      {
+        "q": "[Dummy] Frequently asked question 5 about recurrent miscarriage?",
+        "a": "[Dummy] Answer 5. This placeholder will be replaced with the reviewed text from."
+      }
+    ],
+    "related": [
+      "repeated-ivf-failure",
+      "genetic-counselling",
+      "preconception-counselling",
+      "high-risk-pregnancy"
+    ],
+    "keywords": []
+  },
+  {
+    "slug": "preconception-counselling",
+    "name": "Preconception counselling",
+    "category": "fertility",
+    "schemaType": "MedicalTherapy",
+    "online": "Yes",
+    "onlineNote": "[Dummy] Note on what can be done by phone for preconception counselling.",
+    "title": "Preconception counselling | Dr. Sanchari Pal",
+    "meta": "[Dummy] Meta description for Preconception counselling. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here.",
+    "h1": "Preconception counselling",
+    "intro": "[Dummy] Intro for Preconception counselling. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so the layout.",
+    "what_h": "[Dummy] What is preconception counselling?",
+    "what": "[Dummy] What it is. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so the layout, spacing and line length can be checked with a realistic amount of text. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so the layout, spacing and line length can be.",
+    "signs_h": "[Dummy] Who this is for",
+    "signs": [
+      "[Dummy] Bullet point 1. This placeholder will be replaced with the reviewed.",
+      "[Dummy] Bullet point 2. This placeholder will be replaced with the reviewed.",
+      "[Dummy] Bullet point 3. This placeholder will be replaced with the reviewed.",
+      "[Dummy] Bullet point 4. This placeholder will be replaced with the reviewed.",
+      "[Dummy] Bullet point 5. This placeholder will be replaced with the reviewed."
+    ],
+    "approach_h": "[Dummy] My approach",
+    "approach": "[Dummy] Approach. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so.",
+    "approach_points": [
+      "[Dummy] Treatment option 1. This placeholder will be replaced with the reviewed.",
+      "[Dummy] Treatment option 2. This placeholder will be replaced with the reviewed.",
+      "[Dummy] Treatment option 3. This placeholder will be replaced with the reviewed.",
+      "[Dummy] Treatment option 4. This placeholder will be replaced with the reviewed.",
+      "[Dummy] Treatment option 5. This placeholder will be replaced with the reviewed.",
+      "[Dummy] Treatment option 6. This placeholder will be replaced with the reviewed."
+    ],
+    "expect_h": "What to expect",
+    "expect": [
+      "[Dummy] Step 1. This placeholder will be replaced with the reviewed text.",
+      "[Dummy] Step 2. This placeholder will be replaced with the reviewed text.",
+      "[Dummy] Step 3. This placeholder will be replaced with the reviewed text."
+    ],
+    "online_h": "Phone consultation or clinic visit?",
+    "online_text": "[Dummy] Phone or clinic. This placeholder will be replaced with the reviewed text from the Google Sheet.",
+    "faqs": [
+      {
+        "q": "[Dummy] Frequently asked question 1 about preconception counselling?",
+        "a": "[Dummy] Answer 1. This placeholder will be replaced with the reviewed text from."
+      },
+      {
+        "q": "[Dummy] Frequently asked question 2 about preconception counselling?",
+        "a": "[Dummy] Answer 2. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so."
+      },
+      {
+        "q": "[Dummy] Frequently asked question 3 about preconception counselling?",
+        "a": "[Dummy] Answer 3. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so the layout, spacing and line length."
+      },
+      {
+        "q": "[Dummy] Frequently asked question 4 about preconception counselling?",
+        "a": "[Dummy] Answer 4. This placeholder will be replaced with the reviewed text from the Google."
+      }
+    ],
+    "related": [
+      "prenatal-counselling",
+      "genetic-counselling",
+      "pcos-management",
+      "infertility-treatment"
+    ],
+    "keywords": []
+  },
+  {
+    "slug": "genetic-counselling",
+    "name": "Genetic counselling in pregnancy",
+    "category": "fertility",
+    "schemaType": "MedicalTherapy",
+    "online": "Yes",
+    "onlineNote": "[Dummy] Note on what can be done by phone for genetic counselling in pregnancy.",
+    "title": "Genetic counselling in pregnancy | Dr. Sanchari Pal",
+    "meta": "[Dummy] Meta description for Genetic counselling in pregnancy. This placeholder will be replaced with the reviewed text from the Google Sheet. It.",
+    "h1": "Genetic counselling in pregnancy",
+    "intro": "[Dummy] Intro for Genetic counselling in pregnancy. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so the layout.",
+    "what_h": "[Dummy] What is genetic counselling in pregnancy?",
+    "what": "[Dummy] What it is. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so the layout, spacing and line length can be checked with a realistic amount of text. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so the layout, spacing and line length can be checked with a realistic amount of text. This placeholder will be replaced with the reviewed.",
+    "signs_h": "[Dummy] Who this is for",
+    "signs": [
+      "[Dummy] Bullet point 1. This placeholder will be replaced with the reviewed.",
+      "[Dummy] Bullet point 2. This placeholder will be replaced with the reviewed.",
+      "[Dummy] Bullet point 3. This placeholder will be replaced with the reviewed.",
+      "[Dummy] Bullet point 4. This placeholder will be replaced with the reviewed.",
+      "[Dummy] Bullet point 5. This placeholder will be replaced with the reviewed.",
+      "[Dummy] Bullet point 6. This placeholder will be replaced with the reviewed."
+    ],
+    "approach_h": "[Dummy] My approach",
+    "approach": "[Dummy] Approach. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so the layout, spacing.",
+    "approach_points": [
+      "[Dummy] Treatment option 1. This placeholder will be replaced with the reviewed.",
+      "[Dummy] Treatment option 2. This placeholder will be replaced with the reviewed.",
+      "[Dummy] Treatment option 3. This placeholder will be replaced with the reviewed.",
+      "[Dummy] Treatment option 4. This placeholder will be replaced with the reviewed.",
+      "[Dummy] Treatment option 5. This placeholder will be replaced with the reviewed."
+    ],
+    "expect_h": "What to expect",
+    "expect": [
+      "[Dummy] Step 1. This placeholder will be replaced with the reviewed text.",
+      "[Dummy] Step 2. This placeholder will be replaced with the reviewed text.",
+      "[Dummy] Step 3. This placeholder will be replaced with the reviewed text."
+    ],
+    "online_h": "Phone consultation or clinic visit?",
+    "online_text": "[Dummy] Phone or clinic. This placeholder will be replaced with the reviewed text from the Google Sheet. It is.",
+    "faqs": [
+      {
+        "q": "[Dummy] Frequently asked question 1 about genetic counselling in pregnancy?",
+        "a": "[Dummy] Answer 1. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so the layout, spacing."
+      },
+      {
+        "q": "[Dummy] Frequently asked question 2 about genetic counselling in pregnancy?",
+        "a": "[Dummy] Answer 2. This placeholder will be replaced with the reviewed text from the Google Sheet. It is."
+      },
+      {
+        "q": "[Dummy] Frequently asked question 3 about genetic counselling in pregnancy?",
+        "a": "[Dummy] Answer 3. This placeholder will be replaced with the reviewed text from the Google."
+      },
+      {
+        "q": "[Dummy] Frequently asked question 4 about genetic counselling in pregnancy?",
+        "a": "[Dummy] Answer 4. This placeholder will be replaced with the reviewed text from the Google Sheet. It."
+      }
+    ],
+    "related": [
+      "prenatal-counselling",
+      "preconception-counselling",
+      "recurrent-miscarriage"
+    ],
+    "keywords": []
+  },
+  {
+    "slug": "laparoscopic-surgery",
+    "name": "Laparoscopic and hysteroscopic surgery",
+    "category": "gynae",
+    "schemaType": "MedicalProcedure",
+    "online": "Partly",
+    "onlineNote": "[Dummy] Note on what can be done by phone for laparoscopic and hysteroscopic surgery.",
+    "title": "Laparoscopic and hysteroscopic surgery | Dr. Sanchari Pal",
+    "meta": "[Dummy] Meta description for Laparoscopic and hysteroscopic surgery. This placeholder will be replaced with the reviewed text from the Google Sheet. I",
+    "h1": "Laparoscopic and hysteroscopic surgery",
+    "intro": "[Dummy] Intro for Laparoscopic and hysteroscopic surgery. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so the layout, spacing and line length can be checked with a realistic.",
+    "what_h": "[Dummy] What is laparoscopic and hysteroscopic surgery?",
+    "what": "[Dummy] What it is. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so the layout, spacing and line length can be checked with a realistic amount of text. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so the layout, spacing and line length can be checked with a realistic amount of text. This placeholder will be replaced with the reviewed text from the Google Sheet.",
+    "signs_h": "[Dummy] Who this is for",
+    "signs": [
+      "[Dummy] Bullet point 1. This placeholder will be replaced with the reviewed.",
+      "[Dummy] Bullet point 2. This placeholder will be replaced with the reviewed.",
+      "[Dummy] Bullet point 3. This placeholder will be replaced with the reviewed.",
+      "[Dummy] Bullet point 4. This placeholder will be replaced with the reviewed.",
+      "[Dummy] Bullet point 5. This placeholder will be replaced with the reviewed.",
+      "[Dummy] Bullet point 6. This placeholder will be replaced with the reviewed."
+    ],
+    "approach_h": "[Dummy] My approach",
+    "approach": "[Dummy] Approach. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so the layout, spacing and line length can be checked with a realistic amount.",
+    "approach_points": [
+      "[Dummy] Treatment option 1. This placeholder will be replaced with the reviewed.",
+      "[Dummy] Treatment option 2. This placeholder will be replaced with the reviewed.",
+      "[Dummy] Treatment option 3. This placeholder will be replaced with the reviewed.",
+      "[Dummy] Treatment option 4. This placeholder will be replaced with the reviewed.",
+      "[Dummy] Treatment option 5. This placeholder will be replaced with the reviewed."
+    ],
+    "expect_h": "What to expect",
+    "expect": [
+      "[Dummy] Step 1. This placeholder will be replaced with the reviewed text.",
+      "[Dummy] Step 2. This placeholder will be replaced with the reviewed text.",
+      "[Dummy] Step 3. This placeholder will be replaced with the reviewed text.",
+      "[Dummy] Step 4. This placeholder will be replaced with the reviewed text.",
+      "[Dummy] Step 5. This placeholder will be replaced with the reviewed text."
+    ],
+    "online_h": "Phone consultation or clinic visit?",
+    "online_text": "[Dummy] Phone or clinic. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so the layout, spacing and line length can be checked with a realistic.",
+    "faqs": [
+      {
+        "q": "[Dummy] Frequently asked question 1 about laparoscopic and hysteroscopic surgery?",
+        "a": "[Dummy] Answer 1. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so the layout, spacing and line length."
+      },
+      {
+        "q": "[Dummy] Frequently asked question 2 about laparoscopic and hysteroscopic surgery?",
+        "a": "[Dummy] Answer 2. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so."
+      },
+      {
+        "q": "[Dummy] Frequently asked question 3 about laparoscopic and hysteroscopic surgery?",
+        "a": "[Dummy] Answer 3. This placeholder will be replaced with the reviewed text from the Google Sheet. It is."
+      },
+      {
+        "q": "[Dummy] Frequently asked question 4 about laparoscopic and hysteroscopic surgery?",
+        "a": "[Dummy] Answer 4. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here."
+      },
+      {
+        "q": "[Dummy] Frequently asked question 5 about laparoscopic and hysteroscopic surgery?",
+        "a": "[Dummy] Answer 5. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so."
+      }
+    ],
+    "related": [
+      "fibroid-treatment",
+      "endometriosis-treatment",
+      "hysterectomy",
+      "3d-pelvic-scan-fibroid-mapping"
+    ],
+    "keywords": []
+  },
+  {
+    "slug": "hysterectomy",
+    "name": "Hysterectomy",
+    "category": "gynae",
+    "schemaType": "MedicalProcedure",
+    "online": "Partly",
+    "onlineNote": "[Dummy] Note on what can be done by phone for hysterectomy.",
+    "title": "Hysterectomy | Dr. Sanchari Pal",
+    "meta": "[Dummy] Meta description for Hysterectomy. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so.",
+    "h1": "Hysterectomy",
+    "intro": "[Dummy] Intro for Hysterectomy. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so the layout, spacing and line length can.",
+    "what_h": "[Dummy] What is hysterectomy?",
+    "what": "[Dummy] What it is. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so the layout, spacing and line length can be checked with a realistic amount of text. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so the layout, spacing and line length can be checked with a realistic amount of text.",
+    "signs_h": "[Dummy] Who this is for",
+    "signs": [
+      "[Dummy] Bullet point 1. This placeholder will be replaced with the reviewed.",
+      "[Dummy] Bullet point 2. This placeholder will be replaced with the reviewed.",
+      "[Dummy] Bullet point 3. This placeholder will be replaced with the reviewed.",
+      "[Dummy] Bullet point 4. This placeholder will be replaced with the reviewed.",
+      "[Dummy] Bullet point 5. This placeholder will be replaced with the reviewed."
+    ],
+    "approach_h": "[Dummy] My approach",
+    "approach": "[Dummy] Approach. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so the layout, spacing and line length can be checked with a realistic amount.",
+    "approach_points": [
+      "[Dummy] Treatment option 1. This placeholder will be replaced with the reviewed.",
+      "[Dummy] Treatment option 2. This placeholder will be replaced with the reviewed.",
+      "[Dummy] Treatment option 3. This placeholder will be replaced with the reviewed.",
+      "[Dummy] Treatment option 4. This placeholder will be replaced with the reviewed.",
+      "[Dummy] Treatment option 5. This placeholder will be replaced with the reviewed."
+    ],
+    "expect_h": "What to expect",
+    "expect": [
+      "[Dummy] Step 1. This placeholder will be replaced with the reviewed text.",
+      "[Dummy] Step 2. This placeholder will be replaced with the reviewed text.",
+      "[Dummy] Step 3. This placeholder will be replaced with the reviewed text.",
+      "[Dummy] Step 4. This placeholder will be replaced with the reviewed text.",
+      "[Dummy] Step 5. This placeholder will be replaced with the reviewed text."
+    ],
+    "online_h": "Phone consultation or clinic visit?",
+    "online_text": "[Dummy] Phone or clinic. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so the layout, spacing and line length can be checked.",
+    "faqs": [
+      {
+        "q": "[Dummy] Frequently asked question 1 about hysterectomy?",
+        "a": "[Dummy] Answer 1. This placeholder will be replaced with the reviewed text from the Google Sheet. It is."
+      },
+      {
+        "q": "[Dummy] Frequently asked question 2 about hysterectomy?",
+        "a": "[Dummy] Answer 2. This placeholder will be replaced with the reviewed text from the Google Sheet. It."
+      },
+      {
+        "q": "[Dummy] Frequently asked question 3 about hysterectomy?",
+        "a": "[Dummy] Answer 3. This placeholder will be replaced with the reviewed text from the."
+      },
+      {
+        "q": "[Dummy] Frequently asked question 4 about hysterectomy?",
+        "a": "[Dummy] Answer 4. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so the layout, spacing."
+      }
+    ],
+    "related": [
+      "fibroid-treatment",
+      "adenomyosis-treatment",
+      "laparoscopic-surgery",
+      "menopause-care"
+    ],
+    "keywords": []
+  },
+  {
+    "slug": "fibroid-treatment",
+    "name": "Fibroid treatment",
+    "category": "gynae",
+    "schemaType": "MedicalProcedure",
+    "online": "Partly",
+    "onlineNote": "[Dummy] Note on what can be done by phone for fibroid treatment.",
+    "title": "Fibroid treatment | Dr. Sanchari Pal",
+    "meta": "[Dummy] Meta description for Fibroid treatment. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here.",
+    "h1": "Fibroid treatment",
+    "intro": "[Dummy] Intro for Fibroid treatment. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so the layout, spacing and line length can.",
+    "what_h": "[Dummy] What is fibroid treatment?",
+    "what": "[Dummy] What it is. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so the layout, spacing and line length can be checked with a realistic amount of text. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so the layout, spacing and line length can.",
+    "signs_h": "[Dummy] Who this is for",
+    "signs": [
+      "[Dummy] Bullet point 1. This placeholder will be replaced with the reviewed.",
+      "[Dummy] Bullet point 2. This placeholder will be replaced with the reviewed.",
+      "[Dummy] Bullet point 3. This placeholder will be replaced with the reviewed.",
+      "[Dummy] Bullet point 4. This placeholder will be replaced with the reviewed.",
+      "[Dummy] Bullet point 5. This placeholder will be replaced with the reviewed."
+    ],
+    "approach_h": "[Dummy] My approach",
+    "approach": "[Dummy] Approach. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so the layout.",
+    "approach_points": [
+      "[Dummy] Treatment option 1. This placeholder will be replaced with the reviewed.",
+      "[Dummy] Treatment option 2. This placeholder will be replaced with the reviewed.",
+      "[Dummy] Treatment option 3. This placeholder will be replaced with the reviewed.",
+      "[Dummy] Treatment option 4. This placeholder will be replaced with the reviewed.",
+      "[Dummy] Treatment option 5. This placeholder will be replaced with the reviewed.",
+      "[Dummy] Treatment option 6. This placeholder will be replaced with the reviewed."
+    ],
+    "expect_h": "What to expect",
+    "expect": [
+      "[Dummy] Step 1. This placeholder will be replaced with the reviewed text.",
+      "[Dummy] Step 2. This placeholder will be replaced with the reviewed text.",
+      "[Dummy] Step 3. This placeholder will be replaced with the reviewed text.",
+      "[Dummy] Step 4. This placeholder will be replaced with the reviewed text."
+    ],
+    "online_h": "Phone consultation or clinic visit?",
+    "online_text": "[Dummy] Phone or clinic. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so the layout, spacing and line length can be checked.",
+    "faqs": [
+      {
+        "q": "[Dummy] Frequently asked question 1 about fibroid treatment?",
+        "a": "[Dummy] Answer 1. This placeholder will be replaced with the reviewed text."
+      },
+      {
+        "q": "[Dummy] Frequently asked question 2 about fibroid treatment?",
+        "a": "[Dummy] Answer 2. This placeholder will be replaced with the reviewed text from the Google Sheet."
+      },
+      {
+        "q": "[Dummy] Frequently asked question 3 about fibroid treatment?",
+        "a": "[Dummy] Answer 3. This placeholder will be replaced with the reviewed text from the Google Sheet. It."
+      },
+      {
+        "q": "[Dummy] Frequently asked question 4 about fibroid treatment?",
+        "a": "[Dummy] Answer 4. This placeholder will be replaced with the reviewed text."
+      },
+      {
+        "q": "[Dummy] Frequently asked question 5 about fibroid treatment?",
+        "a": "[Dummy] Answer 5. This placeholder will be replaced with the reviewed text from."
+      }
+    ],
+    "related": [
+      "3d-pelvic-scan-fibroid-mapping",
+      "laparoscopic-surgery",
+      "hysterectomy",
+      "mirena-insertion"
+    ],
+    "keywords": []
+  },
+  {
+    "slug": "endometriosis-treatment",
+    "name": "Endometriosis treatment",
+    "category": "gynae",
+    "schemaType": "MedicalProcedure",
+    "online": "Partly",
+    "onlineNote": "[Dummy] Note on what can be done by phone for endometriosis treatment.",
+    "title": "Endometriosis treatment | Dr. Sanchari Pal",
+    "meta": "[Dummy] Meta description for Endometriosis treatment. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here.",
+    "h1": "Endometriosis treatment",
+    "intro": "[Dummy] Intro for Endometriosis treatment. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so the layout, spacing and line length can.",
+    "what_h": "[Dummy] What is endometriosis treatment?",
+    "what": "[Dummy] What it is. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so the layout, spacing and line length can be checked with a realistic amount of text. This placeholder will be replaced with the reviewed text from the Google Sheet. It is.",
+    "signs_h": "[Dummy] Who this is for",
+    "signs": [
+      "[Dummy] Bullet point 1. This placeholder will be replaced with the reviewed.",
+      "[Dummy] Bullet point 2. This placeholder will be replaced with the reviewed.",
+      "[Dummy] Bullet point 3. This placeholder will be replaced with the reviewed.",
+      "[Dummy] Bullet point 4. This placeholder will be replaced with the reviewed.",
+      "[Dummy] Bullet point 5. This placeholder will be replaced with the reviewed.",
+      "[Dummy] Bullet point 6. This placeholder will be replaced with the reviewed."
+    ],
+    "approach_h": "[Dummy] My approach",
+    "approach": "[Dummy] Approach. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so the layout, spacing and line length.",
+    "approach_points": [
+      "[Dummy] Treatment option 1. This placeholder will be replaced with the reviewed.",
+      "[Dummy] Treatment option 2. This placeholder will be replaced with the reviewed.",
+      "[Dummy] Treatment option 3. This placeholder will be replaced with the reviewed.",
+      "[Dummy] Treatment option 4. This placeholder will be replaced with the reviewed.",
+      "[Dummy] Treatment option 5. This placeholder will be replaced with the reviewed."
+    ],
+    "expect_h": "What to expect",
+    "expect": [
+      "[Dummy] Step 1. This placeholder will be replaced with the reviewed text.",
+      "[Dummy] Step 2. This placeholder will be replaced with the reviewed text.",
+      "[Dummy] Step 3. This placeholder will be replaced with the reviewed text.",
+      "[Dummy] Step 4. This placeholder will be replaced with the reviewed text."
+    ],
+    "online_h": "Phone consultation or clinic visit?",
+    "online_text": "[Dummy] Phone or clinic. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so the layout, spacing and line.",
+    "faqs": [
+      {
+        "q": "[Dummy] Frequently asked question 1 about endometriosis treatment?",
+        "a": "[Dummy] Answer 1. This placeholder will be replaced with the reviewed text from the Google Sheet. It."
+      },
+      {
+        "q": "[Dummy] Frequently asked question 2 about endometriosis treatment?",
+        "a": "[Dummy] Answer 2. This placeholder will be replaced with the reviewed text from the."
+      },
+      {
+        "q": "[Dummy] Frequently asked question 3 about endometriosis treatment?",
+        "a": "[Dummy] Answer 3. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here."
+      },
+      {
+        "q": "[Dummy] Frequently asked question 4 about endometriosis treatment?",
+        "a": "[Dummy] Answer 4. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here."
+      }
+    ],
+    "related": [
+      "adenomyosis-treatment",
+      "laparoscopic-surgery",
+      "infertility-treatment",
+      "egg-freezing"
+    ],
+    "keywords": []
+  },
+  {
+    "slug": "adenomyosis-treatment",
+    "name": "Adenomyosis treatment",
+    "category": "gynae",
+    "schemaType": "MedicalProcedure",
+    "online": "Partly",
+    "onlineNote": "[Dummy] Note on what can be done by phone for adenomyosis treatment.",
+    "title": "Adenomyosis treatment | Dr. Sanchari Pal",
+    "meta": "[Dummy] Meta description for Adenomyosis treatment. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here.",
+    "h1": "Adenomyosis treatment",
+    "intro": "[Dummy] Intro for Adenomyosis treatment. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so the layout, spacing and line length.",
+    "what_h": "[Dummy] What is adenomyosis treatment?",
+    "what": "[Dummy] What it is. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so the layout, spacing and line length can be checked with a realistic amount of text. This placeholder will be replaced with the reviewed text from the Google Sheet.",
+    "signs_h": "[Dummy] Who this is for",
+    "signs": [
+      "[Dummy] Bullet point 1. This placeholder will be replaced with the reviewed.",
+      "[Dummy] Bullet point 2. This placeholder will be replaced with the reviewed.",
+      "[Dummy] Bullet point 3. This placeholder will be replaced with the reviewed.",
+      "[Dummy] Bullet point 4. This placeholder will be replaced with the reviewed.",
+      "[Dummy] Bullet point 5. This placeholder will be replaced with the reviewed."
+    ],
+    "approach_h": "[Dummy] My approach",
+    "approach": "[Dummy] Approach. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so the layout, spacing.",
+    "approach_points": [
+      "[Dummy] Treatment option 1. This placeholder will be replaced with the reviewed.",
+      "[Dummy] Treatment option 2. This placeholder will be replaced with the reviewed.",
+      "[Dummy] Treatment option 3. This placeholder will be replaced with the reviewed.",
+      "[Dummy] Treatment option 4. This placeholder will be replaced with the reviewed.",
+      "[Dummy] Treatment option 5. This placeholder will be replaced with the reviewed."
+    ],
+    "expect_h": "What to expect",
+    "expect": [
+      "[Dummy] Step 1. This placeholder will be replaced with the reviewed text.",
+      "[Dummy] Step 2. This placeholder will be replaced with the reviewed text.",
+      "[Dummy] Step 3. This placeholder will be replaced with the reviewed text."
+    ],
+    "online_h": "Phone consultation or clinic visit?",
+    "online_text": "[Dummy] Phone or clinic. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so the layout, spacing and line length.",
+    "faqs": [
+      {
+        "q": "[Dummy] Frequently asked question 1 about adenomyosis treatment?",
+        "a": "[Dummy] Answer 1. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so the."
+      },
+      {
+        "q": "[Dummy] Frequently asked question 2 about adenomyosis treatment?",
+        "a": "[Dummy] Answer 2. This placeholder will be replaced with the reviewed text from the Google."
+      },
+      {
+        "q": "[Dummy] Frequently asked question 3 about adenomyosis treatment?",
+        "a": "[Dummy] Answer 3. This placeholder will be replaced with the reviewed text."
+      },
+      {
+        "q": "[Dummy] Frequently asked question 4 about adenomyosis treatment?",
+        "a": "[Dummy] Answer 4. This placeholder will be replaced with the reviewed text from the Google Sheet."
+      }
+    ],
+    "related": [
+      "endometriosis-treatment",
+      "fibroid-treatment",
+      "mirena-insertion",
+      "hysterectomy"
+    ],
+    "keywords": []
+  },
+  {
+    "slug": "pcos-management",
+    "name": "PCOS management",
+    "category": "gynae",
+    "schemaType": "MedicalProcedure",
+    "online": "Yes",
+    "onlineNote": "[Dummy] Note on what can be done by phone for pcos management.",
+    "title": "PCOS management | Dr. Sanchari Pal",
+    "meta": "[Dummy] Meta description for PCOS management. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here.",
+    "h1": "PCOS management",
+    "intro": "[Dummy] Intro for PCOS management. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so the layout, spacing and line.",
+    "what_h": "[Dummy] What is pcos management?",
+    "what": "[Dummy] What it is. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so the layout, spacing and line length can be checked with a realistic amount of text. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so the layout, spacing and line length can be checked with a realistic amount of text. This placeholder will be.",
+    "signs_h": "[Dummy] Who this is for",
+    "signs": [
+      "[Dummy] Bullet point 1. This placeholder will be replaced with the reviewed.",
+      "[Dummy] Bullet point 2. This placeholder will be replaced with the reviewed.",
+      "[Dummy] Bullet point 3. This placeholder will be replaced with the reviewed.",
+      "[Dummy] Bullet point 4. This placeholder will be replaced with the reviewed.",
+      "[Dummy] Bullet point 5. This placeholder will be replaced with the reviewed.",
+      "[Dummy] Bullet point 6. This placeholder will be replaced with the reviewed."
+    ],
+    "approach_h": "[Dummy] My approach",
+    "approach": "[Dummy] Approach. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so the layout, spacing and line length can be.",
+    "approach_points": [
+      "[Dummy] Treatment option 1. This placeholder will be replaced with the reviewed.",
+      "[Dummy] Treatment option 2. This placeholder will be replaced with the reviewed.",
+      "[Dummy] Treatment option 3. This placeholder will be replaced with the reviewed.",
+      "[Dummy] Treatment option 4. This placeholder will be replaced with the reviewed.",
+      "[Dummy] Treatment option 5. This placeholder will be replaced with the reviewed."
+    ],
+    "expect_h": "What to expect",
+    "expect": [
+      "[Dummy] Step 1. This placeholder will be replaced with the reviewed text.",
+      "[Dummy] Step 2. This placeholder will be replaced with the reviewed text.",
+      "[Dummy] Step 3. This placeholder will be replaced with the reviewed text."
+    ],
+    "online_h": "Phone consultation or clinic visit?",
+    "online_text": "[Dummy] Phone or clinic. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so.",
+    "faqs": [
+      {
+        "q": "[Dummy] Frequently asked question 1 about pcos management?",
+        "a": "[Dummy] Answer 1. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so the."
+      },
+      {
+        "q": "[Dummy] Frequently asked question 2 about pcos management?",
+        "a": "[Dummy] Answer 2. This placeholder will be replaced with the reviewed text from the."
+      },
+      {
+        "q": "[Dummy] Frequently asked question 3 about pcos management?",
+        "a": "[Dummy] Answer 3. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so the layout, spacing and line length can."
+      },
+      {
+        "q": "[Dummy] Frequently asked question 4 about pcos management?",
+        "a": "[Dummy] Answer 4. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so the."
+      },
+      {
+        "q": "[Dummy] Frequently asked question 5 about pcos management?",
+        "a": "[Dummy] Answer 5. This placeholder will be replaced with the reviewed text from the Google Sheet. It."
+      }
+    ],
+    "related": [
+      "infertility-treatment",
+      "adolescent-gynaecology",
+      "diabetes-in-pregnancy"
+    ],
+    "keywords": []
+  },
+  {
+    "slug": "3d-4d-ultrasound",
+    "name": "3D and 4D ultrasound",
+    "category": "scans",
+    "schemaType": "MedicalTest",
+    "online": "Clinic only",
+    "onlineNote": "[Dummy] Note on what can be done by phone for 3d and 4d ultrasound.",
+    "title": "3D and 4D ultrasound | Dr. Sanchari Pal",
+    "meta": "[Dummy] Meta description for 3D and 4D ultrasound. This placeholder will be replaced with the reviewed text from the Google Sheet. It.",
+    "h1": "3D and 4D ultrasound",
+    "intro": "[Dummy] Intro for 3D and 4D ultrasound. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so the layout, spacing and.",
+    "what_h": "[Dummy] What is 3d and 4d ultrasound?",
+    "what": "[Dummy] What it is. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so the layout, spacing and line length can be checked with a realistic amount of text. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so the layout, spacing and line length can be checked with a realistic amount of text. This placeholder will be replaced with the reviewed text from the.",
+    "signs_h": "[Dummy] Who this is for",
+    "signs": [
+      "[Dummy] Bullet point 1. This placeholder will be replaced with the reviewed.",
+      "[Dummy] Bullet point 2. This placeholder will be replaced with the reviewed.",
+      "[Dummy] Bullet point 3. This placeholder will be replaced with the reviewed.",
+      "[Dummy] Bullet point 4. This placeholder will be replaced with the reviewed.",
+      "[Dummy] Bullet point 5. This placeholder will be replaced with the reviewed."
+    ],
+    "approach_h": "[Dummy] My approach",
+    "approach": "[Dummy] Approach. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so the layout, spacing and line length can.",
+    "approach_points": [
+      "[Dummy] Treatment option 1. This placeholder will be replaced with the reviewed.",
+      "[Dummy] Treatment option 2. This placeholder will be replaced with the reviewed.",
+      "[Dummy] Treatment option 3. This placeholder will be replaced with the reviewed."
+    ],
+    "expect_h": "What to expect",
+    "expect": [
+      "[Dummy] Step 1. This placeholder will be replaced with the reviewed text.",
+      "[Dummy] Step 2. This placeholder will be replaced with the reviewed text.",
+      "[Dummy] Step 3. This placeholder will be replaced with the reviewed text."
+    ],
+    "online_h": "Phone consultation or clinic visit?",
+    "online_text": "[Dummy] Phone or clinic. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so the layout.",
+    "faqs": [
+      {
+        "q": "[Dummy] Frequently asked question 1 about 3d and 4d ultrasound?",
+        "a": "[Dummy] Answer 1. This placeholder will be replaced with the reviewed text from the Google Sheet. It."
+      },
+      {
+        "q": "[Dummy] Frequently asked question 2 about 3d and 4d ultrasound?",
+        "a": "[Dummy] Answer 2. This placeholder will be replaced with the reviewed text from the Google Sheet."
+      },
+      {
+        "q": "[Dummy] Frequently asked question 3 about 3d and 4d ultrasound?",
+        "a": "[Dummy] Answer 3. This placeholder will be replaced with the reviewed text."
+      },
+      {
+        "q": "[Dummy] Frequently asked question 4 about 3d and 4d ultrasound?",
+        "a": "[Dummy] Answer 4. This placeholder will be replaced with the reviewed text from the Google Sheet."
+      }
+    ],
+    "related": [
+      "transvaginal-ultrasound",
+      "3d-pelvic-scan-fibroid-mapping",
+      "high-risk-pregnancy"
+    ],
+    "keywords": []
+  },
+  {
+    "slug": "transvaginal-ultrasound",
+    "name": "Transvaginal ultrasound",
+    "category": "scans",
+    "schemaType": "MedicalTest",
+    "online": "Clinic only",
+    "onlineNote": "[Dummy] Note on what can be done by phone for transvaginal ultrasound.",
+    "title": "Transvaginal ultrasound | Dr. Sanchari Pal",
+    "meta": "[Dummy] Meta description for Transvaginal ultrasound. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here.",
+    "h1": "Transvaginal ultrasound",
+    "intro": "[Dummy] Intro for Transvaginal ultrasound. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so the layout, spacing and.",
+    "what_h": "[Dummy] What is transvaginal ultrasound?",
+    "what": "[Dummy] What it is. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so the layout, spacing and line length can be checked with a realistic amount of text. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so the layout, spacing and.",
+    "signs_h": "[Dummy] Who this is for",
+    "signs": [
+      "[Dummy] Bullet point 1. This placeholder will be replaced with the reviewed.",
+      "[Dummy] Bullet point 2. This placeholder will be replaced with the reviewed.",
+      "[Dummy] Bullet point 3. This placeholder will be replaced with the reviewed.",
+      "[Dummy] Bullet point 4. This placeholder will be replaced with the reviewed.",
+      "[Dummy] Bullet point 5. This placeholder will be replaced with the reviewed.",
+      "[Dummy] Bullet point 6. This placeholder will be replaced with the reviewed."
+    ],
+    "approach_h": "[Dummy] My approach",
+    "approach": "[Dummy] Approach. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so the layout, spacing and line.",
+    "approach_points": [
+      "[Dummy] Treatment option 1. This placeholder will be replaced with the reviewed.",
+      "[Dummy] Treatment option 2. This placeholder will be replaced with the reviewed.",
+      "[Dummy] Treatment option 3. This placeholder will be replaced with the reviewed."
+    ],
+    "expect_h": "What to expect",
+    "expect": [
+      "[Dummy] Step 1. This placeholder will be replaced with the reviewed text.",
+      "[Dummy] Step 2. This placeholder will be replaced with the reviewed text.",
+      "[Dummy] Step 3. This placeholder will be replaced with the reviewed text.",
+      "[Dummy] Step 4. This placeholder will be replaced with the reviewed text."
+    ],
+    "online_h": "Phone consultation or clinic visit?",
+    "online_text": "[Dummy] Phone or clinic. This placeholder will be replaced with the reviewed text from the Google Sheet.",
+    "faqs": [
+      {
+        "q": "[Dummy] Frequently asked question 1 about transvaginal ultrasound?",
+        "a": "[Dummy] Answer 1. This placeholder will be replaced with the reviewed text from the Google Sheet. It is."
+      },
+      {
+        "q": "[Dummy] Frequently asked question 2 about transvaginal ultrasound?",
+        "a": "[Dummy] Answer 2. This placeholder will be replaced with the reviewed text from the Google Sheet."
+      },
+      {
+        "q": "[Dummy] Frequently asked question 3 about transvaginal ultrasound?",
+        "a": "[Dummy] Answer 3. This placeholder will be replaced with the reviewed text from the Google Sheet."
+      },
+      {
+        "q": "[Dummy] Frequently asked question 4 about transvaginal ultrasound?",
+        "a": "[Dummy] Answer 4. This placeholder will be replaced with the reviewed text from the Google Sheet."
+      }
+    ],
+    "related": [
+      "3d-4d-ultrasound",
+      "infertility-treatment",
+      "pcos-management"
+    ],
+    "keywords": []
+  },
+  {
+    "slug": "3d-pelvic-scan-fibroid-mapping",
+    "name": "3D pelvic scan and fibroid mapping",
+    "category": "scans",
+    "schemaType": "MedicalTest",
+    "online": "Clinic only",
+    "onlineNote": "[Dummy] Note on what can be done by phone for 3d pelvic scan and fibroid mapping.",
+    "title": "3D pelvic scan and fibroid mapping | Dr. Sanchari Pal",
+    "meta": "[Dummy] Meta description for 3D pelvic scan and fibroid mapping. This placeholder will be replaced with the reviewed text from the Google.",
+    "h1": "3D pelvic scan and fibroid mapping",
+    "intro": "[Dummy] Intro for 3D pelvic scan and fibroid mapping. This placeholder will be replaced with the reviewed text from the Google Sheet.",
+    "what_h": "[Dummy] What is 3d pelvic scan and fibroid mapping?",
+    "what": "[Dummy] What it is. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so the layout, spacing and line length can be checked with a realistic amount of text. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so the layout, spacing and line length can be checked with a realistic amount of text. This.",
+    "signs_h": "[Dummy] Who this is for",
+    "signs": [
+      "[Dummy] Bullet point 1. This placeholder will be replaced with the reviewed.",
+      "[Dummy] Bullet point 2. This placeholder will be replaced with the reviewed.",
+      "[Dummy] Bullet point 3. This placeholder will be replaced with the reviewed.",
+      "[Dummy] Bullet point 4. This placeholder will be replaced with the reviewed.",
+      "[Dummy] Bullet point 5. This placeholder will be replaced with the reviewed."
+    ],
+    "approach_h": "[Dummy] My approach",
+    "approach": "[Dummy] Approach. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so the layout, spacing and line.",
+    "approach_points": [
+      "[Dummy] Treatment option 1. This placeholder will be replaced with the reviewed.",
+      "[Dummy] Treatment option 2. This placeholder will be replaced with the reviewed.",
+      "[Dummy] Treatment option 3. This placeholder will be replaced with the reviewed."
+    ],
+    "expect_h": "What to expect",
+    "expect": [
+      "[Dummy] Step 1. This placeholder will be replaced with the reviewed text.",
+      "[Dummy] Step 2. This placeholder will be replaced with the reviewed text.",
+      "[Dummy] Step 3. This placeholder will be replaced with the reviewed text."
+    ],
+    "online_h": "Phone consultation or clinic visit?",
+    "online_text": "[Dummy] Phone or clinic. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so.",
+    "faqs": [
+      {
+        "q": "[Dummy] Frequently asked question 1 about 3d pelvic scan and fibroid mapping?",
+        "a": "[Dummy] Answer 1. This placeholder will be replaced with the reviewed text from the Google Sheet."
+      },
+      {
+        "q": "[Dummy] Frequently asked question 2 about 3d pelvic scan and fibroid mapping?",
+        "a": "[Dummy] Answer 2. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so the layout, spacing."
+      },
+      {
+        "q": "[Dummy] Frequently asked question 3 about 3d pelvic scan and fibroid mapping?",
+        "a": "[Dummy] Answer 3. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so."
+      },
+      {
+        "q": "[Dummy] Frequently asked question 4 about 3d pelvic scan and fibroid mapping?",
+        "a": "[Dummy] Answer 4. This placeholder will be replaced with the reviewed text from the Google Sheet. It."
+      }
+    ],
+    "related": [
+      "fibroid-treatment",
+      "laparoscopic-surgery",
+      "adenomyosis-treatment",
+      "recurrent-miscarriage"
+    ],
+    "keywords": []
+  },
+  {
+    "slug": "contraception-family-planning",
+    "name": "Contraception and family planning",
+    "category": "contraception",
+    "schemaType": "MedicalTherapy",
+    "online": "Yes",
+    "onlineNote": "[Dummy] Note on what can be done by phone for contraception and family planning.",
+    "title": "Contraception and family planning | Dr. Sanchari Pal",
+    "meta": "[Dummy] Meta description for Contraception and family planning. This placeholder will be replaced with the reviewed text from the Google Sheet. It.",
+    "h1": "Contraception and family planning",
+    "intro": "[Dummy] Intro for Contraception and family planning. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here.",
+    "what_h": "[Dummy] What is contraception and family planning?",
+    "what": "[Dummy] What it is. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so the layout, spacing and line length can be checked with a realistic amount of text. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so the layout, spacing and.",
+    "signs_h": "[Dummy] Who this is for",
+    "signs": [
+      "[Dummy] Bullet point 1. This placeholder will be replaced with the reviewed.",
+      "[Dummy] Bullet point 2. This placeholder will be replaced with the reviewed.",
+      "[Dummy] Bullet point 3. This placeholder will be replaced with the reviewed.",
+      "[Dummy] Bullet point 4. This placeholder will be replaced with the reviewed.",
+      "[Dummy] Bullet point 5. This placeholder will be replaced with the reviewed.",
+      "[Dummy] Bullet point 6. This placeholder will be replaced with the reviewed."
+    ],
+    "approach_h": "[Dummy] My approach",
+    "approach": "[Dummy] Approach. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so the layout, spacing and line length can be checked with a.",
+    "approach_points": [
+      "[Dummy] Treatment option 1. This placeholder will be replaced with the reviewed.",
+      "[Dummy] Treatment option 2. This placeholder will be replaced with the reviewed.",
+      "[Dummy] Treatment option 3. This placeholder will be replaced with the reviewed.",
+      "[Dummy] Treatment option 4. This placeholder will be replaced with the reviewed.",
+      "[Dummy] Treatment option 5. This placeholder will be replaced with the reviewed.",
+      "[Dummy] Treatment option 6. This placeholder will be replaced with the reviewed."
+    ],
+    "expect_h": "What to expect",
+    "expect": [
+      "[Dummy] Step 1. This placeholder will be replaced with the reviewed text.",
+      "[Dummy] Step 2. This placeholder will be replaced with the reviewed text.",
+      "[Dummy] Step 3. This placeholder will be replaced with the reviewed text."
+    ],
+    "online_h": "Phone consultation or clinic visit?",
+    "online_text": "[Dummy] Phone or clinic. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so the layout, spacing.",
+    "faqs": [
+      {
+        "q": "[Dummy] Frequently asked question 1 about contraception and family planning?",
+        "a": "[Dummy] Answer 1. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here."
+      },
+      {
+        "q": "[Dummy] Frequently asked question 2 about contraception and family planning?",
+        "a": "[Dummy] Answer 2. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here."
+      },
+      {
+        "q": "[Dummy] Frequently asked question 3 about contraception and family planning?",
+        "a": "[Dummy] Answer 3. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so the layout."
+      },
+      {
+        "q": "[Dummy] Frequently asked question 4 about contraception and family planning?",
+        "a": "[Dummy] Answer 4. This placeholder will be replaced with the reviewed text from."
+      }
+    ],
+    "related": [
+      "copper-t-insertion",
+      "mirena-insertion",
+      "tubal-ligation",
+      "safe-confidential-mtp"
+    ],
+    "keywords": []
+  },
+  {
+    "slug": "tubal-ligation",
+    "name": "Tubal ligation",
+    "category": "contraception",
+    "schemaType": "MedicalTherapy",
+    "online": "Partly",
+    "onlineNote": "[Dummy] Note on what can be done by phone for tubal ligation.",
+    "title": "Tubal ligation | Dr. Sanchari Pal",
+    "meta": "[Dummy] Meta description for Tubal ligation. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here.",
+    "h1": "Tubal ligation",
+    "intro": "[Dummy] Intro for Tubal ligation. This placeholder will be replaced with the reviewed text from the Google Sheet. It.",
+    "what_h": "[Dummy] What is tubal ligation?",
+    "what": "[Dummy] What it is. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so the layout, spacing and line length can be checked with a realistic amount of text. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so the layout, spacing and line length can be checked with a.",
+    "signs_h": "[Dummy] Who this is for",
+    "signs": [
+      "[Dummy] Bullet point 1. This placeholder will be replaced with the reviewed.",
+      "[Dummy] Bullet point 2. This placeholder will be replaced with the reviewed.",
+      "[Dummy] Bullet point 3. This placeholder will be replaced with the reviewed.",
+      "[Dummy] Bullet point 4. This placeholder will be replaced with the reviewed."
+    ],
+    "approach_h": "[Dummy] My approach",
+    "approach": "[Dummy] Approach. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so the layout, spacing and.",
+    "approach_points": [
+      "[Dummy] Treatment option 1. This placeholder will be replaced with the reviewed.",
+      "[Dummy] Treatment option 2. This placeholder will be replaced with the reviewed.",
+      "[Dummy] Treatment option 3. This placeholder will be replaced with the reviewed.",
+      "[Dummy] Treatment option 4. This placeholder will be replaced with the reviewed."
+    ],
+    "expect_h": "What to expect",
+    "expect": [
+      "[Dummy] Step 1. This placeholder will be replaced with the reviewed text.",
+      "[Dummy] Step 2. This placeholder will be replaced with the reviewed text.",
+      "[Dummy] Step 3. This placeholder will be replaced with the reviewed text.",
+      "[Dummy] Step 4. This placeholder will be replaced with the reviewed text."
+    ],
+    "online_h": "Phone consultation or clinic visit?",
+    "online_text": "[Dummy] Phone or clinic. This placeholder will be replaced with the reviewed text from.",
+    "faqs": [
+      {
+        "q": "[Dummy] Frequently asked question 1 about tubal ligation?",
+        "a": "[Dummy] Answer 1. This placeholder will be replaced with the reviewed text from the."
+      },
+      {
+        "q": "[Dummy] Frequently asked question 2 about tubal ligation?",
+        "a": "[Dummy] Answer 2. This placeholder will be replaced with the reviewed text."
+      },
+      {
+        "q": "[Dummy] Frequently asked question 3 about tubal ligation?",
+        "a": "[Dummy] Answer 3. This placeholder will be replaced with the reviewed text from the Google Sheet."
+      },
+      {
+        "q": "[Dummy] Frequently asked question 4 about tubal ligation?",
+        "a": "[Dummy] Answer 4. This placeholder will be replaced with the reviewed text."
+      }
+    ],
+    "related": [
+      "contraception-family-planning",
+      "copper-t-insertion",
+      "caesarean-section"
+    ],
+    "keywords": []
+  },
+  {
+    "slug": "mirena-insertion",
+    "name": "Mirena (hormonal IUD) insertion",
+    "category": "contraception",
+    "schemaType": "MedicalTherapy",
+    "online": "Partly",
+    "onlineNote": "[Dummy] Note on what can be done by phone for mirena (hormonal iud) insertion.",
+    "title": "Mirena (hormonal IUD) insertion | Dr. Sanchari Pal",
+    "meta": "[Dummy] Meta description for Mirena (hormonal IUD) insertion. This placeholder will be replaced with the reviewed text from the Google Sheet. It.",
+    "h1": "Mirena (hormonal IUD) insertion",
+    "intro": "[Dummy] Intro for Mirena (hormonal IUD) insertion. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so the layout, spacing and line.",
+    "what_h": "[Dummy] What is mirena (hormonal iud) insertion?",
+    "what": "[Dummy] What it is. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so the layout, spacing and line length can be checked with a realistic amount of text. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so the layout, spacing and line length can be checked with a realistic amount of.",
+    "signs_h": "[Dummy] Who this is for",
+    "signs": [
+      "[Dummy] Bullet point 1. This placeholder will be replaced with the reviewed.",
+      "[Dummy] Bullet point 2. This placeholder will be replaced with the reviewed.",
+      "[Dummy] Bullet point 3. This placeholder will be replaced with the reviewed.",
+      "[Dummy] Bullet point 4. This placeholder will be replaced with the reviewed."
+    ],
+    "approach_h": "[Dummy] My approach",
+    "approach": "[Dummy] Approach. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so the layout, spacing and.",
+    "approach_points": [
+      "[Dummy] Treatment option 1. This placeholder will be replaced with the reviewed.",
+      "[Dummy] Treatment option 2. This placeholder will be replaced with the reviewed.",
+      "[Dummy] Treatment option 3. This placeholder will be replaced with the reviewed.",
+      "[Dummy] Treatment option 4. This placeholder will be replaced with the reviewed."
+    ],
+    "expect_h": "What to expect",
+    "expect": [
+      "[Dummy] Step 1. This placeholder will be replaced with the reviewed text.",
+      "[Dummy] Step 2. This placeholder will be replaced with the reviewed text.",
+      "[Dummy] Step 3. This placeholder will be replaced with the reviewed text.",
+      "[Dummy] Step 4. This placeholder will be replaced with the reviewed text.",
+      "[Dummy] Step 5. This placeholder will be replaced with the reviewed text."
+    ],
+    "online_h": "Phone consultation or clinic visit?",
+    "online_text": "[Dummy] Phone or clinic. This placeholder will be replaced with the reviewed text from the Google Sheet.",
+    "faqs": [
+      {
+        "q": "[Dummy] Frequently asked question 1 about mirena (hormonal iud) insertion?",
+        "a": "[Dummy] Answer 1. This placeholder will be replaced with the reviewed text from the Google Sheet. It is."
+      },
+      {
+        "q": "[Dummy] Frequently asked question 2 about mirena (hormonal iud) insertion?",
+        "a": "[Dummy] Answer 2. This placeholder will be replaced with the reviewed text from the Google."
+      },
+      {
+        "q": "[Dummy] Frequently asked question 3 about mirena (hormonal iud) insertion?",
+        "a": "[Dummy] Answer 3. This placeholder will be replaced with the reviewed text from."
+      },
+      {
+        "q": "[Dummy] Frequently asked question 4 about mirena (hormonal iud) insertion?",
+        "a": "[Dummy] Answer 4. This placeholder will be replaced with the reviewed text from the Google Sheet. It is."
+      }
+    ],
+    "related": [
+      "contraception-family-planning",
+      "adenomyosis-treatment",
+      "fibroid-treatment",
+      "menopause-care"
+    ],
+    "keywords": []
+  },
+  {
+    "slug": "copper-t-insertion",
+    "name": "Copper T insertion",
+    "category": "contraception",
+    "schemaType": "MedicalTherapy",
+    "online": "Partly",
+    "onlineNote": "[Dummy] Note on what can be done by phone for copper t insertion.",
+    "title": "Copper T insertion | Dr. Sanchari Pal",
+    "meta": "[Dummy] Meta description for Copper T insertion. This placeholder will be replaced with the reviewed text from the Google Sheet. It is.",
+    "h1": "Copper T insertion",
+    "intro": "[Dummy] Intro for Copper T insertion. This placeholder will be replaced with the reviewed text from the Google.",
+    "what_h": "[Dummy] What is copper t insertion?",
+    "what": "[Dummy] What it is. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so the layout, spacing and line length can be checked with a realistic amount of text. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so the layout, spacing and line length can be checked with a realistic amount of text. This placeholder will be replaced.",
+    "signs_h": "[Dummy] Who this is for",
+    "signs": [
+      "[Dummy] Bullet point 1. This placeholder will be replaced with the reviewed.",
+      "[Dummy] Bullet point 2. This placeholder will be replaced with the reviewed.",
+      "[Dummy] Bullet point 3. This placeholder will be replaced with the reviewed.",
+      "[Dummy] Bullet point 4. This placeholder will be replaced with the reviewed."
+    ],
+    "approach_h": "[Dummy] My approach",
+    "approach": "[Dummy] Approach. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so the layout, spacing and line.",
+    "approach_points": [
+      "[Dummy] Treatment option 1. This placeholder will be replaced with the reviewed.",
+      "[Dummy] Treatment option 2. This placeholder will be replaced with the reviewed.",
+      "[Dummy] Treatment option 3. This placeholder will be replaced with the reviewed.",
+      "[Dummy] Treatment option 4. This placeholder will be replaced with the reviewed."
+    ],
+    "expect_h": "What to expect",
+    "expect": [
+      "[Dummy] Step 1. This placeholder will be replaced with the reviewed text.",
+      "[Dummy] Step 2. This placeholder will be replaced with the reviewed text.",
+      "[Dummy] Step 3. This placeholder will be replaced with the reviewed text.",
+      "[Dummy] Step 4. This placeholder will be replaced with the reviewed text.",
+      "[Dummy] Step 5. This placeholder will be replaced with the reviewed text."
+    ],
+    "online_h": "Phone consultation or clinic visit?",
+    "online_text": "[Dummy] Phone or clinic. This placeholder will be replaced with the reviewed text from.",
+    "faqs": [
+      {
+        "q": "[Dummy] Frequently asked question 1 about copper t insertion?",
+        "a": "[Dummy] Answer 1. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so the layout."
+      },
+      {
+        "q": "[Dummy] Frequently asked question 2 about copper t insertion?",
+        "a": "[Dummy] Answer 2. This placeholder will be replaced with the reviewed text."
+      },
+      {
+        "q": "[Dummy] Frequently asked question 3 about copper t insertion?",
+        "a": "[Dummy] Answer 3. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here."
+      },
+      {
+        "q": "[Dummy] Frequently asked question 4 about copper t insertion?",
+        "a": "[Dummy] Answer 4. This placeholder will be replaced with the reviewed text."
+      }
+    ],
+    "related": [
+      "contraception-family-planning",
+      "mirena-insertion",
+      "tubal-ligation"
+    ],
+    "keywords": []
+  },
+  {
+    "slug": "adolescent-gynaecology",
+    "name": "Adolescent gynaecology",
+    "category": "womens-health",
+    "schemaType": "MedicalTherapy",
+    "online": "Yes",
+    "onlineNote": "[Dummy] Note on what can be done by phone for adolescent gynaecology.",
+    "title": "Adolescent gynaecology | Dr. Sanchari Pal",
+    "meta": "[Dummy] Meta description for Adolescent gynaecology. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here.",
+    "h1": "Adolescent gynaecology",
+    "intro": "[Dummy] Intro for Adolescent gynaecology. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so the layout, spacing and.",
+    "what_h": "[Dummy] What is adolescent gynaecology?",
+    "what": "[Dummy] What it is. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so the layout, spacing and line length can be checked with a realistic amount of text. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so the layout, spacing and line length can be checked.",
+    "signs_h": "[Dummy] Who this is for",
+    "signs": [
+      "[Dummy] Bullet point 1. This placeholder will be replaced with the reviewed.",
+      "[Dummy] Bullet point 2. This placeholder will be replaced with the reviewed.",
+      "[Dummy] Bullet point 3. This placeholder will be replaced with the reviewed.",
+      "[Dummy] Bullet point 4. This placeholder will be replaced with the reviewed.",
+      "[Dummy] Bullet point 5. This placeholder will be replaced with the reviewed.",
+      "[Dummy] Bullet point 6. This placeholder will be replaced with the reviewed."
+    ],
+    "approach_h": "[Dummy] My approach",
+    "approach": "[Dummy] Approach. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so the layout, spacing and line length.",
+    "approach_points": [
+      "[Dummy] Treatment option 1. This placeholder will be replaced with the reviewed.",
+      "[Dummy] Treatment option 2. This placeholder will be replaced with the reviewed.",
+      "[Dummy] Treatment option 3. This placeholder will be replaced with the reviewed.",
+      "[Dummy] Treatment option 4. This placeholder will be replaced with the reviewed.",
+      "[Dummy] Treatment option 5. This placeholder will be replaced with the reviewed."
+    ],
+    "expect_h": "What to expect",
+    "expect": [
+      "[Dummy] Step 1. This placeholder will be replaced with the reviewed text.",
+      "[Dummy] Step 2. This placeholder will be replaced with the reviewed text.",
+      "[Dummy] Step 3. This placeholder will be replaced with the reviewed text."
+    ],
+    "online_h": "Phone consultation or clinic visit?",
+    "online_text": "[Dummy] Phone or clinic. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so the layout, spacing and line length.",
+    "faqs": [
+      {
+        "q": "[Dummy] Frequently asked question 1 about adolescent gynaecology?",
+        "a": "[Dummy] Answer 1. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so the layout."
+      },
+      {
+        "q": "[Dummy] Frequently asked question 2 about adolescent gynaecology?",
+        "a": "[Dummy] Answer 2. This placeholder will be replaced with the reviewed text from the Google."
+      },
+      {
+        "q": "[Dummy] Frequently asked question 3 about adolescent gynaecology?",
+        "a": "[Dummy] Answer 3. This placeholder will be replaced with the reviewed text."
+      },
+      {
+        "q": "[Dummy] Frequently asked question 4 about adolescent gynaecology?",
+        "a": "[Dummy] Answer 4. This placeholder will be replaced with the reviewed text."
+      }
+    ],
+    "related": [
+      "pcos-management",
+      "hpv-vaccination",
+      "endometriosis-treatment"
+    ],
+    "keywords": []
+  },
+  {
+    "slug": "menopause-care",
+    "name": "Menopause care",
+    "category": "womens-health",
+    "schemaType": "MedicalTherapy",
+    "online": "Yes",
+    "onlineNote": "[Dummy] Note on what can be done by phone for menopause care.",
+    "title": "Menopause care | Dr. Sanchari Pal",
+    "meta": "[Dummy] Meta description for Menopause care. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here.",
+    "h1": "Menopause care",
+    "intro": "[Dummy] Intro for Menopause care. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so the layout, spacing and.",
+    "what_h": "[Dummy] What is menopause care?",
+    "what": "[Dummy] What it is. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so the layout, spacing and line length can be checked with a realistic amount of text. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so the layout, spacing and line length can be checked with a realistic amount of.",
+    "signs_h": "[Dummy] Who this is for",
+    "signs": [
+      "[Dummy] Bullet point 1. This placeholder will be replaced with the reviewed.",
+      "[Dummy] Bullet point 2. This placeholder will be replaced with the reviewed.",
+      "[Dummy] Bullet point 3. This placeholder will be replaced with the reviewed.",
+      "[Dummy] Bullet point 4. This placeholder will be replaced with the reviewed.",
+      "[Dummy] Bullet point 5. This placeholder will be replaced with the reviewed.",
+      "[Dummy] Bullet point 6. This placeholder will be replaced with the reviewed."
+    ],
+    "approach_h": "[Dummy] My approach",
+    "approach": "[Dummy] Approach. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so the layout, spacing and line length can be checked with a realistic amount.",
+    "approach_points": [
+      "[Dummy] Treatment option 1. This placeholder will be replaced with the reviewed.",
+      "[Dummy] Treatment option 2. This placeholder will be replaced with the reviewed.",
+      "[Dummy] Treatment option 3. This placeholder will be replaced with the reviewed.",
+      "[Dummy] Treatment option 4. This placeholder will be replaced with the reviewed.",
+      "[Dummy] Treatment option 5. This placeholder will be replaced with the reviewed.",
+      "[Dummy] Treatment option 6. This placeholder will be replaced with the reviewed."
+    ],
+    "expect_h": "What to expect",
+    "expect": [
+      "[Dummy] Step 1. This placeholder will be replaced with the reviewed text.",
+      "[Dummy] Step 2. This placeholder will be replaced with the reviewed text.",
+      "[Dummy] Step 3. This placeholder will be replaced with the reviewed text."
+    ],
+    "online_h": "Phone consultation or clinic visit?",
+    "online_text": "[Dummy] Phone or clinic. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so the layout, spacing and line length.",
+    "faqs": [
+      {
+        "q": "[Dummy] Frequently asked question 1 about menopause care?",
+        "a": "[Dummy] Answer 1. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so the layout, spacing and line length can."
+      },
+      {
+        "q": "[Dummy] Frequently asked question 2 about menopause care?",
+        "a": "[Dummy] Answer 2. This placeholder will be replaced with the reviewed text."
+      },
+      {
+        "q": "[Dummy] Frequently asked question 3 about menopause care?",
+        "a": "[Dummy] Answer 3. This placeholder will be replaced with the reviewed text."
+      },
+      {
+        "q": "[Dummy] Frequently asked question 4 about menopause care?",
+        "a": "[Dummy] Answer 4. This placeholder will be replaced with the reviewed text from the Google Sheet."
+      }
+    ],
+    "related": [
+      "well-woman-health-check",
+      "pap-smear-colposcopy",
+      "mirena-insertion",
+      "hysterectomy"
+    ],
+    "keywords": []
+  },
+  {
+    "slug": "pap-smear-colposcopy",
+    "name": "Pap smear and colposcopy",
+    "category": "womens-health",
+    "schemaType": "MedicalTherapy",
+    "online": "Partly",
+    "onlineNote": "[Dummy] Note on what can be done by phone for pap smear and colposcopy.",
+    "title": "Pap smear and colposcopy | Dr. Sanchari Pal",
+    "meta": "[Dummy] Meta description for Pap smear and colposcopy. This placeholder will be replaced with the reviewed text from the Google Sheet. It.",
+    "h1": "Pap smear and colposcopy",
+    "intro": "[Dummy] Intro for Pap smear and colposcopy. This placeholder will be replaced with the reviewed text from the Google Sheet. It is.",
+    "what_h": "[Dummy] What is pap smear and colposcopy?",
+    "what": "[Dummy] What it is. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so the layout, spacing and line length can be checked with a realistic amount of text. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so the layout, spacing and line length can be checked with a realistic amount of text. This placeholder will be replaced with the reviewed text from the Google.",
+    "signs_h": "[Dummy] Who this is for",
+    "signs": [
+      "[Dummy] Bullet point 1. This placeholder will be replaced with the reviewed.",
+      "[Dummy] Bullet point 2. This placeholder will be replaced with the reviewed.",
+      "[Dummy] Bullet point 3. This placeholder will be replaced with the reviewed.",
+      "[Dummy] Bullet point 4. This placeholder will be replaced with the reviewed."
+    ],
+    "approach_h": "[Dummy] My approach",
+    "approach": "[Dummy] Approach. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so the layout, spacing and line length.",
+    "approach_points": [
+      "[Dummy] Treatment option 1. This placeholder will be replaced with the reviewed.",
+      "[Dummy] Treatment option 2. This placeholder will be replaced with the reviewed.",
+      "[Dummy] Treatment option 3. This placeholder will be replaced with the reviewed.",
+      "[Dummy] Treatment option 4. This placeholder will be replaced with the reviewed."
+    ],
+    "expect_h": "What to expect",
+    "expect": [
+      "[Dummy] Step 1. This placeholder will be replaced with the reviewed text.",
+      "[Dummy] Step 2. This placeholder will be replaced with the reviewed text.",
+      "[Dummy] Step 3. This placeholder will be replaced with the reviewed text.",
+      "[Dummy] Step 4. This placeholder will be replaced with the reviewed text."
+    ],
+    "online_h": "Phone consultation or clinic visit?",
+    "online_text": "[Dummy] Phone or clinic. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so the layout, spacing and line length.",
+    "faqs": [
+      {
+        "q": "[Dummy] Frequently asked question 1 about pap smear and colposcopy?",
+        "a": "[Dummy] Answer 1. This placeholder will be replaced with the reviewed text from the Google Sheet. It."
+      },
+      {
+        "q": "[Dummy] Frequently asked question 2 about pap smear and colposcopy?",
+        "a": "[Dummy] Answer 2. This placeholder will be replaced with the reviewed text."
+      },
+      {
+        "q": "[Dummy] Frequently asked question 3 about pap smear and colposcopy?",
+        "a": "[Dummy] Answer 3. This placeholder will be replaced with the reviewed text."
+      },
+      {
+        "q": "[Dummy] Frequently asked question 4 about pap smear and colposcopy?",
+        "a": "[Dummy] Answer 4. This placeholder will be replaced with the reviewed text from the Google."
+      }
+    ],
+    "related": [
+      "hpv-vaccination",
+      "well-woman-health-check",
+      "menopause-care"
+    ],
+    "keywords": []
+  },
+  {
+    "slug": "hpv-vaccination",
+    "name": "Cervical cancer (HPV) vaccination",
+    "category": "womens-health",
+    "schemaType": "MedicalTherapy",
+    "online": "Partly",
+    "onlineNote": "[Dummy] Note on what can be done by phone for cervical cancer (hpv) vaccination.",
+    "title": "Cervical cancer (HPV) vaccination | Dr. Sanchari Pal",
+    "meta": "[Dummy] Meta description for Cervical cancer (HPV) vaccination. This placeholder will be replaced with the reviewed text from the Google Sheet. It.",
+    "h1": "Cervical cancer (HPV) vaccination",
+    "intro": "[Dummy] Intro for Cervical cancer (HPV) vaccination. This placeholder will be replaced with the reviewed text from the Google Sheet. It is.",
+    "what_h": "[Dummy] What is cervical cancer (hpv) vaccination?",
+    "what": "[Dummy] What it is. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so the layout, spacing and line length can be checked with a realistic amount of text. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so the layout, spacing and line length can be checked with.",
+    "signs_h": "[Dummy] Who this is for",
+    "signs": [
+      "[Dummy] Bullet point 1. This placeholder will be replaced with the reviewed.",
+      "[Dummy] Bullet point 2. This placeholder will be replaced with the reviewed.",
+      "[Dummy] Bullet point 3. This placeholder will be replaced with the reviewed.",
+      "[Dummy] Bullet point 4. This placeholder will be replaced with the reviewed."
+    ],
+    "approach_h": "[Dummy] My approach",
+    "approach": "[Dummy] Approach. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so the.",
+    "approach_points": [
+      "[Dummy] Treatment option 1. This placeholder will be replaced with the reviewed.",
+      "[Dummy] Treatment option 2. This placeholder will be replaced with the reviewed.",
+      "[Dummy] Treatment option 3. This placeholder will be replaced with the reviewed."
+    ],
+    "expect_h": "What to expect",
+    "expect": [
+      "[Dummy] Step 1. This placeholder will be replaced with the reviewed text.",
+      "[Dummy] Step 2. This placeholder will be replaced with the reviewed text.",
+      "[Dummy] Step 3. This placeholder will be replaced with the reviewed text.",
+      "[Dummy] Step 4. This placeholder will be replaced with the reviewed text."
+    ],
+    "online_h": "Phone consultation or clinic visit?",
+    "online_text": "[Dummy] Phone or clinic. This placeholder will be replaced with the reviewed text from the Google.",
+    "faqs": [
+      {
+        "q": "[Dummy] Frequently asked question 1 about cervical cancer (hpv) vaccination?",
+        "a": "[Dummy] Answer 1. This placeholder will be replaced with the reviewed text from the Google Sheet. It is."
+      },
+      {
+        "q": "[Dummy] Frequently asked question 2 about cervical cancer (hpv) vaccination?",
+        "a": "[Dummy] Answer 2. This placeholder will be replaced with the reviewed text."
+      },
+      {
+        "q": "[Dummy] Frequently asked question 3 about cervical cancer (hpv) vaccination?",
+        "a": "[Dummy] Answer 3. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so the."
+      },
+      {
+        "q": "[Dummy] Frequently asked question 4 about cervical cancer (hpv) vaccination?",
+        "a": "[Dummy] Answer 4. This placeholder will be replaced with the reviewed text from the."
+      }
+    ],
+    "related": [
+      "pap-smear-colposcopy",
+      "adolescent-gynaecology",
+      "well-woman-health-check"
+    ],
+    "keywords": []
+  },
+  {
+    "slug": "safe-confidential-mtp",
+    "name": "Safe and confidential MTP (abortion care)",
+    "category": "womens-health",
+    "schemaType": "MedicalTherapy",
+    "online": "Partly",
+    "onlineNote": "[Dummy] Note on what can be done by phone for safe and confidential mtp (abortion care).",
+    "title": "Safe and confidential MTP (abortion care) | Dr. Sanchari Pal",
+    "meta": "[Dummy] Meta description for Safe and confidential MTP (abortion care). This placeholder will be replaced with the reviewed text from the Google.",
+    "h1": "Safe and confidential MTP (abortion care)",
+    "intro": "[Dummy] Intro for Safe and confidential MTP (abortion care). This placeholder will be replaced with the.",
+    "what_h": "[Dummy] What is safe and confidential mtp (abortion care)?",
+    "what": "[Dummy] What it is. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so the layout, spacing and line length can be checked with a realistic amount of text. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so the layout, spacing and line length can be checked with a realistic amount of text. This placeholder will be replaced with.",
+    "signs_h": "[Dummy] Who this is for",
+    "signs": [
+      "[Dummy] Bullet point 1. This placeholder will be replaced with the reviewed.",
+      "[Dummy] Bullet point 2. This placeholder will be replaced with the reviewed.",
+      "[Dummy] Bullet point 3. This placeholder will be replaced with the reviewed.",
+      "[Dummy] Bullet point 4. This placeholder will be replaced with the reviewed.",
+      "[Dummy] Bullet point 5. This placeholder will be replaced with the reviewed."
+    ],
+    "approach_h": "[Dummy] My approach",
+    "approach": "[Dummy] Approach. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so the layout, spacing and line length can be checked with a realistic amount of text. This placeholder.",
+    "approach_points": [
+      "[Dummy] Treatment option 1. This placeholder will be replaced with the reviewed.",
+      "[Dummy] Treatment option 2. This placeholder will be replaced with the reviewed.",
+      "[Dummy] Treatment option 3. This placeholder will be replaced with the reviewed.",
+      "[Dummy] Treatment option 4. This placeholder will be replaced with the reviewed.",
+      "[Dummy] Treatment option 5. This placeholder will be replaced with the reviewed."
+    ],
+    "expect_h": "What to expect",
+    "expect": [
+      "[Dummy] Step 1. This placeholder will be replaced with the reviewed text.",
+      "[Dummy] Step 2. This placeholder will be replaced with the reviewed text.",
+      "[Dummy] Step 3. This placeholder will be replaced with the reviewed text.",
+      "[Dummy] Step 4. This placeholder will be replaced with the reviewed text."
+    ],
+    "online_h": "Phone consultation or clinic visit?",
+    "online_text": "[Dummy] Phone or clinic. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so the layout, spacing and line length can.",
+    "faqs": [
+      {
+        "q": "[Dummy] Frequently asked question 1 about safe and confidential mtp (abortion care)?",
+        "a": "[Dummy] Answer 1. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so."
+      },
+      {
+        "q": "[Dummy] Frequently asked question 2 about safe and confidential mtp (abortion care)?",
+        "a": "[Dummy] Answer 2. This placeholder will be replaced with the reviewed text from the Google Sheet."
+      },
+      {
+        "q": "[Dummy] Frequently asked question 3 about safe and confidential mtp (abortion care)?",
+        "a": "[Dummy] Answer 3. This placeholder will be replaced with the reviewed text."
+      },
+      {
+        "q": "[Dummy] Frequently asked question 4 about safe and confidential mtp (abortion care)?",
+        "a": "[Dummy] Answer 4. This placeholder will be replaced with the reviewed text."
+      },
+      {
+        "q": "[Dummy] Frequently asked question 5 about safe and confidential mtp (abortion care)?",
+        "a": "[Dummy] Answer 5. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so the layout."
+      }
+    ],
+    "related": [
+      "contraception-family-planning",
+      "copper-t-insertion",
+      "well-woman-health-check"
+    ],
+    "keywords": []
+  },
+  {
+    "slug": "well-woman-health-check",
+    "name": "Women's health check-up",
+    "category": "womens-health",
+    "schemaType": "MedicalTherapy",
+    "online": "Partly",
+    "onlineNote": "[Dummy] Note on what can be done by phone for women's health check-up.",
+    "title": "Women's health check-up | Dr. Sanchari Pal",
+    "meta": "[Dummy] Meta description for Women's health check-up. This placeholder will be replaced with the reviewed text from the Google Sheet. It is.",
+    "h1": "Women's health check-up",
+    "intro": "[Dummy] Intro for Women's health check-up. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so the layout, spacing.",
+    "what_h": "[Dummy] What is women's health check-up?",
+    "what": "[Dummy] What it is. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so the layout, spacing and line length can be checked with a realistic amount of text. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so the layout, spacing and line length can be checked with a realistic.",
+    "signs_h": "[Dummy] Who this is for",
+    "signs": [
+      "[Dummy] Bullet point 1. This placeholder will be replaced with the reviewed.",
+      "[Dummy] Bullet point 2. This placeholder will be replaced with the reviewed.",
+      "[Dummy] Bullet point 3. This placeholder will be replaced with the reviewed.",
+      "[Dummy] Bullet point 4. This placeholder will be replaced with the reviewed."
+    ],
+    "approach_h": "[Dummy] My approach",
+    "approach": "[Dummy] Approach. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so the layout.",
+    "approach_points": [
+      "[Dummy] Treatment option 1. This placeholder will be replaced with the reviewed.",
+      "[Dummy] Treatment option 2. This placeholder will be replaced with the reviewed.",
+      "[Dummy] Treatment option 3. This placeholder will be replaced with the reviewed.",
+      "[Dummy] Treatment option 4. This placeholder will be replaced with the reviewed.",
+      "[Dummy] Treatment option 5. This placeholder will be replaced with the reviewed."
+    ],
+    "expect_h": "What to expect",
+    "expect": [
+      "[Dummy] Step 1. This placeholder will be replaced with the reviewed text.",
+      "[Dummy] Step 2. This placeholder will be replaced with the reviewed text.",
+      "[Dummy] Step 3. This placeholder will be replaced with the reviewed text."
+    ],
+    "online_h": "Phone consultation or clinic visit?",
+    "online_text": "[Dummy] Phone or clinic. This placeholder will be replaced with the reviewed text from the Google Sheet. It is.",
+    "faqs": [
+      {
+        "q": "[Dummy] Frequently asked question 1 about women's health check-up?",
+        "a": "[Dummy] Answer 1. This placeholder will be replaced with the reviewed text from."
+      },
+      {
+        "q": "[Dummy] Frequently asked question 2 about women's health check-up?",
+        "a": "[Dummy] Answer 2. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here."
+      },
+      {
+        "q": "[Dummy] Frequently asked question 3 about women's health check-up?",
+        "a": "[Dummy] Answer 3. This placeholder will be replaced with the reviewed text."
+      }
+    ],
+    "related": [
+      "pap-smear-colposcopy",
+      "menopause-care",
+      "hpv-vaccination",
+      "preconception-counselling"
+    ],
+    "keywords": []
+  }
+]

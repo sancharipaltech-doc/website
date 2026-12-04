@@ -1,0 +1,842 @@
+[
+  {
+    "slug": "mumbai",
+    "city": "Mumbai",
+    "state": "Maharashtra",
+    "region": "West",
+    "mode": "home",
+    "title": "Online Gynaecologist in Mumbai | Dr. Sanchari Pal",
+    "meta": "[Dummy] Meta description for Mumbai. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so.",
+    "h1": "Online gynaecologist consultation in Mumbai",
+    "intro": "[Dummy] Intro written for women in Mumbai. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so the layout, spacing and line length can be checked with a realistic amount of text. This placeholder will be replaced with.",
+    "online_h": "What I can help with by phone",
+    "in_person_h": "When you need to be seen in person",
+    "in_person": "[Dummy] In-person visits and travel from Mumbai. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so the layout, spacing and line length can be checked with a realistic amount of text. This placeholder will be replaced with.",
+    "faqs": [
+      {
+        "q": "[Dummy] Question 1 for patients in Mumbai?",
+        "a": "[Dummy] Answer 1. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so the layout, spacing and line length can be checked with."
+      },
+      {
+        "q": "[Dummy] Question 2 for patients in Mumbai?",
+        "a": "[Dummy] Answer 2. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so the layout, spacing and line length can be checked with."
+      },
+      {
+        "q": "[Dummy] Question 3 for patients in Mumbai?",
+        "a": "[Dummy] Answer 3. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so the layout, spacing and line length can be checked with."
+      }
+    ]
+  },
+  {
+    "slug": "thane",
+    "city": "Thane",
+    "state": "Maharashtra",
+    "region": "West",
+    "mode": "near",
+    "title": "Online Gynaecologist in Thane | Dr. Sanchari Pal",
+    "meta": "[Dummy] Meta description for Thane. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so.",
+    "h1": "Online gynaecologist consultation in Thane",
+    "intro": "[Dummy] Intro written for women in Thane. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so the layout, spacing and line length can be checked with a realistic amount of text. This placeholder will be replaced with.",
+    "online_h": "What I can help with by phone",
+    "in_person_h": "When you need to be seen in person",
+    "in_person": "[Dummy] In-person visits and travel from Thane. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so the layout, spacing and line length can be checked with a realistic amount of text. This placeholder will be replaced with.",
+    "faqs": [
+      {
+        "q": "[Dummy] Question 1 for patients in Thane?",
+        "a": "[Dummy] Answer 1. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so the layout, spacing and line length can be checked with."
+      },
+      {
+        "q": "[Dummy] Question 2 for patients in Thane?",
+        "a": "[Dummy] Answer 2. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so the layout, spacing and line length can be checked with."
+      },
+      {
+        "q": "[Dummy] Question 3 for patients in Thane?",
+        "a": "[Dummy] Answer 3. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so the layout, spacing and line length can be checked with."
+      }
+    ]
+  },
+  {
+    "slug": "navi-mumbai",
+    "city": "Navi Mumbai",
+    "state": "Maharashtra",
+    "region": "West",
+    "mode": "near",
+    "title": "Online Gynaecologist in Navi Mumbai | Dr. Sanchari Pal",
+    "meta": "[Dummy] Meta description for Navi Mumbai. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here.",
+    "h1": "Online gynaecologist consultation in Navi Mumbai",
+    "intro": "[Dummy] Intro written for women in Navi Mumbai. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so the layout, spacing and line length can be checked with a realistic amount of text. This placeholder will be replaced.",
+    "online_h": "What I can help with by phone",
+    "in_person_h": "When you need to be seen in person",
+    "in_person": "[Dummy] In-person visits and travel from Navi Mumbai. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so the layout, spacing and line length can be checked with a realistic amount of text. This placeholder will be replaced.",
+    "faqs": [
+      {
+        "q": "[Dummy] Question 1 for patients in Navi Mumbai?",
+        "a": "[Dummy] Answer 1. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so the layout, spacing and line length can be checked with."
+      },
+      {
+        "q": "[Dummy] Question 2 for patients in Navi Mumbai?",
+        "a": "[Dummy] Answer 2. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so the layout, spacing and line length can be checked with."
+      },
+      {
+        "q": "[Dummy] Question 3 for patients in Navi Mumbai?",
+        "a": "[Dummy] Answer 3. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so the layout, spacing and line length can be checked with."
+      }
+    ]
+  },
+  {
+    "slug": "pune",
+    "city": "Pune",
+    "state": "Maharashtra",
+    "region": "West",
+    "mode": "remote",
+    "title": "Online Gynaecologist in Pune | Dr. Sanchari Pal",
+    "meta": "[Dummy] Meta description for Pune. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so.",
+    "h1": "Online gynaecologist consultation in Pune",
+    "intro": "[Dummy] Intro written for women in Pune. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so the layout, spacing and line length can be checked with a realistic amount of text. This placeholder will be replaced with.",
+    "online_h": "What I can help with by phone",
+    "in_person_h": "When you need to be seen in person",
+    "in_person": "[Dummy] In-person visits and travel from Pune. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so the layout, spacing and line length can be checked with a realistic amount of text. This placeholder will be replaced with.",
+    "faqs": [
+      {
+        "q": "[Dummy] Question 1 for patients in Pune?",
+        "a": "[Dummy] Answer 1. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so the layout, spacing and line length can be checked with."
+      },
+      {
+        "q": "[Dummy] Question 2 for patients in Pune?",
+        "a": "[Dummy] Answer 2. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so the layout, spacing and line length can be checked with."
+      },
+      {
+        "q": "[Dummy] Question 3 for patients in Pune?",
+        "a": "[Dummy] Answer 3. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so the layout, spacing and line length can be checked with."
+      }
+    ]
+  },
+  {
+    "slug": "nashik",
+    "city": "Nashik",
+    "state": "Maharashtra",
+    "region": "West",
+    "mode": "remote",
+    "title": "Online Gynaecologist in Nashik | Dr. Sanchari Pal",
+    "meta": "[Dummy] Meta description for Nashik. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so.",
+    "h1": "Online gynaecologist consultation in Nashik",
+    "intro": "[Dummy] Intro written for women in Nashik. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so the layout, spacing and line length can be checked with a realistic amount of text. This placeholder will be replaced with.",
+    "online_h": "What I can help with by phone",
+    "in_person_h": "When you need to be seen in person",
+    "in_person": "[Dummy] In-person visits and travel from Nashik. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so the layout, spacing and line length can be checked with a realistic amount of text. This placeholder will be replaced with.",
+    "faqs": [
+      {
+        "q": "[Dummy] Question 1 for patients in Nashik?",
+        "a": "[Dummy] Answer 1. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so the layout, spacing and line length can be checked with."
+      },
+      {
+        "q": "[Dummy] Question 2 for patients in Nashik?",
+        "a": "[Dummy] Answer 2. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so the layout, spacing and line length can be checked with."
+      },
+      {
+        "q": "[Dummy] Question 3 for patients in Nashik?",
+        "a": "[Dummy] Answer 3. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so the layout, spacing and line length can be checked with."
+      }
+    ]
+  },
+  {
+    "slug": "nagpur",
+    "city": "Nagpur",
+    "state": "Maharashtra",
+    "region": "Central",
+    "mode": "remote",
+    "title": "Online Gynaecologist in Nagpur | Dr. Sanchari Pal",
+    "meta": "[Dummy] Meta description for Nagpur. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so.",
+    "h1": "Online gynaecologist consultation in Nagpur",
+    "intro": "[Dummy] Intro written for women in Nagpur. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so the layout, spacing and line length can be checked with a realistic amount of text. This placeholder will be replaced with.",
+    "online_h": "What I can help with by phone",
+    "in_person_h": "When you need to be seen in person",
+    "in_person": "[Dummy] In-person visits and travel from Nagpur. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so the layout, spacing and line length can be checked with a realistic amount of text. This placeholder will be replaced with.",
+    "faqs": [
+      {
+        "q": "[Dummy] Question 1 for patients in Nagpur?",
+        "a": "[Dummy] Answer 1. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so the layout, spacing and line length can be checked with."
+      },
+      {
+        "q": "[Dummy] Question 2 for patients in Nagpur?",
+        "a": "[Dummy] Answer 2. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so the layout, spacing and line length can be checked with."
+      },
+      {
+        "q": "[Dummy] Question 3 for patients in Nagpur?",
+        "a": "[Dummy] Answer 3. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so the layout, spacing and line length can be checked with."
+      }
+    ]
+  },
+  {
+    "slug": "delhi",
+    "city": "Delhi",
+    "state": "Delhi",
+    "region": "North",
+    "mode": "remote",
+    "title": "Online Gynaecologist in Delhi | Dr. Sanchari Pal",
+    "meta": "[Dummy] Meta description for Delhi. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so.",
+    "h1": "Online gynaecologist consultation in Delhi",
+    "intro": "[Dummy] Intro written for women in Delhi. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so the layout, spacing and line length can be checked with a realistic amount of text. This placeholder will be replaced with.",
+    "online_h": "What I can help with by phone",
+    "in_person_h": "When you need to be seen in person",
+    "in_person": "[Dummy] In-person visits and travel from Delhi. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so the layout, spacing and line length can be checked with a realistic amount of text. This placeholder will be replaced with.",
+    "faqs": [
+      {
+        "q": "[Dummy] Question 1 for patients in Delhi?",
+        "a": "[Dummy] Answer 1. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so the layout, spacing and line length can be checked with."
+      },
+      {
+        "q": "[Dummy] Question 2 for patients in Delhi?",
+        "a": "[Dummy] Answer 2. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so the layout, spacing and line length can be checked with."
+      },
+      {
+        "q": "[Dummy] Question 3 for patients in Delhi?",
+        "a": "[Dummy] Answer 3. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so the layout, spacing and line length can be checked with."
+      }
+    ]
+  },
+  {
+    "slug": "noida",
+    "city": "Noida",
+    "state": "Uttar Pradesh",
+    "region": "North",
+    "mode": "remote",
+    "title": "Online Gynaecologist in Noida | Dr. Sanchari Pal",
+    "meta": "[Dummy] Meta description for Noida. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so.",
+    "h1": "Online gynaecologist consultation in Noida",
+    "intro": "[Dummy] Intro written for women in Noida. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so the layout, spacing and line length can be checked with a realistic amount of text. This placeholder will be replaced with.",
+    "online_h": "What I can help with by phone",
+    "in_person_h": "When you need to be seen in person",
+    "in_person": "[Dummy] In-person visits and travel from Noida. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so the layout, spacing and line length can be checked with a realistic amount of text. This placeholder will be replaced with.",
+    "faqs": [
+      {
+        "q": "[Dummy] Question 1 for patients in Noida?",
+        "a": "[Dummy] Answer 1. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so the layout, spacing and line length can be checked with."
+      },
+      {
+        "q": "[Dummy] Question 2 for patients in Noida?",
+        "a": "[Dummy] Answer 2. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so the layout, spacing and line length can be checked with."
+      },
+      {
+        "q": "[Dummy] Question 3 for patients in Noida?",
+        "a": "[Dummy] Answer 3. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so the layout, spacing and line length can be checked with."
+      }
+    ]
+  },
+  {
+    "slug": "gurugram",
+    "city": "Gurugram",
+    "state": "Haryana",
+    "region": "North",
+    "mode": "remote",
+    "title": "Online Gynaecologist in Gurugram | Dr. Sanchari Pal",
+    "meta": "[Dummy] Meta description for Gurugram. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so.",
+    "h1": "Online gynaecologist consultation in Gurugram",
+    "intro": "[Dummy] Intro written for women in Gurugram. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so the layout, spacing and line length can be checked with a realistic amount of text. This placeholder will be replaced with.",
+    "online_h": "What I can help with by phone",
+    "in_person_h": "When you need to be seen in person",
+    "in_person": "[Dummy] In-person visits and travel from Gurugram. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so the layout, spacing and line length can be checked with a realistic amount of text. This placeholder will be replaced with.",
+    "faqs": [
+      {
+        "q": "[Dummy] Question 1 for patients in Gurugram?",
+        "a": "[Dummy] Answer 1. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so the layout, spacing and line length can be checked with."
+      },
+      {
+        "q": "[Dummy] Question 2 for patients in Gurugram?",
+        "a": "[Dummy] Answer 2. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so the layout, spacing and line length can be checked with."
+      },
+      {
+        "q": "[Dummy] Question 3 for patients in Gurugram?",
+        "a": "[Dummy] Answer 3. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so the layout, spacing and line length can be checked with."
+      }
+    ]
+  },
+  {
+    "slug": "jaipur",
+    "city": "Jaipur",
+    "state": "Rajasthan",
+    "region": "North",
+    "mode": "remote",
+    "title": "Online Gynaecologist in Jaipur | Dr. Sanchari Pal",
+    "meta": "[Dummy] Meta description for Jaipur. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so.",
+    "h1": "Online gynaecologist consultation in Jaipur",
+    "intro": "[Dummy] Intro written for women in Jaipur. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so the layout, spacing and line length can be checked with a realistic amount of text. This placeholder will be replaced with.",
+    "online_h": "What I can help with by phone",
+    "in_person_h": "When you need to be seen in person",
+    "in_person": "[Dummy] In-person visits and travel from Jaipur. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so the layout, spacing and line length can be checked with a realistic amount of text. This placeholder will be replaced with.",
+    "faqs": [
+      {
+        "q": "[Dummy] Question 1 for patients in Jaipur?",
+        "a": "[Dummy] Answer 1. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so the layout, spacing and line length can be checked with."
+      },
+      {
+        "q": "[Dummy] Question 2 for patients in Jaipur?",
+        "a": "[Dummy] Answer 2. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so the layout, spacing and line length can be checked with."
+      },
+      {
+        "q": "[Dummy] Question 3 for patients in Jaipur?",
+        "a": "[Dummy] Answer 3. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so the layout, spacing and line length can be checked with."
+      }
+    ]
+  },
+  {
+    "slug": "chandigarh",
+    "city": "Chandigarh",
+    "state": "Chandigarh",
+    "region": "North",
+    "mode": "remote",
+    "title": "Online Gynaecologist in Chandigarh | Dr. Sanchari Pal",
+    "meta": "[Dummy] Meta description for Chandigarh. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so.",
+    "h1": "Online gynaecologist consultation in Chandigarh",
+    "intro": "[Dummy] Intro written for women in Chandigarh. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so the layout, spacing and line length can be checked with a realistic amount of text. This placeholder will be replaced with.",
+    "online_h": "What I can help with by phone",
+    "in_person_h": "When you need to be seen in person",
+    "in_person": "[Dummy] In-person visits and travel from Chandigarh. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so the layout, spacing and line length can be checked with a realistic amount of text. This placeholder will be replaced with.",
+    "faqs": [
+      {
+        "q": "[Dummy] Question 1 for patients in Chandigarh?",
+        "a": "[Dummy] Answer 1. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so the layout, spacing and line length can be checked with."
+      },
+      {
+        "q": "[Dummy] Question 2 for patients in Chandigarh?",
+        "a": "[Dummy] Answer 2. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so the layout, spacing and line length can be checked with."
+      },
+      {
+        "q": "[Dummy] Question 3 for patients in Chandigarh?",
+        "a": "[Dummy] Answer 3. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so the layout, spacing and line length can be checked with."
+      }
+    ]
+  },
+  {
+    "slug": "dehradun",
+    "city": "Dehradun",
+    "state": "Uttarakhand",
+    "region": "North",
+    "mode": "remote",
+    "title": "Online Gynaecologist in Dehradun | Dr. Sanchari Pal",
+    "meta": "[Dummy] Meta description for Dehradun. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so.",
+    "h1": "Online gynaecologist consultation in Dehradun",
+    "intro": "[Dummy] Intro written for women in Dehradun. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so the layout, spacing and line length can be checked with a realistic amount of text. This placeholder will be replaced with.",
+    "online_h": "What I can help with by phone",
+    "in_person_h": "When you need to be seen in person",
+    "in_person": "[Dummy] In-person visits and travel from Dehradun. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so the layout, spacing and line length can be checked with a realistic amount of text. This placeholder will be replaced with.",
+    "faqs": [
+      {
+        "q": "[Dummy] Question 1 for patients in Dehradun?",
+        "a": "[Dummy] Answer 1. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so the layout, spacing and line length can be checked with."
+      },
+      {
+        "q": "[Dummy] Question 2 for patients in Dehradun?",
+        "a": "[Dummy] Answer 2. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so the layout, spacing and line length can be checked with."
+      },
+      {
+        "q": "[Dummy] Question 3 for patients in Dehradun?",
+        "a": "[Dummy] Answer 3. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so the layout, spacing and line length can be checked with."
+      }
+    ]
+  },
+  {
+    "slug": "lucknow",
+    "city": "Lucknow",
+    "state": "Uttar Pradesh",
+    "region": "North",
+    "mode": "remote",
+    "title": "Online Gynaecologist in Lucknow | Dr. Sanchari Pal",
+    "meta": "[Dummy] Meta description for Lucknow. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so.",
+    "h1": "Online gynaecologist consultation in Lucknow",
+    "intro": "[Dummy] Intro written for women in Lucknow. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so the layout, spacing and line length can be checked with a realistic amount of text. This placeholder will be replaced with.",
+    "online_h": "What I can help with by phone",
+    "in_person_h": "When you need to be seen in person",
+    "in_person": "[Dummy] In-person visits and travel from Lucknow. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so the layout, spacing and line length can be checked with a realistic amount of text. This placeholder will be replaced with.",
+    "faqs": [
+      {
+        "q": "[Dummy] Question 1 for patients in Lucknow?",
+        "a": "[Dummy] Answer 1. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so the layout, spacing and line length can be checked with."
+      },
+      {
+        "q": "[Dummy] Question 2 for patients in Lucknow?",
+        "a": "[Dummy] Answer 2. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so the layout, spacing and line length can be checked with."
+      },
+      {
+        "q": "[Dummy] Question 3 for patients in Lucknow?",
+        "a": "[Dummy] Answer 3. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so the layout, spacing and line length can be checked with."
+      }
+    ]
+  },
+  {
+    "slug": "patna",
+    "city": "Patna",
+    "state": "Bihar",
+    "region": "East",
+    "mode": "remote",
+    "title": "Online Gynaecologist in Patna | Dr. Sanchari Pal",
+    "meta": "[Dummy] Meta description for Patna. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so.",
+    "h1": "Online gynaecologist consultation in Patna",
+    "intro": "[Dummy] Intro written for women in Patna. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so the layout, spacing and line length can be checked with a realistic amount of text. This placeholder will be replaced with.",
+    "online_h": "What I can help with by phone",
+    "in_person_h": "When you need to be seen in person",
+    "in_person": "[Dummy] In-person visits and travel from Patna. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so the layout, spacing and line length can be checked with a realistic amount of text. This placeholder will be replaced with.",
+    "faqs": [
+      {
+        "q": "[Dummy] Question 1 for patients in Patna?",
+        "a": "[Dummy] Answer 1. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so the layout, spacing and line length can be checked with."
+      },
+      {
+        "q": "[Dummy] Question 2 for patients in Patna?",
+        "a": "[Dummy] Answer 2. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so the layout, spacing and line length can be checked with."
+      },
+      {
+        "q": "[Dummy] Question 3 for patients in Patna?",
+        "a": "[Dummy] Answer 3. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so the layout, spacing and line length can be checked with."
+      }
+    ]
+  },
+  {
+    "slug": "kolkata",
+    "city": "Kolkata",
+    "state": "West Bengal",
+    "region": "East",
+    "mode": "remote",
+    "title": "Online Gynaecologist in Kolkata | Dr. Sanchari Pal",
+    "meta": "[Dummy] Meta description for Kolkata. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so.",
+    "h1": "Online gynaecologist consultation in Kolkata",
+    "intro": "[Dummy] Intro written for women in Kolkata. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so the layout, spacing and line length can be checked with a realistic amount of text. This placeholder will be replaced with.",
+    "online_h": "What I can help with by phone",
+    "in_person_h": "When you need to be seen in person",
+    "in_person": "[Dummy] In-person visits and travel from Kolkata. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so the layout, spacing and line length can be checked with a realistic amount of text. This placeholder will be replaced with.",
+    "faqs": [
+      {
+        "q": "[Dummy] Question 1 for patients in Kolkata?",
+        "a": "[Dummy] Answer 1. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so the layout, spacing and line length can be checked with."
+      },
+      {
+        "q": "[Dummy] Question 2 for patients in Kolkata?",
+        "a": "[Dummy] Answer 2. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so the layout, spacing and line length can be checked with."
+      },
+      {
+        "q": "[Dummy] Question 3 for patients in Kolkata?",
+        "a": "[Dummy] Answer 3. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so the layout, spacing and line length can be checked with."
+      }
+    ]
+  },
+  {
+    "slug": "bhubaneswar",
+    "city": "Bhubaneswar",
+    "state": "Odisha",
+    "region": "East",
+    "mode": "remote",
+    "title": "Online Gynaecologist in Bhubaneswar | Dr. Sanchari Pal",
+    "meta": "[Dummy] Meta description for Bhubaneswar. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so.",
+    "h1": "Online gynaecologist consultation in Bhubaneswar",
+    "intro": "[Dummy] Intro written for women in Bhubaneswar. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so the layout, spacing and line length can be checked with a realistic amount of text. This placeholder will be replaced with.",
+    "online_h": "What I can help with by phone",
+    "in_person_h": "When you need to be seen in person",
+    "in_person": "[Dummy] In-person visits and travel from Bhubaneswar. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so the layout, spacing and line length can be checked with a realistic amount of text. This placeholder will be replaced with.",
+    "faqs": [
+      {
+        "q": "[Dummy] Question 1 for patients in Bhubaneswar?",
+        "a": "[Dummy] Answer 1. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so the layout, spacing and line length can be checked with."
+      },
+      {
+        "q": "[Dummy] Question 2 for patients in Bhubaneswar?",
+        "a": "[Dummy] Answer 2. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so the layout, spacing and line length can be checked with."
+      },
+      {
+        "q": "[Dummy] Question 3 for patients in Bhubaneswar?",
+        "a": "[Dummy] Answer 3. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so the layout, spacing and line length can be checked with."
+      }
+    ]
+  },
+  {
+    "slug": "ranchi",
+    "city": "Ranchi",
+    "state": "Jharkhand",
+    "region": "East",
+    "mode": "remote",
+    "title": "Online Gynaecologist in Ranchi | Dr. Sanchari Pal",
+    "meta": "[Dummy] Meta description for Ranchi. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so.",
+    "h1": "Online gynaecologist consultation in Ranchi",
+    "intro": "[Dummy] Intro written for women in Ranchi. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so the layout, spacing and line length can be checked with a realistic amount of text. This placeholder will be replaced with.",
+    "online_h": "What I can help with by phone",
+    "in_person_h": "When you need to be seen in person",
+    "in_person": "[Dummy] In-person visits and travel from Ranchi. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so the layout, spacing and line length can be checked with a realistic amount of text. This placeholder will be replaced with.",
+    "faqs": [
+      {
+        "q": "[Dummy] Question 1 for patients in Ranchi?",
+        "a": "[Dummy] Answer 1. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so the layout, spacing and line length can be checked with."
+      },
+      {
+        "q": "[Dummy] Question 2 for patients in Ranchi?",
+        "a": "[Dummy] Answer 2. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so the layout, spacing and line length can be checked with."
+      },
+      {
+        "q": "[Dummy] Question 3 for patients in Ranchi?",
+        "a": "[Dummy] Answer 3. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so the layout, spacing and line length can be checked with."
+      }
+    ]
+  },
+  {
+    "slug": "guwahati",
+    "city": "Guwahati",
+    "state": "Assam",
+    "region": "North East",
+    "mode": "remote",
+    "title": "Online Gynaecologist in Guwahati | Dr. Sanchari Pal",
+    "meta": "[Dummy] Meta description for Guwahati. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so.",
+    "h1": "Online gynaecologist consultation in Guwahati",
+    "intro": "[Dummy] Intro written for women in Guwahati. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so the layout, spacing and line length can be checked with a realistic amount of text. This placeholder will be replaced with.",
+    "online_h": "What I can help with by phone",
+    "in_person_h": "When you need to be seen in person",
+    "in_person": "[Dummy] In-person visits and travel from Guwahati. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so the layout, spacing and line length can be checked with a realistic amount of text. This placeholder will be replaced with.",
+    "faqs": [
+      {
+        "q": "[Dummy] Question 1 for patients in Guwahati?",
+        "a": "[Dummy] Answer 1. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so the layout, spacing and line length can be checked with."
+      },
+      {
+        "q": "[Dummy] Question 2 for patients in Guwahati?",
+        "a": "[Dummy] Answer 2. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so the layout, spacing and line length can be checked with."
+      },
+      {
+        "q": "[Dummy] Question 3 for patients in Guwahati?",
+        "a": "[Dummy] Answer 3. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so the layout, spacing and line length can be checked with."
+      }
+    ]
+  },
+  {
+    "slug": "ahmedabad",
+    "city": "Ahmedabad",
+    "state": "Gujarat",
+    "region": "West",
+    "mode": "remote",
+    "title": "Online Gynaecologist in Ahmedabad | Dr. Sanchari Pal",
+    "meta": "[Dummy] Meta description for Ahmedabad. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so.",
+    "h1": "Online gynaecologist consultation in Ahmedabad",
+    "intro": "[Dummy] Intro written for women in Ahmedabad. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so the layout, spacing and line length can be checked with a realistic amount of text. This placeholder will be replaced with.",
+    "online_h": "What I can help with by phone",
+    "in_person_h": "When you need to be seen in person",
+    "in_person": "[Dummy] In-person visits and travel from Ahmedabad. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so the layout, spacing and line length can be checked with a realistic amount of text. This placeholder will be replaced with.",
+    "faqs": [
+      {
+        "q": "[Dummy] Question 1 for patients in Ahmedabad?",
+        "a": "[Dummy] Answer 1. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so the layout, spacing and line length can be checked with."
+      },
+      {
+        "q": "[Dummy] Question 2 for patients in Ahmedabad?",
+        "a": "[Dummy] Answer 2. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so the layout, spacing and line length can be checked with."
+      },
+      {
+        "q": "[Dummy] Question 3 for patients in Ahmedabad?",
+        "a": "[Dummy] Answer 3. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so the layout, spacing and line length can be checked with."
+      }
+    ]
+  },
+  {
+    "slug": "surat",
+    "city": "Surat",
+    "state": "Gujarat",
+    "region": "West",
+    "mode": "remote",
+    "title": "Online Gynaecologist in Surat | Dr. Sanchari Pal",
+    "meta": "[Dummy] Meta description for Surat. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so.",
+    "h1": "Online gynaecologist consultation in Surat",
+    "intro": "[Dummy] Intro written for women in Surat. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so the layout, spacing and line length can be checked with a realistic amount of text. This placeholder will be replaced with.",
+    "online_h": "What I can help with by phone",
+    "in_person_h": "When you need to be seen in person",
+    "in_person": "[Dummy] In-person visits and travel from Surat. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so the layout, spacing and line length can be checked with a realistic amount of text. This placeholder will be replaced with.",
+    "faqs": [
+      {
+        "q": "[Dummy] Question 1 for patients in Surat?",
+        "a": "[Dummy] Answer 1. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so the layout, spacing and line length can be checked with."
+      },
+      {
+        "q": "[Dummy] Question 2 for patients in Surat?",
+        "a": "[Dummy] Answer 2. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so the layout, spacing and line length can be checked with."
+      },
+      {
+        "q": "[Dummy] Question 3 for patients in Surat?",
+        "a": "[Dummy] Answer 3. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so the layout, spacing and line length can be checked with."
+      }
+    ]
+  },
+  {
+    "slug": "vadodara",
+    "city": "Vadodara",
+    "state": "Gujarat",
+    "region": "West",
+    "mode": "remote",
+    "title": "Online Gynaecologist in Vadodara | Dr. Sanchari Pal",
+    "meta": "[Dummy] Meta description for Vadodara. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so.",
+    "h1": "Online gynaecologist consultation in Vadodara",
+    "intro": "[Dummy] Intro written for women in Vadodara. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so the layout, spacing and line length can be checked with a realistic amount of text. This placeholder will be replaced with.",
+    "online_h": "What I can help with by phone",
+    "in_person_h": "When you need to be seen in person",
+    "in_person": "[Dummy] In-person visits and travel from Vadodara. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so the layout, spacing and line length can be checked with a realistic amount of text. This placeholder will be replaced with.",
+    "faqs": [
+      {
+        "q": "[Dummy] Question 1 for patients in Vadodara?",
+        "a": "[Dummy] Answer 1. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so the layout, spacing and line length can be checked with."
+      },
+      {
+        "q": "[Dummy] Question 2 for patients in Vadodara?",
+        "a": "[Dummy] Answer 2. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so the layout, spacing and line length can be checked with."
+      },
+      {
+        "q": "[Dummy] Question 3 for patients in Vadodara?",
+        "a": "[Dummy] Answer 3. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so the layout, spacing and line length can be checked with."
+      }
+    ]
+  },
+  {
+    "slug": "indore",
+    "city": "Indore",
+    "state": "Madhya Pradesh",
+    "region": "Central",
+    "mode": "remote",
+    "title": "Online Gynaecologist in Indore | Dr. Sanchari Pal",
+    "meta": "[Dummy] Meta description for Indore. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so.",
+    "h1": "Online gynaecologist consultation in Indore",
+    "intro": "[Dummy] Intro written for women in Indore. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so the layout, spacing and line length can be checked with a realistic amount of text. This placeholder will be replaced with.",
+    "online_h": "What I can help with by phone",
+    "in_person_h": "When you need to be seen in person",
+    "in_person": "[Dummy] In-person visits and travel from Indore. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so the layout, spacing and line length can be checked with a realistic amount of text. This placeholder will be replaced with.",
+    "faqs": [
+      {
+        "q": "[Dummy] Question 1 for patients in Indore?",
+        "a": "[Dummy] Answer 1. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so the layout, spacing and line length can be checked with."
+      },
+      {
+        "q": "[Dummy] Question 2 for patients in Indore?",
+        "a": "[Dummy] Answer 2. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so the layout, spacing and line length can be checked with."
+      },
+      {
+        "q": "[Dummy] Question 3 for patients in Indore?",
+        "a": "[Dummy] Answer 3. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so the layout, spacing and line length can be checked with."
+      }
+    ]
+  },
+  {
+    "slug": "bhopal",
+    "city": "Bhopal",
+    "state": "Madhya Pradesh",
+    "region": "Central",
+    "mode": "remote",
+    "title": "Online Gynaecologist in Bhopal | Dr. Sanchari Pal",
+    "meta": "[Dummy] Meta description for Bhopal. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so.",
+    "h1": "Online gynaecologist consultation in Bhopal",
+    "intro": "[Dummy] Intro written for women in Bhopal. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so the layout, spacing and line length can be checked with a realistic amount of text. This placeholder will be replaced with.",
+    "online_h": "What I can help with by phone",
+    "in_person_h": "When you need to be seen in person",
+    "in_person": "[Dummy] In-person visits and travel from Bhopal. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so the layout, spacing and line length can be checked with a realistic amount of text. This placeholder will be replaced with.",
+    "faqs": [
+      {
+        "q": "[Dummy] Question 1 for patients in Bhopal?",
+        "a": "[Dummy] Answer 1. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so the layout, spacing and line length can be checked with."
+      },
+      {
+        "q": "[Dummy] Question 2 for patients in Bhopal?",
+        "a": "[Dummy] Answer 2. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so the layout, spacing and line length can be checked with."
+      },
+      {
+        "q": "[Dummy] Question 3 for patients in Bhopal?",
+        "a": "[Dummy] Answer 3. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so the layout, spacing and line length can be checked with."
+      }
+    ]
+  },
+  {
+    "slug": "raipur",
+    "city": "Raipur",
+    "state": "Chhattisgarh",
+    "region": "Central",
+    "mode": "remote",
+    "title": "Online Gynaecologist in Raipur | Dr. Sanchari Pal",
+    "meta": "[Dummy] Meta description for Raipur. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so.",
+    "h1": "Online gynaecologist consultation in Raipur",
+    "intro": "[Dummy] Intro written for women in Raipur. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so the layout, spacing and line length can be checked with a realistic amount of text. This placeholder will be replaced with.",
+    "online_h": "What I can help with by phone",
+    "in_person_h": "When you need to be seen in person",
+    "in_person": "[Dummy] In-person visits and travel from Raipur. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so the layout, spacing and line length can be checked with a realistic amount of text. This placeholder will be replaced with.",
+    "faqs": [
+      {
+        "q": "[Dummy] Question 1 for patients in Raipur?",
+        "a": "[Dummy] Answer 1. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so the layout, spacing and line length can be checked with."
+      },
+      {
+        "q": "[Dummy] Question 2 for patients in Raipur?",
+        "a": "[Dummy] Answer 2. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so the layout, spacing and line length can be checked with."
+      },
+      {
+        "q": "[Dummy] Question 3 for patients in Raipur?",
+        "a": "[Dummy] Answer 3. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so the layout, spacing and line length can be checked with."
+      }
+    ]
+  },
+  {
+    "slug": "bengaluru",
+    "city": "Bengaluru",
+    "state": "Karnataka",
+    "region": "South",
+    "mode": "remote",
+    "title": "Online Gynaecologist in Bengaluru | Dr. Sanchari Pal",
+    "meta": "[Dummy] Meta description for Bengaluru. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so.",
+    "h1": "Online gynaecologist consultation in Bengaluru",
+    "intro": "[Dummy] Intro written for women in Bengaluru. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so the layout, spacing and line length can be checked with a realistic amount of text. This placeholder will be replaced with.",
+    "online_h": "What I can help with by phone",
+    "in_person_h": "When you need to be seen in person",
+    "in_person": "[Dummy] In-person visits and travel from Bengaluru. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so the layout, spacing and line length can be checked with a realistic amount of text. This placeholder will be replaced with.",
+    "faqs": [
+      {
+        "q": "[Dummy] Question 1 for patients in Bengaluru?",
+        "a": "[Dummy] Answer 1. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so the layout, spacing and line length can be checked with."
+      },
+      {
+        "q": "[Dummy] Question 2 for patients in Bengaluru?",
+        "a": "[Dummy] Answer 2. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so the layout, spacing and line length can be checked with."
+      },
+      {
+        "q": "[Dummy] Question 3 for patients in Bengaluru?",
+        "a": "[Dummy] Answer 3. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so the layout, spacing and line length can be checked with."
+      }
+    ]
+  },
+  {
+    "slug": "hyderabad",
+    "city": "Hyderabad",
+    "state": "Telangana",
+    "region": "South",
+    "mode": "remote",
+    "title": "Online Gynaecologist in Hyderabad | Dr. Sanchari Pal",
+    "meta": "[Dummy] Meta description for Hyderabad. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so.",
+    "h1": "Online gynaecologist consultation in Hyderabad",
+    "intro": "[Dummy] Intro written for women in Hyderabad. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so the layout, spacing and line length can be checked with a realistic amount of text. This placeholder will be replaced with.",
+    "online_h": "What I can help with by phone",
+    "in_person_h": "When you need to be seen in person",
+    "in_person": "[Dummy] In-person visits and travel from Hyderabad. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so the layout, spacing and line length can be checked with a realistic amount of text. This placeholder will be replaced with.",
+    "faqs": [
+      {
+        "q": "[Dummy] Question 1 for patients in Hyderabad?",
+        "a": "[Dummy] Answer 1. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so the layout, spacing and line length can be checked with."
+      },
+      {
+        "q": "[Dummy] Question 2 for patients in Hyderabad?",
+        "a": "[Dummy] Answer 2. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so the layout, spacing and line length can be checked with."
+      },
+      {
+        "q": "[Dummy] Question 3 for patients in Hyderabad?",
+        "a": "[Dummy] Answer 3. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so the layout, spacing and line length can be checked with."
+      }
+    ]
+  },
+  {
+    "slug": "chennai",
+    "city": "Chennai",
+    "state": "Tamil Nadu",
+    "region": "South",
+    "mode": "remote",
+    "title": "Online Gynaecologist in Chennai | Dr. Sanchari Pal",
+    "meta": "[Dummy] Meta description for Chennai. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so.",
+    "h1": "Online gynaecologist consultation in Chennai",
+    "intro": "[Dummy] Intro written for women in Chennai. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so the layout, spacing and line length can be checked with a realistic amount of text. This placeholder will be replaced with.",
+    "online_h": "What I can help with by phone",
+    "in_person_h": "When you need to be seen in person",
+    "in_person": "[Dummy] In-person visits and travel from Chennai. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so the layout, spacing and line length can be checked with a realistic amount of text. This placeholder will be replaced with.",
+    "faqs": [
+      {
+        "q": "[Dummy] Question 1 for patients in Chennai?",
+        "a": "[Dummy] Answer 1. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so the layout, spacing and line length can be checked with."
+      },
+      {
+        "q": "[Dummy] Question 2 for patients in Chennai?",
+        "a": "[Dummy] Answer 2. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so the layout, spacing and line length can be checked with."
+      },
+      {
+        "q": "[Dummy] Question 3 for patients in Chennai?",
+        "a": "[Dummy] Answer 3. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so the layout, spacing and line length can be checked with."
+      }
+    ]
+  },
+  {
+    "slug": "kochi",
+    "city": "Kochi",
+    "state": "Kerala",
+    "region": "South",
+    "mode": "remote",
+    "title": "Online Gynaecologist in Kochi | Dr. Sanchari Pal",
+    "meta": "[Dummy] Meta description for Kochi. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so.",
+    "h1": "Online gynaecologist consultation in Kochi",
+    "intro": "[Dummy] Intro written for women in Kochi. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so the layout, spacing and line length can be checked with a realistic amount of text. This placeholder will be replaced with.",
+    "online_h": "What I can help with by phone",
+    "in_person_h": "When you need to be seen in person",
+    "in_person": "[Dummy] In-person visits and travel from Kochi. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so the layout, spacing and line length can be checked with a realistic amount of text. This placeholder will be replaced with.",
+    "faqs": [
+      {
+        "q": "[Dummy] Question 1 for patients in Kochi?",
+        "a": "[Dummy] Answer 1. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so the layout, spacing and line length can be checked with."
+      },
+      {
+        "q": "[Dummy] Question 2 for patients in Kochi?",
+        "a": "[Dummy] Answer 2. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so the layout, spacing and line length can be checked with."
+      },
+      {
+        "q": "[Dummy] Question 3 for patients in Kochi?",
+        "a": "[Dummy] Answer 3. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so the layout, spacing and line length can be checked with."
+      }
+    ]
+  },
+  {
+    "slug": "coimbatore",
+    "city": "Coimbatore",
+    "state": "Tamil Nadu",
+    "region": "South",
+    "mode": "remote",
+    "title": "Online Gynaecologist in Coimbatore | Dr. Sanchari Pal",
+    "meta": "[Dummy] Meta description for Coimbatore. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so.",
+    "h1": "Online gynaecologist consultation in Coimbatore",
+    "intro": "[Dummy] Intro written for women in Coimbatore. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so the layout, spacing and line length can be checked with a realistic amount of text. This placeholder will be replaced with.",
+    "online_h": "What I can help with by phone",
+    "in_person_h": "When you need to be seen in person",
+    "in_person": "[Dummy] In-person visits and travel from Coimbatore. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so the layout, spacing and line length can be checked with a realistic amount of text. This placeholder will be replaced with.",
+    "faqs": [
+      {
+        "q": "[Dummy] Question 1 for patients in Coimbatore?",
+        "a": "[Dummy] Answer 1. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so the layout, spacing and line length can be checked with."
+      },
+      {
+        "q": "[Dummy] Question 2 for patients in Coimbatore?",
+        "a": "[Dummy] Answer 2. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so the layout, spacing and line length can be checked with."
+      },
+      {
+        "q": "[Dummy] Question 3 for patients in Coimbatore?",
+        "a": "[Dummy] Answer 3. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so the layout, spacing and line length can be checked with."
+      }
+    ]
+  },
+  {
+    "slug": "visakhapatnam",
+    "city": "Visakhapatnam",
+    "state": "Andhra Pradesh",
+    "region": "South",
+    "mode": "remote",
+    "title": "Online Gynaecologist in Visakhapatnam | Dr. Sanchari Pal",
+    "meta": "[Dummy] Meta description for Visakhapatnam. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so.",
+    "h1": "Online gynaecologist consultation in Visakhapatnam",
+    "intro": "[Dummy] Intro written for women in Visakhapatnam. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so the layout, spacing and line length can be checked with a realistic amount of text. This placeholder will be replaced with.",
+    "online_h": "What I can help with by phone",
+    "in_person_h": "When you need to be seen in person",
+    "in_person": "[Dummy] In-person visits and travel from Visakhapatnam. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so the layout, spacing and line length can be checked with a realistic amount of text. This placeholder will be replaced with.",
+    "faqs": [
+      {
+        "q": "[Dummy] Question 1 for patients in Visakhapatnam?",
+        "a": "[Dummy] Answer 1. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so the layout, spacing and line length can be checked with."
+      },
+      {
+        "q": "[Dummy] Question 2 for patients in Visakhapatnam?",
+        "a": "[Dummy] Answer 2. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so the layout, spacing and line length can be checked with."
+      },
+      {
+        "q": "[Dummy] Question 3 for patients in Visakhapatnam?",
+        "a": "[Dummy] Answer 3. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so the layout, spacing and line length can be checked with."
+      }
+    ]
+  }
+]

@@ -1,4 +1,8 @@
 {
+  "buildCommand": "node scripts/build.mjs",
+  "outputDirectory": "dist",
+  "cleanUrls": true,
+  "trailingSlash": true,
   "headers": [
     {
       "source": "/prescription",
