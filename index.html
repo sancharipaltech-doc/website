@@ -176,6 +176,9 @@
     .cards { display: grid; gap: 16px; margin-top: 24px; }
     .card { background: var(--card); padding: 24px; border-radius: var(--radius); box-shadow: var(--shadow); }
     .card p { margin: 0; color: var(--muted); }
+    .card-link { display: inline-block; margin-top: 12px; font-weight: 700; text-decoration: none; }
+    .card-link:hover { text-decoration: underline; }
+    .help-more { display: flex; flex-wrap: wrap; justify-content: center; gap: 12px; margin-top: 28px; }
 
     /* Testimonials */
     .quotes-head { display: flex; align-items: flex-end; justify-content: space-between; gap: 16px; }
@@ -285,6 +288,7 @@
       <nav class="nav">
         <a href="#about">About</a>
         <a href="#help">How I help</a>
+        <a href="/treatments/">Treatments</a>
         <a href="#testimonials">Testimonials</a>
         <a href="#clinic">Clinic</a>
         <a href="#reels">Instagram</a>
@@ -353,20 +357,28 @@
           <article class="card">
             <h3>Pregnancy &amp; Childbirth</h3>
             <p>Care through your pregnancy and delivery, vaginal birthing including water birthing and C-sections, instrumental delivery including forceps and vacuum assisted, high risk pregnancy, fetal Doppler scans and epidural pain relief.</p>
+            <a class="card-link" href="/treatments/#pregnancy">See treatments →</a>
           </article>
           <article class="card">
             <h3>Fertility &amp; IVF</h3>
             <p>Fertility check-ups and natural conception, IUI, IVF/ICSI treatment, including egg freezing, ovarian tissue cortex cryopreservation, embryo freezing, egg retrieval, ICSI, frozen embryo transfer, genetic testing of embryos (PGT) and semen preparation. Legions of experience with regenerative therapies like PRP and stem cells. </p>
+            <a class="card-link" href="/treatments/#fertility">See treatments →</a>
           </article>
          
           <article class="card">
             <h3>Keyhole gynae surgery</h3>
             <p>Advanced Laparoscopy and hysteroscopy for fibroids (myomectomy), ovarian cysts, endometriosis, fertility enhancing surgeries, uterine polyps, septum and adhesions, smaller cuts and faster recovery. </p>
+            <a class="card-link" href="/treatments/#gynae">See treatments →</a>
           </article>
           <article class="card">
             <h3>Periods &amp; women's health</h3>
             <p>Irregular or painful periods, endometriosis, adenomyosis, adolescent gynaecology, cervical cancer vaccination, and safe, confidential MTP.</p>
+            <a class="card-link" href="/treatments/#womens-health">See treatments →</a>
           </article>
+        </div>
+        <div class="help-more">
+          <a class="btn btn-ghost" href="/treatments/">All treatments and consultations</a>
+          <a class="btn btn-ghost" href="/online-gynaecologist-consultation/">Consult online from your city</a>
         </div>
       </div>
     </section>
@@ -448,6 +460,7 @@
 
   <footer class="site-footer">
     <div class="container">
+      <p class="footer-links"><a href="/treatments/">Treatments</a> · <a href="/online-gynaecologist-consultation/">Online consultation</a></p>
       <p>© <span id="year"></span> Dr. Sanchari Pal</p>
       <p class="muted small">Information on this site is for general awareness and is not a substitute for a consultation.</p>
     </div>

@@ -1,0 +1,51 @@
+{
+  "treatments": {
+    "title": "Treatments & Consultations | Dr. Sanchari Pal",
+    "meta": "[Dummy] Meta description for the treatments hub. This placeholder will be replaced with the reviewed text from the Google Sheet. It is.",
+    "h1": "Treatments and consultations",
+    "intro": "[Dummy] Intro for the treatments hub. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so the layout, spacing and line length can be checked with a realistic amount of text. This placeholder will be replaced with the.",
+    "categories": {
+      "pregnancy": "[Dummy] Short intro for the pregnancy category. This placeholder will be replaced with the reviewed text from the Google Sheet. It is.",
+      "fertility": "[Dummy] Short intro for the fertility category. This placeholder will be replaced with the reviewed text from the Google Sheet. It is.",
+      "gynae": "[Dummy] Short intro for the gynae category. This placeholder will be replaced with the reviewed text from the Google Sheet. It is.",
+      "scans": "[Dummy] Short intro for the scans category. This placeholder will be replaced with the reviewed text from the Google Sheet. It is.",
+      "contraception": "[Dummy] Short intro for the contraception category. This placeholder will be replaced with the reviewed text from the Google Sheet. It is.",
+      "womens-health": "[Dummy] Short intro for the womens-health category. This placeholder will be replaced with the reviewed text from the Google Sheet. It is."
+    },
+    "cta": "[Dummy] Closing line. This placeholder will be replaced with the reviewed text from the Google Sheet. It is."
+  },
+  "online": {
+    "title": "Online Gynaecologist Consultation | Dr. Sanchari Pal",
+    "meta": "[Dummy] Meta description for the online consultation hub. This placeholder will be replaced with the reviewed text from the Google Sheet. It.",
+    "h1": "Online gynaecologist consultation",
+    "intro": "[Dummy] Intro for the online consultation hub. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so the layout, spacing and line length can be checked with a realistic amount of text. This placeholder will be replaced with.",
+    "what_online_h": "What we can do in a phone consultation",
+    "what_online": [
+      "[Dummy] Thing we can do by phone 1. This placeholder will be.",
+      "[Dummy] Thing we can do by phone 2. This placeholder will be.",
+      "[Dummy] Thing we can do by phone 3. This placeholder will be.",
+      "[Dummy] Thing we can do by phone 4. This placeholder will be.",
+      "[Dummy] Thing we can do by phone 5. This placeholder will be.",
+      "[Dummy] Thing we can do by phone 6. This placeholder will be."
+    ],
+    "cities_h": "Consult from your city",
+    "faqs": [
+      {
+        "q": "[Dummy] Online consultation question 1?",
+        "a": "[Dummy] Answer 1. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so the layout, spacing and line length can be checked with."
+      },
+      {
+        "q": "[Dummy] Online consultation question 2?",
+        "a": "[Dummy] Answer 2. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so the layout, spacing and line length can be checked with."
+      },
+      {
+        "q": "[Dummy] Online consultation question 3?",
+        "a": "[Dummy] Answer 3. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so the layout, spacing and line length can be checked with."
+      },
+      {
+        "q": "[Dummy] Online consultation question 4?",
+        "a": "[Dummy] Answer 4. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so the layout, spacing and line length can be checked with."
+      }
+    ]
+  }
+}
