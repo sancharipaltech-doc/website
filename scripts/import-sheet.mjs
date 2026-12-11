@@ -1,9 +1,10 @@
 // Imports reviewed content from the Google review sheet into data/*.json.
 //
-// Usual use: import every page Dr. Sanchari has marked "Approved" in the sheet's Page index tab:
-//   node scripts/import-sheet.mjs --sheet <google-sheet-id> --approved-pages
-// The sheet must be shared as "Anyone with the link: Viewer". Instead of --sheet you can pass
-// --dir <folder> with one CSV per tab (File → Download → CSV), named after the tab, e.g. Treatments.csv.
+// Run by hand when reviewed pages are ready. Either name the pages, or take those marked "Approved":
+//   node scripts/import-sheet.mjs --dir sheet-export --only ivf-icsi,pcos-management --mark-reviewed
+//   node scripts/import-sheet.mjs --dir sheet-export --approved-pages
+// --dir is a folder with one CSV per tab (File → Download → CSV), named after the tab, e.g. Treatments.csv.
+// --sheet <google-sheet-id> reads the sheet directly instead, if it is shared as "Anyone with the link: Viewer".
 //
 // How a page counts as approved:
 //   • Treatment, city and hub pages: Status = "Approved" on the page's row in the Page index tab.
@@ -19,7 +20,7 @@
 // Other options:
 //   --only <ids>      import only these pages (treatment slugs, city-<slug>, hub-treatments, hub-online, shared)
 //   --mark-reviewed   with --only: also mark those pages reviewed
-//   --report <file>   write a Markdown summary (used for the sync pull request)
+//   --report <file>   write a Markdown summary (for a pull request description)
 import fs from "node:fs";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
@@ -249,7 +250,7 @@ if (stats.unknown.length) console.warn("not matched:", stats.unknown.join(", "))
 
 if (REPORT) {
   const md = [
-    "## Content synced from the review sheet",
+    "## Content imported from the review sheet",
     "",
     newlyReviewed.length ? `**Newly approved pages (will be published when this is merged):**\n${newlyReviewed.map((p) => `- ${p}`).join("\n")}` : "No newly approved pages; text of already-approved pages was updated.",
     "",
@@ -257,7 +258,7 @@ if (REPORT) {
     "",
     stats.notes.length || issues.length ? `### Please check\n${[...stats.notes, ...issues].map((x) => `- ${x}`).join("\n")}` : "No proofreading issues found.",
     "",
-    "Fix anything listed above in the Google Sheet (column C or the edit column); the next sync picks it up.",
+    "Fix anything listed above in the Google Sheet (column C or the edit column), then import again.",
   ].join("\n");
   fs.writeFileSync(REPORT, md + "\n");
 }
