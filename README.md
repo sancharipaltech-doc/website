@@ -25,6 +25,12 @@ The website of Dr. Sanchari Pal: a hand-made homepage plus generated pages for e
 
 Vercel runs `node scripts/build.mjs` on every push (see `vercel.json`) and serves `dist/`. There are no dependencies to install.
 
+## Publishing page by page
+
+Each page in `data/` can carry `"reviewed": true`. With `"draft": false`, the build publishes **only reviewed pages**: the hubs, footer, related links and sitemap list only those, and the rest are left out. So reviewed pages can go live while others are still being written.
+
+Before anything goes live, `data/shared.json` (text used on every page) and the treatments hub in `data/hubs.json` must also be `"reviewed": true`.
+
 ## Draft mode (the safety switch)
 
 `data/site.json` has `"draft": true`. While it is true:
@@ -32,7 +38,7 @@ Vercel runs `node scripts/build.mjs` on every push (see `vercel.json`) and serve
 - every generated page has `noindex` and a dark "Draft preview" banner;
 - the generated pages are left out of `sitemap.xml`.
 
-When `"draft"` is set to `false`, the build **fails** if any `[Dummy]`, `[Please confirm]` or `[Automatic]` text is left in `data/`. The same check runs on every pull request (`.github/workflows/check.yml`).
+When `"draft"` is set to `false`, the build **fails** if any page being published still contains placeholder text such as `[Dummy]` or `[Please confirm]`. The same check runs on every pull request (`.github/workflows/check.yml`).
 
 ## Updating content from the review sheet
 
@@ -43,6 +49,10 @@ When `"draft"` is set to `false`, the build **fails** if any `[Dummy]`, `[Please
    node scripts/import-sheet.mjs --dir sheet-export --approved-only
    ```
    For each row, Dr. Sanchari's edit is used when filled in, otherwise the draft text. `--approved-only` takes only rows marked **Approved**.
+   To import only some pages, add `--only` with their IDs (treatment slugs, `city-<slug>`, `hub-treatments`, `hub-online`, `shared`), and `--mark-reviewed` to mark them ready to publish:
+   ```
+   node scripts/import-sheet.mjs --sheet <id> --only high-risk-pregnancy,ivf-icsi --mark-reviewed
+   ```
 3. Check: `node scripts/build.mjs --check`
 4. When everything is approved: set `"draft": false` and `"lastReviewed"` in `data/site.json`, fill in the clinic address, then build and commit.
 

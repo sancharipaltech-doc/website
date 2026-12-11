@@ -27,6 +27,12 @@ function breadcrumbs(items) {
     .join("")}</ol></nav>`;
 }
 
+function byline(ctx) {
+  const { site, shared } = ctx;
+  const date = site.lastReviewed ? new Date(site.lastReviewed + "T00:00:00Z").toLocaleDateString("en-IN", { day: "numeric", month: "long", year: "numeric", timeZone: "UTC" }) : "";
+  return `<p class="byline">${esc(shared.byline)}${date ? ` · Last reviewed ${esc(date)}` : ""}</p>`;
+}
+
 function bookingBand(ctx) {
   const { site, shared } = ctx;
   return `<section class="section">
@@ -104,8 +110,11 @@ function jsonLd(ctx, { url, name, description, crumbs, faqs, about }) {
   return `<script type="application/ld+json">${JSON.stringify({ "@context": "https://schema.org", "@graph": graph }).replace(/</g, "\\u003c")}</script>`;
 }
 
-export function layout(ctx, { url, title, meta, body, ld, nav }) {
+export function layout(ctx, { url, title, meta, body, ld, nav, reviewed }) {
   const { site, shared, treatments, cities } = ctx;
+  const banner = !site.draft ? "" : reviewed
+    ? '<div class="draft-banner">Preview: reviewed content, not published yet.</div>'
+    : '<div class="draft-banner">Draft preview with dummy content. Not for publishing.</div>';
   const canonical = `${site.domain}${url}`;
   const byCat = site.categories.map((c) => ({ ...c, items: treatments.filter((t) => t.category === c.id) }));
   return `<!doctype html>
@@ -134,14 +143,14 @@ export function layout(ctx, { url, title, meta, body, ld, nav }) {
   ${ld}
 </head>
 <body>
-  ${site.draft ? '<div class="draft-banner">Draft preview with dummy content. Not for publishing.</div>' : ""}
+  ${banner}
   <header class="site-header">
     <div class="container header-inner">
       <a href="/" class="brand">${esc(site.name)}</a>
       <nav class="nav" aria-label="Main">
         <a href="/#about">About</a>
         <a href="/treatments/"${nav === "treatments" ? ' aria-current="page"' : ""}>Treatments</a>
-        <a href="/online-gynaecologist-consultation/"${nav === "online" ? ' aria-current="page"' : ""}>Online consultation</a>
+        ${ctx.publish.onlineHub ? `<a href="/online-gynaecologist-consultation/"${nav === "online" ? ' aria-current="page"' : ""}>Online consultation</a>` : ""}
         <a href="/#clinic">Clinic</a>
       </nav>
       <a class="btn btn-small header-book" href="${esc(site.topmateUrl)}" target="_blank" rel="noopener">Book a Phone Consultation</a>
@@ -157,12 +166,12 @@ ${body}
       <div class="footer-cols">
         <div>
           <h3>Treatments</h3>
-          <ul>${byCat.map((c) => `<li><a href="/treatments/#${c.id}">${esc(c.name)}</a></li>`).join("")}</ul>
+          <ul>${byCat.filter((c) => c.items.length).map((c) => `<li><a href="/treatments/#${c.id}">${esc(c.name)}</a></li>`).join("")}</ul>
         </div>
-        <div class="wide">
+        ${cities.length ? `<div class="wide">
           <h3>Online consultation from</h3>
           <ul>${cities.map((c) => `<li><a href="${cityUrl(c)}">${esc(c.city)}</a></li>`).join("")}</ul>
-        </div>
+        </div>` : ""}
         <div>
           <h3>${esc(site.name)}</h3>
           <ul>
@@ -213,7 +222,7 @@ export function treatmentPage(ctx, t) {
       ${t.online !== "Clinic only" ? `<a class="btn" href="${esc(site.topmateUrl)}" target="_blank" rel="noopener">Book a phone consultation</a>` : ""}
       <a class="btn ${t.online !== "Clinic only" ? "btn-ghost" : ""}" href="/#clinic">Visit my clinic</a>
     </div>
-    <p class="byline">${esc(shared.byline)}</p>
+    ${byline(ctx)}
   </div>
 </section>
 
@@ -255,7 +264,7 @@ ${related.length ? `<section class="section section-tint">
 
 ${bookingBand(ctx)}`;
   const ld = jsonLd(ctx, { url, name: t.title, description: t.meta, crumbs, faqs: t.faqs, about: { "@type": t.schemaType, name: t.name } });
-  return layout(ctx, { url, title: t.title, meta: t.meta, body, ld, nav: "treatments" });
+  return layout(ctx, { url, title: t.title, meta: t.meta, body, ld, nav: "treatments", reviewed: t.reviewed });
 }
 
 // ---------- City page ----------
@@ -279,7 +288,7 @@ export function cityPage(ctx, c) {
       <a class="btn" href="${esc(site.topmateUrl)}" target="_blank" rel="noopener">Book a phone consultation</a>
       <a class="btn btn-ghost" href="/#clinic">Visit my clinic in Mumbai</a>
     </div>
-    <p class="byline">${esc(shared.byline)}</p>
+    ${byline(ctx)}
   </div>
 </section>
 
@@ -325,7 +334,7 @@ ${nearby.length ? `<section class="section">
 
 ${bookingBand(ctx)}`;
   const ld = jsonLd(ctx, { url, name: c.title, description: c.meta, crumbs, faqs: c.faqs });
-  return layout(ctx, { url, title: c.title, meta: c.meta, body, ld, nav: "online" });
+  return layout(ctx, { url, title: c.title, meta: c.meta, body, ld, nav: "online", reviewed: c.reviewed });
 }
 
 // ---------- Treatments hub ----------
@@ -339,13 +348,14 @@ export function treatmentsHub(ctx) {
   <div class="container">
     <h1>${esc(h.h1)}</h1>
     <p class="lead">${esc(h.intro)}</p>
-    <ul class="chips" style="margin-top:20px">${site.categories.map((c) => `<li><a href="#${c.id}">${esc(c.name)}</a></li>`).join("")}</ul>
+    <ul class="chips" style="margin-top:20px">${site.categories.filter((c) => treatments.some((t) => t.category === c.id)).map((c) => `<li><a href="#${c.id}">${esc(c.name)}</a></li>`).join("")}</ul>
   </div>
 </section>
 
 <section class="section section-tint" style="padding-top:8px">
   <div class="container">
     ${site.categories
+      .filter((c) => treatments.some((t) => t.category === c.id))
       .map((c) => {
         const items = treatments.filter((t) => t.category === c.id);
         return `<div class="cat-block" id="${c.id}">
@@ -363,7 +373,7 @@ export function treatmentsHub(ctx) {
 
 ${bookingBand(ctx)}`;
   const ld = jsonLd(ctx, { url, name: h.title, description: h.meta, crumbs });
-  return layout(ctx, { url, title: h.title, meta: h.meta, body, ld, nav: "treatments" });
+  return layout(ctx, { url, title: h.title, meta: h.meta, body, ld, nav: "treatments", reviewed: h.reviewed });
 }
 
 // ---------- Online consultation hub ----------
@@ -383,7 +393,7 @@ export function onlineHub(ctx) {
     <div class="hero-ctas">
       <a class="btn" href="${esc(site.topmateUrl)}" target="_blank" rel="noopener">Book a phone consultation</a>
     </div>
-    <p class="byline">${esc(shared.byline)}</p>
+    ${byline(ctx)}
   </div>
 </section>
 
@@ -425,5 +435,5 @@ export function onlineHub(ctx) {
 
 ${bookingBand(ctx)}`;
   const ld = jsonLd(ctx, { url, name: h.title, description: h.meta, crumbs, faqs: h.faqs });
-  return layout(ctx, { url, title: h.title, meta: h.meta, body, ld, nav: "online" });
+  return layout(ctx, { url, title: h.title, meta: h.meta, body, ld, nav: "online", reviewed: h.reviewed });
 }

@@ -5,60 +5,62 @@
     "category": "pregnancy",
     "schemaType": "MedicalTherapy",
     "online": "Partly",
-    "onlineNote": "[Dummy] Note on what can be done by phone for high-risk pregnancy care.",
-    "title": "High-risk pregnancy care | Dr. Sanchari Pal",
-    "meta": "[Dummy] Meta description for High-risk pregnancy care. This placeholder will be replaced with the reviewed text from the Google Sheet. It is.",
+    "onlineNote": "First opinion, report review and care planning by phone. Scans, monitoring and delivery are in person.",
+    "title": "High-Risk Pregnancy Care in Mumbai | Dr. Sanchari Pal",
+    "meta": "High-risk pregnancy care for BP, diabetes, twins, medical disorders, abnormal fetal Doppler, previous loss or C-section. Phone or Mumbai clinic.",
     "h1": "High-risk pregnancy care",
-    "intro": "[Dummy] Intro for High-risk pregnancy care. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so the layout, spacing and line length can be checked with a realistic amount of text. This placeholder will be.",
-    "what_h": "[Dummy] What is high-risk pregnancy care?",
-    "what": "[Dummy] What it is. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so the layout, spacing and line length can be checked with a realistic amount of text. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so the layout, spacing and line length can be checked with a realistic amount of text. This placeholder will be replaced.",
-    "signs_h": "[Dummy] Who this is for",
+    "intro": "A pregnancy is called high-risk when you or your baby need closer monitoring than usual. It does not mean something will go wrong. It means we plan ahead, watch the right things at the right time, and act early if anything changes.",
+    "what_h": "What makes a pregnancy high-risk?",
+    "what": "Some risks are present before pregnancy, such as diabetes, thyroid disease, high blood pressure, heart or kidney conditions, or being over 35. Others come from your history, such as a previous miscarriage, preterm birth, stillbirth or C-section. Some develop during pregnancy, such as preeclampsia, gestational diabetes, a low-lying placenta, twins, or a baby that is not growing as expected. Many women have more than one of these, and each needs its own plan.",
+    "signs_h": "You may need high-risk care if you have",
     "signs": [
-      "[Dummy] Bullet point 1. This placeholder will be replaced with the reviewed.",
-      "[Dummy] Bullet point 2. This placeholder will be replaced with the reviewed.",
-      "[Dummy] Bullet point 3. This placeholder will be replaced with the reviewed.",
-      "[Dummy] Bullet point 4. This placeholder will be replaced with the reviewed.",
-      "[Dummy] Bullet point 5. This placeholder will be replaced with the reviewed.",
-      "[Dummy] Bullet point 6. This placeholder will be replaced with the reviewed."
+      "High blood pressure, diabetes, thyroid, heart, kidney or autoimmune conditions",
+      "A history of miscarriage, preterm birth, stillbirth or a previous C-section",
+      "A twin or multiple pregnancy",
+      "Pregnancy after IVF, or at age 35 or above",
+      "A low-lying placenta (placenta previa) or bleeding in pregnancy",
+      "A baby that is small for dates or has a finding on a scan",
+      "Anaemia in pregnancy",
+      "An Rh-negative blood group"
     ],
-    "approach_h": "[Dummy] My approach",
-    "approach": "[Dummy] Approach. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so the layout, spacing and line length can be checked with a realistic amount of text. This placeholder will be replaced with.",
+    "approach_h": "How I manage a high-risk pregnancy",
+    "approach": "I build a care plan around your specific risks, not a standard checklist. That means deciding which tests and scans you need and when, which warning signs to watch for at home, and where and how you should ideally deliver.",
     "approach_points": [
-      "[Dummy] Treatment option 1. This placeholder will be replaced with the reviewed.",
-      "[Dummy] Treatment option 2. This placeholder will be replaced with the reviewed.",
-      "[Dummy] Treatment option 3. This placeholder will be replaced with the reviewed.",
-      "[Dummy] Treatment option 4. This placeholder will be replaced with the reviewed.",
-      "[Dummy] Treatment option 5. This placeholder will be replaced with the reviewed."
+      "A detailed review of your medical and pregnancy history and reports",
+      "A personalised schedule of visits, blood tests and growth and Doppler scans",
+      "Close control of blood pressure, sugar and thyroid levels, together with your physician where needed",
+      "Clear instructions on warning signs and when to come in straight away",
+      "Planning the timing and mode of delivery, with access to a hospital that has neonatal intensive care"
     ],
     "expect_h": "What to expect",
     "expect": [
-      "[Dummy] Step 1. This placeholder will be replaced with the reviewed text.",
-      "[Dummy] Step 2. This placeholder will be replaced with the reviewed text.",
-      "[Dummy] Step 3. This placeholder will be replaced with the reviewed text.",
-      "[Dummy] Step 4. This placeholder will be replaced with the reviewed text."
+      "First consultation: I go through your history and reports and explain what your risk factors mean in practice.",
+      "We agree on a plan: the tests, scans and visit schedule for each trimester.",
+      "Regular follow-up: visits become more frequent as your due date approaches, or sooner if anything changes.",
+      "Delivery planning: we decide together on the safest timing and mode of birth."
     ],
     "online_h": "Phone consultation or clinic visit?",
-    "online_text": "[Dummy] Phone or clinic. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so the layout, spacing and line length can be checked with a realistic amount of text. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so the layout, spacing.",
+    "online_text": "If you live outside Mumbai or are early in pregnancy, a phone consultation is a good way to get a second opinion, have your reports reviewed and plan your care. Scans, examinations and delivery need to happen in person, either at my clinic in Mumbai or with a local obstetrician working from the plan we agree.",
     "faqs": [
       {
-        "q": "[Dummy] Frequently asked question 1 about high-risk pregnancy care?",
-        "a": "[Dummy] Answer 1. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so the layout, spacing and line length."
+        "q": "Does high-risk mean my baby will have problems?",
+        "a": "No. Most women with a high-risk pregnancy have healthy babies. The label means you need closer monitoring so that problems, if any, are picked up early."
       },
       {
-        "q": "[Dummy] Frequently asked question 2 about high-risk pregnancy care?",
-        "a": "[Dummy] Answer 2. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so the layout, spacing and line length can be checked with."
+        "q": "Can I have a normal delivery if my pregnancy is high-risk?",
+        "a": "Often, yes. Many high-risk pregnancies end in a normal delivery. The decision depends on your condition and your baby's wellbeing closer to the due date, and we discuss it openly."
       },
       {
-        "q": "[Dummy] Frequently asked question 3 about high-risk pregnancy care?",
-        "a": "[Dummy] Answer 3. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so the."
+        "q": "How often will I need check-ups?",
+        "a": "It depends on your risk factors. Usually visits are more frequent than in a routine pregnancy, especially in the third trimester."
       },
       {
-        "q": "[Dummy] Frequently asked question 4 about high-risk pregnancy care?",
-        "a": "[Dummy] Answer 4. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so the layout, spacing and line length can be checked."
+        "q": "Can I get a second opinion on my high-risk pregnancy by phone?",
+        "a": "Yes. Share your scans and reports before the call and I will review them and suggest a plan you can follow with your local doctor or at my clinic."
       },
       {
-        "q": "[Dummy] Frequently asked question 5 about high-risk pregnancy care?",
-        "a": "[Dummy] Answer 5. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so the layout, spacing and line length."
+        "q": "When should I go to hospital straight away?",
+        "a": "Go immediately if you have bleeding, leaking fluid, severe headache or blurred vision, severe abdominal pain, fits, high fever, or if your baby is moving less than usual."
       }
     ],
     "related": [
@@ -67,7 +69,12 @@
       "recurrent-miscarriage",
       "obstetric-intensive-care"
     ],
-    "keywords": []
+    "keywords": [
+      "high risk pregnancy doctor Mumbai",
+      "high risk pregnancy specialist",
+      "high risk pregnancy consultation online"
+    ],
+    "reviewed": true
   },
   {
     "slug": "hypertension-in-pregnancy",
@@ -75,61 +82,61 @@
     "category": "pregnancy",
     "schemaType": "MedicalTherapy",
     "online": "Partly",
-    "onlineNote": "[Dummy] Note on what can be done by phone for high blood pressure in pregnancy.",
-    "title": "High blood pressure in pregnancy | Dr. Sanchari Pal",
-    "meta": "[Dummy] Meta description for High blood pressure in pregnancy. This placeholder will be replaced with the reviewed text from the Google Sheet.",
-    "h1": "High blood pressure in pregnancy",
-    "intro": "[Dummy] Intro for High blood pressure in pregnancy. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so the layout, spacing and line length can be checked with a realistic.",
-    "what_h": "[Dummy] What is high blood pressure in pregnancy?",
-    "what": "[Dummy] What it is. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so the layout, spacing and line length can be checked with a realistic amount of text. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so the layout, spacing and line length.",
-    "signs_h": "[Dummy] Who this is for",
+    "onlineNote": "BP review, medicine planning and follow-up by phone. Examination, tests and urgent symptoms need a visit.",
+    "title": "High BP & Preeclampsia in Pregnancy | Dr. Sanchari Pal",
+    "meta": "Care for high blood pressure and preeclampsia in pregnancy: monitoring, safe medicines and delivery planning. Phone consults and Mumbai clinic.",
+    "h1": "High blood pressure and preeclampsia in pregnancy",
+    "intro": "High blood pressure in pregnancy is common and, when it is watched closely, usually well controlled. The aim is to keep you and your baby safe, pick up preeclampsia early, and plan the right time to deliver.",
+    "what_h": "Types of high blood pressure in pregnancy",
+    "what": "Some women have high blood pressure before pregnancy (chronic hypertension). Others develop it after 20 weeks (gestational hypertension). Preeclampsia is high blood pressure with signs that other organs are affected, such as protein in the urine or changes in blood tests. It can affect the kidneys, liver, brain and the baby's growth, which is why it needs careful monitoring. Eclampsia means seizures (fits) caused by uncontrolled high blood pressure in pregnancy.",
+    "signs_h": "Warning signs to report straight away",
     "signs": [
-      "[Dummy] Bullet point 1. This placeholder will be replaced with the reviewed.",
-      "[Dummy] Bullet point 2. This placeholder will be replaced with the reviewed.",
-      "[Dummy] Bullet point 3. This placeholder will be replaced with the reviewed.",
-      "[Dummy] Bullet point 4. This placeholder will be replaced with the reviewed.",
-      "[Dummy] Bullet point 5. This placeholder will be replaced with the reviewed.",
-      "[Dummy] Bullet point 6. This placeholder will be replaced with the reviewed."
+      "A severe headache that does not go away",
+      "Blurred vision, flashing lights or spots",
+      "Pain under the ribs or in the upper abdomen",
+      "Sudden swelling of the face, hands or feet",
+      "Feeling very unwell, vomiting or breathlessness",
+      "Your baby moving less than usual"
     ],
-    "approach_h": "[Dummy] My approach",
-    "approach": "[Dummy] Approach. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so the layout, spacing and line length can be checked.",
+    "approach_h": "How I manage it",
+    "approach": "I combine regular blood pressure checks, blood and urine tests and growth scans to see how both of you are doing. Treatment is adjusted as the pregnancy progresses.",
     "approach_points": [
-      "[Dummy] Treatment option 1. This placeholder will be replaced with the reviewed.",
-      "[Dummy] Treatment option 2. This placeholder will be replaced with the reviewed.",
-      "[Dummy] Treatment option 3. This placeholder will be replaced with the reviewed.",
-      "[Dummy] Treatment option 4. This placeholder will be replaced with the reviewed.",
-      "[Dummy] Treatment option 5. This placeholder will be replaced with the reviewed."
+      "Home blood pressure monitoring with clear target numbers",
+      "Pregnancy-safe blood pressure medicines when needed",
+      "Low-dose aspirin from early pregnancy for women at higher risk of preeclampsia, when appropriate",
+      "Growth and Doppler scans to check the baby",
+      "Planning the timing of delivery, which is the definitive treatment for preeclampsia"
     ],
     "expect_h": "What to expect",
     "expect": [
-      "[Dummy] Step 1. This placeholder will be replaced with the reviewed text.",
-      "[Dummy] Step 2. This placeholder will be replaced with the reviewed text.",
-      "[Dummy] Step 3. This placeholder will be replaced with the reviewed text.",
-      "[Dummy] Step 4. This placeholder will be replaced with the reviewed text.",
-      "[Dummy] Step 5. This placeholder will be replaced with the reviewed text."
+      "Review: your readings, medicines, urine and blood tests.",
+      "Plan: target BP, how often to check at home and when to call.",
+      "Monitoring: regular tests and scans, more often if readings rise.",
+      "Delivery: timing chosen to balance your safety with your baby's maturity.",
+      "After birth: BP is checked closely, as it can rise in the first days after delivery."
     ],
     "online_h": "Phone consultation or clinic visit?",
-    "online_text": "[Dummy] Phone or clinic. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so the layout, spacing and line length can be checked with a realistic amount of text. This placeholder.",
+    "online_text": "Phone follow-ups work well for reviewing home BP readings, adjusting medicines and going through test results. If you have warning signs, very high readings, or need an examination or scan, you must be seen in person without delay.",
     "faqs": [
       {
-        "q": "[Dummy] Frequently asked question 1 about high blood pressure in pregnancy?",
-        "a": "[Dummy] Answer 1. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so the layout, spacing and line."
+        "q": "Are blood pressure medicines safe in pregnancy?",
+        "a": "Yes, several are commonly used in pregnancy. Some medicines used outside pregnancy are not suitable, so do not change or stop any medicine without advice."
       },
       {
-        "q": "[Dummy] Frequently asked question 2 about high blood pressure in pregnancy?",
-        "a": "[Dummy] Answer 2. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so the layout, spacing and."
+        "q": "Can preeclampsia be prevented?",
+        "a": "It cannot always be prevented, but in women at higher risk, low-dose aspirin started early in pregnancy and calcium from the second trimester lower the risk. Regular checks help catch it early."
       },
       {
-        "q": "[Dummy] Frequently asked question 3 about high blood pressure in pregnancy?",
-        "a": "[Dummy] Answer 3. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so the layout, spacing and line."
+        "q": "Will I need a C-section?",
+        "a": "Not necessarily. Many women with high BP have a normal delivery, sometimes after induction. The mode of delivery depends on your condition and your baby."
       },
       {
-        "q": "[Dummy] Frequently asked question 4 about high blood pressure in pregnancy?",
-        "a": "[Dummy] Answer 4. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so the layout, spacing and line length can be checked with a realistic."
+        "q": "Does high BP go away after delivery?",
+        "a": "Pregnancy-related high BP usually settles within weeks after birth, but it needs follow-up. Women who had preeclampsia have a higher long-term risk of heart disease and should have their BP checked regularly."
       },
       {
-        "q": "[Dummy] Frequently asked question 5 about high blood pressure in pregnancy?",
-        "a": "[Dummy] Answer 5. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so the layout, spacing and line."
+        "q": "What BP reading should worry me?",
+        "a": "I give each patient their own target. As a general rule, a reading of 140/90 or higher means high blood pressure in pregnancy. A reading of 160/110 or higher is severe and needs urgent treatment, as does any warning symptom."
       }
     ],
     "related": [
@@ -137,7 +144,12 @@
       "diabetes-in-pregnancy",
       "obstetric-intensive-care"
     ],
-    "keywords": []
+    "keywords": [
+      "high BP in pregnancy",
+      "preeclampsia treatment",
+      "pregnancy hypertension doctor Mumbai"
+    ],
+    "reviewed": true
   },
   {
     "slug": "diabetes-in-pregnancy",
@@ -145,61 +157,61 @@
     "category": "pregnancy",
     "schemaType": "MedicalTherapy",
     "online": "Partly",
-    "onlineNote": "[Dummy] Note on what can be done by phone for diabetes in pregnancy (gestational diabetes).",
-    "title": "Diabetes in pregnancy (gestational diabetes) | Dr. Sanchari Pal",
-    "meta": "[Dummy] Meta description for Diabetes in pregnancy (gestational diabetes). This placeholder will be replaced with the reviewed text from the Google Sh",
-    "h1": "Diabetes in pregnancy (gestational diabetes)",
-    "intro": "[Dummy] Intro for Diabetes in pregnancy (gestational diabetes). This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so the layout.",
-    "what_h": "[Dummy] What is diabetes in pregnancy (gestational diabetes)?",
-    "what": "[Dummy] What it is. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so the layout, spacing and line length can be checked with a realistic amount of text. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so the layout, spacing and line length can be checked with a realistic amount of text. This placeholder will be replaced with the reviewed text from the Google.",
-    "signs_h": "[Dummy] Who this is for",
+    "onlineNote": "Sugar chart review, diet guidance and follow-up work well by phone. Scans and examinations in person.",
+    "title": "Gestational Diabetes Care | Dr. Sanchari Pal, Mumbai",
+    "meta": "Care for gestational and pre-existing diabetes in pregnancy: testing, diet, sugar monitoring, medicines and delivery planning. Phone or Mumbai clinic.",
+    "h1": "Diabetes in pregnancy",
+    "intro": "Gestational diabetes is common in Indian women and very manageable. With the right diet, monitoring and, if needed, medicines, most women go on to have healthy babies.",
+    "what_h": "What is gestational diabetes?",
+    "what": "Pregnancy hormones make the body less sensitive to insulin. When the body cannot make enough extra insulin, blood sugar rises: this is gestational diabetes. It usually appears in the second half of pregnancy and goes away after birth. Some women already have type 1 or type 2 diabetes before pregnancy, and they need planning even before conception. High sugar levels put the developing baby at a higher risk of problems in the development of the brain, spine and heart. They can also make the baby grow larger than usual and increase the chance of complications at birth, so good control matters.",
+    "signs_h": "You are more likely to develop it if you",
     "signs": [
-      "[Dummy] Bullet point 1. This placeholder will be replaced with the reviewed.",
-      "[Dummy] Bullet point 2. This placeholder will be replaced with the reviewed.",
-      "[Dummy] Bullet point 3. This placeholder will be replaced with the reviewed.",
-      "[Dummy] Bullet point 4. This placeholder will be replaced with the reviewed.",
-      "[Dummy] Bullet point 5. This placeholder will be replaced with the reviewed."
+      "Are overweight or have PCOS",
+      "Have a parent or sibling with diabetes",
+      "Had gestational diabetes or a large baby before",
+      "Are over 30",
+      "Have had high sugar readings in the past"
     ],
-    "approach_h": "[Dummy] My approach",
-    "approach": "[Dummy] Approach. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so the layout, spacing and line length can be checked with a realistic amount.",
+    "approach_h": "How I manage it",
+    "approach": "Most women can control their sugar with diet and activity changes. I explain what to eat in a practical, Indian-meal way, how to check your sugar, and what numbers to aim for.",
     "approach_points": [
-      "[Dummy] Treatment option 1. This placeholder will be replaced with the reviewed.",
-      "[Dummy] Treatment option 2. This placeholder will be replaced with the reviewed.",
-      "[Dummy] Treatment option 3. This placeholder will be replaced with the reviewed.",
-      "[Dummy] Treatment option 4. This placeholder will be replaced with the reviewed.",
-      "[Dummy] Treatment option 5. This placeholder will be replaced with the reviewed.",
-      "[Dummy] Treatment option 6. This placeholder will be replaced with the reviewed."
+      "Glucose testing at the first visit and again at 24 to 28 weeks",
+      "A practical diet plan built around Indian meals, with a dietitian where needed",
+      "Home sugar monitoring with clear targets",
+      "Metformin or insulin when diet alone is not enough",
+      "Growth scans, and a detailed fetal echocardiogram to check the baby's heart, to follow the baby's size and weight and plan the timing of delivery",
+      "A sugar test 6 to 12 weeks after birth, because the risk of type 2 diabetes later is higher"
     ],
     "expect_h": "What to expect",
     "expect": [
-      "[Dummy] Step 1. This placeholder will be replaced with the reviewed text.",
-      "[Dummy] Step 2. This placeholder will be replaced with the reviewed text.",
-      "[Dummy] Step 3. This placeholder will be replaced with the reviewed text.",
-      "[Dummy] Step 4. This placeholder will be replaced with the reviewed text.",
-      "[Dummy] Step 5. This placeholder will be replaced with the reviewed text."
+      "Diagnosis: a glucose test, and an explanation of what your results mean.",
+      "Plan: diet, activity, sugar targets and how often to check.",
+      "Follow-up: we review your sugar chart regularly and adjust treatment.",
+      "Late pregnancy: growth scans and a delivery plan.",
+      "After birth: breastfeeding support and a follow-up sugar test."
     ],
     "online_h": "Phone consultation or clinic visit?",
-    "online_text": "[Dummy] Phone or clinic. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so the layout, spacing and line length can be checked with a realistic amount of.",
+    "online_text": "Gestational diabetes is well suited to phone follow-up: you share your sugar chart and diet and I adjust the plan. Scans and examinations need an in-person visit, at my clinic or with your local doctor.",
     "faqs": [
       {
-        "q": "[Dummy] Frequently asked question 1 about diabetes in pregnancy (gestational diabetes)?",
-        "a": "[Dummy] Answer 1. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so the layout, spacing and line length can."
+        "q": "Will my baby have diabetes?",
+        "a": "No, babies are not born with gestational diabetes. However, if the mother needs insulin, the baby has a higher chance of low blood sugar (hypoglycaemia) after birth. Good sugar control lowers this risk and the chance of a very large baby."
       },
       {
-        "q": "[Dummy] Frequently asked question 2 about diabetes in pregnancy (gestational diabetes)?",
-        "a": "[Dummy] Answer 2. This placeholder will be replaced with the reviewed text from the Google Sheet. It is."
+        "q": "Is insulin safe in pregnancy?",
+        "a": "Yes. Insulin does not cross the placenta and is safe for your baby. Metformin is also commonly used."
       },
       {
-        "q": "[Dummy] Frequently asked question 3 about diabetes in pregnancy (gestational diabetes)?",
-        "a": "[Dummy] Answer 3. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so the layout, spacing and line length can."
+        "q": "Can I eat rice and rotis?",
+        "a": "Yes, in the right amounts and combinations. I help you plan meals that keep your sugar in range without giving up the foods you eat every day."
       },
       {
-        "q": "[Dummy] Frequently asked question 4 about diabetes in pregnancy (gestational diabetes)?",
-        "a": "[Dummy] Answer 4. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so the layout."
+        "q": "Will I need a C-section because of diabetes?",
+        "a": "Not necessarily. Many women with well-controlled diabetes have a normal delivery. The decision depends on your baby's size and your overall health."
       },
       {
-        "q": "[Dummy] Frequently asked question 5 about diabetes in pregnancy (gestational diabetes)?",
-        "a": "[Dummy] Answer 5. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so the layout, spacing and line length."
+        "q": "Does gestational diabetes go away after delivery?",
+        "a": "It usually does, but you have a higher chance of type 2 diabetes later in life. A test after birth and regular checks afterwards are important."
       }
     ],
     "related": [
@@ -207,7 +219,12 @@
       "pcos-management",
       "preconception-counselling"
     ],
-    "keywords": []
+    "keywords": [
+      "gestational diabetes treatment",
+      "diabetes in pregnancy doctor",
+      "sugar in pregnancy consultation online"
+    ],
+    "reviewed": true
   },
   {
     "slug": "natural-birth",
@@ -215,58 +232,58 @@
     "category": "pregnancy",
     "schemaType": "MedicalTherapy",
     "online": "Partly",
-    "onlineNote": "[Dummy] Note on what can be done by phone for natural birth and normal delivery.",
-    "title": "Natural birth and normal delivery | Dr. Sanchari Pal",
-    "meta": "[Dummy] Meta description for Natural birth and normal delivery. This placeholder will be replaced with the reviewed text from the Google Sheet.",
+    "onlineNote": "Birth planning and antenatal counselling by phone. Labour and delivery in person in Mumbai.",
+    "title": "Normal Delivery & Natural Birth in Mumbai | Dr. Sanchari Pal",
+    "meta": "Support for normal delivery and natural birth, including birth planning, pain relief options and water birth where suitable. Dr. Sanchari Pal, Mumbai.",
     "h1": "Natural birth and normal delivery",
-    "intro": "[Dummy] Intro for Natural birth and normal delivery. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so the layout, spacing and line length can.",
-    "what_h": "[Dummy] What is natural birth and normal delivery?",
-    "what": "[Dummy] What it is. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so the layout, spacing and line length can be checked with a realistic amount of text. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so the layout, spacing and line length can be checked with a realistic amount of.",
-    "signs_h": "[Dummy] Who this is for",
+    "intro": "Most women can have a normal delivery, and I support that wherever it is safe. Good preparation, a birth plan you understand and the right support in labour make a real difference.",
+    "what_h": "What natural birth means",
+    "what": "A natural or normal delivery is a vaginal birth, with as little intervention as is safe for you and your baby. It can include pain relief such as an epidural if you want it. Where it is suitable and the hospital offers it, water birth is another option for low-risk women. A normal delivery usually means a shorter hospital stay and a quicker recovery than a C-section.",
+    "signs_h": "Natural birth may suit you if",
     "signs": [
-      "[Dummy] Bullet point 1. This placeholder will be replaced with the reviewed.",
-      "[Dummy] Bullet point 2. This placeholder will be replaced with the reviewed.",
-      "[Dummy] Bullet point 3. This placeholder will be replaced with the reviewed.",
-      "[Dummy] Bullet point 4. This placeholder will be replaced with the reviewed."
+      "Your pregnancy is progressing without major complications",
+      "Your baby is head-down near your due date",
+      "You have had a previous normal delivery, or want to try for a vaginal birth after a C-section (VBAC)",
+      "You want to understand your options and take part in decisions about your birth"
     ],
-    "approach_h": "[Dummy] My approach",
-    "approach": "[Dummy] Approach. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so the layout.",
+    "approach_h": "How I support you",
+    "approach": "I start preparing for birth well before labour begins, so that you know what to expect and what your choices are.",
     "approach_points": [
-      "[Dummy] Treatment option 1. This placeholder will be replaced with the reviewed.",
-      "[Dummy] Treatment option 2. This placeholder will be replaced with the reviewed.",
-      "[Dummy] Treatment option 3. This placeholder will be replaced with the reviewed.",
-      "[Dummy] Treatment option 4. This placeholder will be replaced with the reviewed.",
-      "[Dummy] Treatment option 5. This placeholder will be replaced with the reviewed."
+      "Antenatal visits that cover labour, breathing, positions and when to come to hospital",
+      "A written birth plan, including your wishes on pain relief",
+      "Epidural pain relief if you want it",
+      "Water birth for suitable low-risk pregnancies, where the hospital supports it",
+      "Careful monitoring in labour, and honest discussion if a change of plan is needed"
     ],
     "expect_h": "What to expect",
     "expect": [
-      "[Dummy] Step 1. This placeholder will be replaced with the reviewed text.",
-      "[Dummy] Step 2. This placeholder will be replaced with the reviewed text.",
-      "[Dummy] Step 3. This placeholder will be replaced with the reviewed text.",
-      "[Dummy] Step 4. This placeholder will be replaced with the reviewed text."
+      "Antenatal visits: regular checks and preparation for labour.",
+      "Birth plan: agreed around 34 to 36 weeks.",
+      "Labour: monitoring of you and your baby, with support and pain relief as you choose.",
+      "After birth: skin-to-skin contact, early breastfeeding and a check before you go home."
     ],
     "online_h": "Phone consultation or clinic visit?",
-    "online_text": "[Dummy] Phone or clinic. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so the layout, spacing and line length can.",
+    "online_text": "Birth planning, questions about VBAC and second opinions can be done by phone. Labour and delivery take place in person at the hospital where I deliver in Mumbai.",
     "faqs": [
       {
-        "q": "[Dummy] Frequently asked question 1 about natural birth and normal delivery?",
-        "a": "[Dummy] Answer 1. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so the layout, spacing and line length can be checked with a realistic."
+        "q": "Can I have a normal delivery after a C-section?",
+        "a": "Many women can. Whether VBAC is right for you depends on why you had the C-section, how long ago it was, and how this pregnancy is going. We go through it together."
       },
       {
-        "q": "[Dummy] Frequently asked question 2 about natural birth and normal delivery?",
-        "a": "[Dummy] Answer 2. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so."
+        "q": "Will I get an epidural if I want one?",
+        "a": "Yes, epidural pain relief is available. You can decide during labour; it does not have to be fixed in advance."
       },
       {
-        "q": "[Dummy] Frequently asked question 3 about natural birth and normal delivery?",
-        "a": "[Dummy] Answer 3. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so."
+        "q": "Is water birth safe?",
+        "a": "For carefully selected low-risk pregnancies, water birth is an option. It depends on your pregnancy and what the hospital supports."
       },
       {
-        "q": "[Dummy] Frequently asked question 4 about natural birth and normal delivery?",
-        "a": "[Dummy] Answer 4. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here."
+        "q": "How long does recovery take after a normal delivery?",
+        "a": "Most women walk within hours and go home in one to two days. Full recovery takes about six weeks."
       },
       {
-        "q": "[Dummy] Frequently asked question 5 about natural birth and normal delivery?",
-        "a": "[Dummy] Answer 5. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so the layout, spacing and line length can be checked with."
+        "q": "When should I go to hospital in labour?",
+        "a": "When contractions are regular and strong, if your water breaks, if you have bleeding, or if your baby is moving less. I give you clear instructions at your antenatal visits."
       }
     ],
     "related": [
@@ -275,7 +292,12 @@
       "prenatal-counselling",
       "lactation-consultation"
     ],
-    "keywords": []
+    "keywords": [
+      "normal delivery doctor Mumbai",
+      "natural birth gynaecologist",
+      "water birth Mumbai"
+    ],
+    "reviewed": true
   },
   {
     "slug": "caesarean-section",
@@ -283,60 +305,60 @@
     "category": "pregnancy",
     "schemaType": "MedicalTherapy",
     "online": "Partly",
-    "onlineNote": "[Dummy] Note on what can be done by phone for caesarean section (c-section).",
-    "title": "Caesarean section (C-section) | Dr. Sanchari Pal",
-    "meta": "[Dummy] Meta description for Caesarean section (C-section). This placeholder will be replaced with the reviewed text from the Google Sheet. It is.",
-    "h1": "Caesarean section (C-section)",
-    "intro": "[Dummy] Intro for Caesarean section (C-section). This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so the layout, spacing and line length can be.",
-    "what_h": "[Dummy] What is caesarean section (c-section)?",
-    "what": "[Dummy] What it is. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so the layout, spacing and line length can be checked with a realistic amount of text. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so the layout, spacing and line length can be checked with a realistic amount of text. This placeholder will be replaced with the reviewed text from the.",
-    "signs_h": "[Dummy] Who this is for",
+    "onlineNote": "Counselling, second opinions and VBAC discussions by phone. Surgery and follow-up in person.",
+    "title": "Caesarean Section (C-Section) in Mumbai | Dr. Sanchari Pal",
+    "meta": "Planned and emergency C-sections with careful counselling, safe surgery and faster recovery. Second opinions and VBAC consultation on phone. Dr. Sanchari Pal.",
+    "h1": "Caesarean section",
+    "intro": "A caesarean section is a safe operation when it is needed. My aim is that you understand why it is recommended, what happens on the day, and how to recover well.",
+    "what_h": "When is a C-section needed?",
+    "what": "A C-section delivers the baby through a cut in the lower abdomen and the womb. It may be planned in advance, for example if the baby is in a breech position, the placenta is low-lying, or you have had more than one previous C-section. It may also be done during labour if the baby shows signs of distress or labour is not progressing. Some reasons are firm medical indications; others are a balance of risks that we discuss together.",
+    "signs_h": "Common reasons for a C-section",
     "signs": [
-      "[Dummy] Bullet point 1. This placeholder will be replaced with the reviewed.",
-      "[Dummy] Bullet point 2. This placeholder will be replaced with the reviewed.",
-      "[Dummy] Bullet point 3. This placeholder will be replaced with the reviewed.",
-      "[Dummy] Bullet point 4. This placeholder will be replaced with the reviewed.",
-      "[Dummy] Bullet point 5. This placeholder will be replaced with the reviewed.",
-      "[Dummy] Bullet point 6. This placeholder will be replaced with the reviewed."
+      "Baby in a breech or sideways position near the due date",
+      "Placenta covering the cervix (placenta previa)",
+      "Two or more previous C-sections",
+      "Signs of distress in the baby during labour",
+      "Labour that is not progressing despite good contractions, baby is too large for the mother's pelvis or the mother's pelvis is too small for even a normal sized baby",
+      "Some twin pregnancies and certain medical conditions"
     ],
-    "approach_h": "[Dummy] My approach",
-    "approach": "[Dummy] Approach. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so the layout, spacing and line length can.",
+    "approach_h": "My approach",
+    "approach": "I recommend a C-section when it is the safer choice, and I explain the reasons clearly. When there is a choice, we weigh the options together.",
     "approach_points": [
-      "[Dummy] Treatment option 1. This placeholder will be replaced with the reviewed.",
-      "[Dummy] Treatment option 2. This placeholder will be replaced with the reviewed.",
-      "[Dummy] Treatment option 3. This placeholder will be replaced with the reviewed.",
-      "[Dummy] Treatment option 4. This placeholder will be replaced with the reviewed.",
-      "[Dummy] Treatment option 5. This placeholder will be replaced with the reviewed."
+      "Clear counselling on the reasons, benefits and risks",
+      "Spinal anaesthesia, so you are awake to meet your baby",
+      "Careful surgical technique to support healing and future pregnancies",
+      "Early mobility, eating and breastfeeding to speed up recovery",
+      "Advice on future pregnancies, including the option of VBAC"
     ],
     "expect_h": "What to expect",
     "expect": [
-      "[Dummy] Step 1. This placeholder will be replaced with the reviewed text.",
-      "[Dummy] Step 2. This placeholder will be replaced with the reviewed text.",
-      "[Dummy] Step 3. This placeholder will be replaced with the reviewed text.",
-      "[Dummy] Step 4. This placeholder will be replaced with the reviewed text."
+      "Before surgery: tests, anaesthesia review and fasting instructions.",
+      "The operation: usually 45 minutes to an hour; your baby is born in the first few minutes.",
+      "Hospital stay: usually two to four days.",
+      "Recovery: most women return to light activity in two weeks and full activity in about six weeks."
     ],
     "online_h": "Phone consultation or clinic visit?",
-    "online_text": "[Dummy] Phone or clinic. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so the layout, spacing and line length can be checked with a realistic amount of text. This.",
+    "online_text": "If you have been advised a C-section and want a second opinion, or want to discuss VBAC in your next pregnancy, a phone consultation is a good start. The operation and post-operative checks are done in person.",
     "faqs": [
       {
-        "q": "[Dummy] Frequently asked question 1 about caesarean section (c-section)?",
-        "a": "[Dummy] Answer 1. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so."
+        "q": "Can I choose a C-section without a medical reason?",
+        "a": "We can discuss it. I explain the risks and benefits of both options so you can make an informed choice."
       },
       {
-        "q": "[Dummy] Frequently asked question 2 about caesarean section (c-section)?",
-        "a": "[Dummy] Answer 2. This placeholder will be replaced with the reviewed text from the Google."
+        "q": "Will I be awake during a C-section?",
+        "a": "Usually yes. Most C-sections are done under spinal anaesthesia, so you are awake and pain-free."
       },
       {
-        "q": "[Dummy] Frequently asked question 3 about caesarean section (c-section)?",
-        "a": "[Dummy] Answer 3. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so."
+        "q": "How many C-sections can a woman safely have?",
+        "a": "There is no fixed number, but risks such as placenta problems increase with each one. We plan each pregnancy individually."
       },
       {
-        "q": "[Dummy] Frequently asked question 4 about caesarean section (c-section)?",
-        "a": "[Dummy] Answer 4. This placeholder will be replaced with the reviewed text from the Google."
+        "q": "Can I breastfeed after a C-section?",
+        "a": "Yes. You can start breastfeeding soon after the operation, and I encourage early skin-to-skin contact."
       },
       {
-        "q": "[Dummy] Frequently asked question 5 about caesarean section (c-section)?",
-        "a": "[Dummy] Answer 5. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so."
+        "q": "When can I lift or exercise after a C-section?",
+        "a": "Light walking starts the next day. Avoid heavy lifting for about six weeks, and start exercise gradually after your check-up."
       }
     ],
     "related": [
@@ -344,7 +366,12 @@
       "operative-vaginal-delivery",
       "high-risk-pregnancy"
     ],
-    "keywords": []
+    "keywords": [
+      "c section doctor Mumbai",
+      "caesarean delivery",
+      "VBAC consultation"
+    ],
+    "reviewed": true
   },
   {
     "slug": "operative-vaginal-delivery",
@@ -352,58 +379,58 @@
     "category": "pregnancy",
     "schemaType": "MedicalTherapy",
     "online": "Clinic only",
-    "onlineNote": "[Dummy] Note on what can be done by phone for difficult and operative deliveries.",
-    "title": "Difficult and operative deliveries | Dr. Sanchari Pal",
-    "meta": "[Dummy] Meta description for Difficult and operative deliveries. This placeholder will be replaced with the reviewed text from the Google Sheet. It.",
+    "onlineNote": "These decisions are made during labour, in person. A phone call can only cover questions before or after.",
+    "title": "Forceps & Vacuum Assisted Delivery | Dr. Sanchari Pal",
+    "meta": "Experienced care for difficult deliveries: forceps and vacuum-assisted births and complex caesareans, with careful decision-making in labour. Mumbai.",
     "h1": "Difficult and operative deliveries",
-    "intro": "[Dummy] Intro for Difficult and operative deliveries. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so the layout, spacing and line length can be.",
-    "what_h": "[Dummy] What is difficult and operative deliveries?",
-    "what": "[Dummy] What it is. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so the layout, spacing and line length can be checked with a realistic amount of text. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so the layout, spacing and line length can be checked with a realistic amount of text. This placeholder will be replaced with the reviewed.",
-    "signs_h": "[Dummy] Who this is for",
+    "intro": "Sometimes the final stage of labour needs extra help. An experienced obstetrician can often help your baby be born safely and vaginally, avoiding a late C-section where that is the safer choice.",
+    "what_h": "What is an operative delivery?",
+    "what": "An operative or assisted vaginal delivery uses forceps or a vacuum cup to help deliver the baby during the pushing stage of labour. It is used when the baby needs to be born quickly or when pushing is not working. Difficult deliveries also include complex caesareans, for example when the baby's head is deep in the pelvis, or when there is a low-lying placenta or scarring from previous surgery. These situations need experience and calm decision-making.",
+    "signs_h": "When assisted delivery may be needed",
     "signs": [
-      "[Dummy] Bullet point 1. This placeholder will be replaced with the reviewed.",
-      "[Dummy] Bullet point 2. This placeholder will be replaced with the reviewed.",
-      "[Dummy] Bullet point 3. This placeholder will be replaced with the reviewed.",
-      "[Dummy] Bullet point 4. This placeholder will be replaced with the reviewed."
+      "The baby shows signs of distress in the pushing stage",
+      "Pushing has gone on for a long time without progress",
+      "The mother is exhausted or has a condition (cardiac disease, for example) that makes long pushing unsafe",
+      "The baby's head is in an awkward position"
     ],
-    "approach_h": "[Dummy] My approach",
-    "approach": "[Dummy] Approach. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so the layout, spacing and line length can be checked.",
+    "approach_h": "My approach",
+    "approach": "An assisted delivery is offered only when it is safe and likely to succeed. If it is not, a caesarean is the better choice, and I explain why.",
     "approach_points": [
-      "[Dummy] Treatment option 1. This placeholder will be replaced with the reviewed.",
-      "[Dummy] Treatment option 2. This placeholder will be replaced with the reviewed.",
-      "[Dummy] Treatment option 3. This placeholder will be replaced with the reviewed.",
-      "[Dummy] Treatment option 4. This placeholder will be replaced with the reviewed.",
-      "[Dummy] Treatment option 5. This placeholder will be replaced with the reviewed."
+      "Careful assessment of the baby's position and the progress of labour",
+      "Your consent and a clear explanation, even when time is short",
+      "Good pain relief, usually through an epidural",
+      "A paediatrician present at birth when needed",
+      "A debrief after delivery so you understand what happened"
     ],
     "expect_h": "What to expect",
     "expect": [
-      "[Dummy] Step 1. This placeholder will be replaced with the reviewed text.",
-      "[Dummy] Step 2. This placeholder will be replaced with the reviewed text.",
-      "[Dummy] Step 3. This placeholder will be replaced with the reviewed text.",
-      "[Dummy] Step 4. This placeholder will be replaced with the reviewed text."
+      "Assessment: an examination to check the baby's position and progress.",
+      "Discussion: the options and why I recommend one.",
+      "Delivery: usually takes a few minutes with good pain relief.",
+      "Afterwards: checks for you and your baby, and help with stitches and recovery."
     ],
     "online_h": "Phone consultation or clinic visit?",
-    "online_text": "[Dummy] Phone or clinic. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so the layout, spacing and line length can be checked.",
+    "online_text": "Assisted deliveries happen in the labour room. If you had a difficult birth before and want to talk it through, or plan your next delivery, a phone consultation can help.",
     "faqs": [
       {
-        "q": "[Dummy] Frequently asked question 1 about difficult and operative deliveries?",
-        "a": "[Dummy] Answer 1. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so the layout, spacing and line."
+        "q": "Is forceps or vacuum delivery safe for my baby?",
+        "a": "When used for the right reasons by an experienced doctor, both are safe. Minor marks on the baby's head are common and fade within days."
       },
       {
-        "q": "[Dummy] Frequently asked question 2 about difficult and operative deliveries?",
-        "a": "[Dummy] Answer 2. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so."
+        "q": "Will I need stitches?",
+        "a": "Often yes, usually a cut or tear that is repaired straight after birth. Most heal well within a few weeks."
       },
       {
-        "q": "[Dummy] Frequently asked question 3 about difficult and operative deliveries?",
-        "a": "[Dummy] Answer 3. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so the layout, spacing and line length."
+        "q": "Why not just do a C-section?",
+        "a": "A C-section late in labour can be more difficult and has its own risks. When an assisted delivery is safe, it often means a quicker recovery."
       },
       {
-        "q": "[Dummy] Frequently asked question 4 about difficult and operative deliveries?",
-        "a": "[Dummy] Answer 4. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so."
+        "q": "Will this affect my next delivery?",
+        "a": "Most women go on to have a normal delivery next time. We plan your next birth based on what happened."
       },
       {
-        "q": "[Dummy] Frequently asked question 5 about difficult and operative deliveries?",
-        "a": "[Dummy] Answer 5. This placeholder will be replaced with the reviewed text from the."
+        "q": "Can I discuss my previous difficult birth?",
+        "a": "Yes. Many women find it helpful to understand what happened before planning another pregnancy."
       }
     ],
     "related": [
@@ -411,7 +438,12 @@
       "caesarean-section",
       "obstetric-intensive-care"
     ],
-    "keywords": []
+    "keywords": [
+      "forceps delivery",
+      "vacuum delivery",
+      "difficult delivery specialist Mumbai"
+    ],
+    "reviewed": true
   },
   {
     "slug": "obstetric-intensive-care",
@@ -419,55 +451,55 @@
     "category": "pregnancy",
     "schemaType": "MedicalTherapy",
     "online": "Clinic only",
-    "onlineNote": "[Dummy] Note on what can be done by phone for obstetric intensive care.",
-    "title": "Obstetric intensive care | Dr. Sanchari Pal",
-    "meta": "[Dummy] Meta description for Obstetric intensive care. This placeholder will be replaced with the reviewed text from the Google Sheet. It is.",
+    "onlineNote": "Emergency and critical care is always in hospital. Phone follow-up after discharge only.",
+    "title": "Obstetric Critical Care in Mumbai | Dr. Sanchari Pal",
+    "meta": "Hospital care for serious pregnancy and birth complications such as severe preeclampsia, heavy bleeding and infection, with a team approach. Mumbai.",
     "h1": "Obstetric intensive care",
-    "intro": "[Dummy] Intro for Obstetric intensive care. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so.",
-    "what_h": "[Dummy] What is obstetric intensive care?",
-    "what": "[Dummy] What it is. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so the layout, spacing and line length can be checked with a realistic amount of text. This placeholder will be replaced with the.",
-    "signs_h": "[Dummy] Who this is for",
+    "intro": "A small number of mothers become seriously unwell in pregnancy or after birth. Quick recognition and a coordinated team give the best outcome.",
+    "what_h": "What is obstetric intensive care?",
+    "what": "Obstetric intensive care is care in a high-dependency unit or ICU for complications such as heavy bleeding after birth, severe preeclampsia or eclampsia, HELLP syndrome, serious infection, or heart and lung problems in pregnancy. It needs obstetricians, anaesthetists, intensivists and neonatologists working together.",
+    "signs_h": "Conditions that may need intensive care",
     "signs": [
-      "[Dummy] Bullet point 1. This placeholder will be replaced with the reviewed.",
-      "[Dummy] Bullet point 2. This placeholder will be replaced with the reviewed.",
-      "[Dummy] Bullet point 3. This placeholder will be replaced with the reviewed.",
-      "[Dummy] Bullet point 4. This placeholder will be replaced with the reviewed.",
-      "[Dummy] Bullet point 5. This placeholder will be replaced with the reviewed."
+      "Heavy bleeding during or after delivery (postpartum haemorrhage)",
+      "Severe preeclampsia, eclampsia (fits) or HELLP syndrome",
+      "Sepsis or serious infection",
+      "Heart disease, breathing problems or blood clots in pregnancy",
+      "Complications after surgery"
     ],
-    "approach_h": "[Dummy] My approach",
-    "approach": "[Dummy] Approach. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so the layout, spacing and line length can be.",
+    "approach_h": "My approach",
+    "approach": "My training at large public teaching hospitals included managing these emergencies. I work closely with the critical care team and keep the family informed at each step.",
     "approach_points": [
-      "[Dummy] Treatment option 1. This placeholder will be replaced with the reviewed.",
-      "[Dummy] Treatment option 2. This placeholder will be replaced with the reviewed.",
-      "[Dummy] Treatment option 3. This placeholder will be replaced with the reviewed.",
-      "[Dummy] Treatment option 4. This placeholder will be replaced with the reviewed.",
-      "[Dummy] Treatment option 5. This placeholder will be replaced with the reviewed."
+      "Recognising early warning signs before a crisis develops",
+      "Following established protocols for bleeding, preeclampsia and sepsis",
+      "Coordinating with anaesthesia, ICU and neonatal teams",
+      "Regular updates for the family",
+      "Follow-up after discharge and advice for future pregnancies"
     ],
     "expect_h": "What to expect",
     "expect": [
-      "[Dummy] Step 1. This placeholder will be replaced with the reviewed text.",
-      "[Dummy] Step 2. This placeholder will be replaced with the reviewed text.",
-      "[Dummy] Step 3. This placeholder will be replaced with the reviewed text.",
-      "[Dummy] Step 4. This placeholder will be replaced with the reviewed text."
+      "Admission: stabilisation and close monitoring.",
+      "Treatment: medicines, blood products or surgery as needed.",
+      "Recovery: step-down to the ward when stable.",
+      "Follow-up: a review of what happened and planning for any future pregnancy."
     ],
     "online_h": "Phone consultation or clinic visit?",
-    "online_text": "[Dummy] Phone or clinic. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so the layout, spacing and line length can be.",
+    "online_text": "Emergencies need immediate hospital care. Go to the nearest emergency department or call an ambulance. After discharge, phone follow-up can help with recovery questions and planning a future pregnancy.",
     "faqs": [
       {
-        "q": "[Dummy] Frequently asked question 1 about obstetric intensive care?",
-        "a": "[Dummy] Answer 1. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so the."
+        "q": "What should I do in an emergency?",
+        "a": "Go to the nearest hospital with obstetric and ICU facilities, or call an ambulance. Do not wait for a phone consultation."
       },
       {
-        "q": "[Dummy] Frequently asked question 2 about obstetric intensive care?",
-        "a": "[Dummy] Answer 2. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here."
+        "q": "Can I get pregnant again after a serious complication?",
+        "a": "Many women can, with careful planning. A preconception consultation helps reduce the risk of the same problem happening again."
       },
       {
-        "q": "[Dummy] Frequently asked question 3 about obstetric intensive care?",
-        "a": "[Dummy] Answer 3. This placeholder will be replaced with the reviewed text from."
+        "q": "Will my family be kept informed?",
+        "a": "Yes. I make sure the family understands what is happening and the plan."
       },
       {
-        "q": "[Dummy] Frequently asked question 4 about obstetric intensive care?",
-        "a": "[Dummy] Answer 4. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so the layout, spacing and line."
+        "q": "Can heavy bleeding after delivery be prevented?",
+        "a": "Not always, but the risk can be reduced with good management of labour and medicines after birth. Women at higher risk are identified in advance."
       }
     ],
     "related": [
@@ -475,7 +507,12 @@
       "hypertension-in-pregnancy",
       "preconception-counselling"
     ],
-    "keywords": []
+    "keywords": [
+      "obstetric ICU Mumbai",
+      "postpartum haemorrhage treatment",
+      "critical care pregnancy"
+    ],
+    "reviewed": true
   },
   {
     "slug": "prenatal-counselling",
@@ -483,54 +520,54 @@
     "category": "pregnancy",
     "schemaType": "MedicalTherapy",
     "online": "Yes",
-    "onlineNote": "[Dummy] Note on what can be done by phone for prenatal counselling.",
-    "title": "Prenatal counselling | Dr. Sanchari Pal",
-    "meta": "[Dummy] Meta description for Prenatal counselling. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here.",
+    "onlineNote": "Well suited to phone consultations.",
+    "title": "Prenatal Counselling Online & in Mumbai | Dr. Sanchari Pal",
+    "meta": "Prenatal counselling on tests, scans, diet, medicines, work and travel in pregnancy. Consult Dr. Sanchari Pal by phone from anywhere in India.",
     "h1": "Prenatal counselling",
-    "intro": "[Dummy] Intro for Prenatal counselling. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so the layout, spacing and line length.",
-    "what_h": "[Dummy] What is prenatal counselling?",
-    "what": "[Dummy] What it is. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so the layout, spacing and line length can be checked with a realistic amount of text. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so the layout, spacing and line length can be.",
-    "signs_h": "[Dummy] Who this is for",
+    "intro": "Pregnancy brings a lot of questions, and the internet often adds more worry than answers. Prenatal counselling gives you time to ask them and get clear, practical advice.",
+    "what_h": "What we can cover",
+    "what": "Prenatal counselling is a dedicated consultation to talk through your pregnancy: which tests and scans you need and when, what your results mean, diet and supplements, medicines that are and are not safe, exercise, work, travel and sex in pregnancy, and planning for birth. It is useful at any stage, and especially in a first pregnancy or after a difficult one.",
+    "signs_h": "Prenatal counselling can help if you",
     "signs": [
-      "[Dummy] Bullet point 1. This placeholder will be replaced with the reviewed.",
-      "[Dummy] Bullet point 2. This placeholder will be replaced with the reviewed.",
-      "[Dummy] Bullet point 3. This placeholder will be replaced with the reviewed.",
-      "[Dummy] Bullet point 4. This placeholder will be replaced with the reviewed.",
-      "[Dummy] Bullet point 5. This placeholder will be replaced with the reviewed."
+      "Have just found out you are pregnant and want a clear plan",
+      "Have a report or scan result you do not understand",
+      "Are taking medicines for another condition",
+      "Had a difficult previous pregnancy or birth",
+      "Want a second opinion on advice you have been given"
     ],
-    "approach_h": "[Dummy] My approach",
-    "approach": "[Dummy] Approach. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so the layout.",
+    "approach_h": "My approach",
+    "approach": "I go through your situation, explain things in plain language and give you a written summary of what to do next.",
     "approach_points": [
-      "[Dummy] Treatment option 1. This placeholder will be replaced with the reviewed.",
-      "[Dummy] Treatment option 2. This placeholder will be replaced with the reviewed.",
-      "[Dummy] Treatment option 3. This placeholder will be replaced with the reviewed.",
-      "[Dummy] Treatment option 4. This placeholder will be replaced with the reviewed.",
-      "[Dummy] Treatment option 5. This placeholder will be replaced with the reviewed."
+      "A timeline of tests and scans for each trimester",
+      "Explanation of screening tests and what the results mean",
+      "Advice on diet, supplements, weight gain and activity",
+      "Review of current medicines for safety in pregnancy",
+      "Guidance on warning signs and when to see a doctor in person"
     ],
     "expect_h": "What to expect",
     "expect": [
-      "[Dummy] Step 1. This placeholder will be replaced with the reviewed text.",
-      "[Dummy] Step 2. This placeholder will be replaced with the reviewed text.",
-      "[Dummy] Step 3. This placeholder will be replaced with the reviewed text."
+      "Before the call: share any reports or scans you have.",
+      "The consultation: we go through your questions one by one.",
+      "Afterwards: a summary of the plan to follow with your local doctor or with me."
     ],
     "online_h": "Phone consultation or clinic visit?",
-    "online_text": "[Dummy] Phone or clinic. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so the layout, spacing and line length can be checked with a realistic.",
+    "online_text": "Prenatal counselling works well by phone, wherever you live. If you need an examination or scan, I tell you what to get done locally or arrange a visit at my clinic in Mumbai.",
     "faqs": [
       {
-        "q": "[Dummy] Frequently asked question 1 about prenatal counselling?",
-        "a": "[Dummy] Answer 1. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so the."
+        "q": "Can I do prenatal counselling if I already have a gynaecologist?",
+        "a": "Yes. Many women use it for a second opinion or more time to ask questions. I work alongside your regular doctor."
       },
       {
-        "q": "[Dummy] Frequently asked question 2 about prenatal counselling?",
-        "a": "[Dummy] Answer 2. This placeholder will be replaced with the reviewed text from the Google."
+        "q": "What should I keep ready for the call?",
+        "a": "Your recent reports, scans, a list of medicines you take and your questions written down."
       },
       {
-        "q": "[Dummy] Frequently asked question 3 about prenatal counselling?",
-        "a": "[Dummy] Answer 3. This placeholder will be replaced with the reviewed text from the Google Sheet. It is."
+        "q": "Is the double marker or NT scan necessary?",
+        "a": "First-trimester screening is recommended for all pregnant women. I explain what each test checks so you can decide."
       },
       {
-        "q": "[Dummy] Frequently asked question 4 about prenatal counselling?",
-        "a": "[Dummy] Answer 4. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here."
+        "q": "Which supplements should I take?",
+        "a": "Folic acid, iron and calcium are standard, but doses vary. I advise based on your diet and blood tests."
       }
     ],
     "related": [
@@ -538,7 +575,12 @@
       "genetic-counselling",
       "high-risk-pregnancy"
     ],
-    "keywords": []
+    "keywords": [
+      "prenatal counselling online",
+      "pregnancy consultation online India",
+      "antenatal advice"
+    ],
+    "reviewed": true
   },
   {
     "slug": "lactation-consultation",
@@ -546,55 +588,55 @@
     "category": "pregnancy",
     "schemaType": "MedicalTherapy",
     "online": "Yes",
-    "onlineNote": "[Dummy] Note on what can be done by phone for lactation consultation.",
-    "title": "Lactation consultation | Dr. Sanchari Pal",
-    "meta": "[Dummy] Meta description for Lactation consultation. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here.",
+    "onlineNote": "Most breastfeeding questions can be handled by phone. Examination for breast infections in person.",
+    "title": "Lactation & Breastfeeding Consultation | Dr. Sanchari Pal",
+    "meta": "Help with breastfeeding: latch, low milk supply, sore nipples, pumping and returning to work. Phone consultations across India with Dr. Sanchari Pal.",
     "h1": "Lactation consultation",
-    "intro": "[Dummy] Intro for Lactation consultation. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here.",
-    "what_h": "[Dummy] What is lactation consultation?",
-    "what": "[Dummy] What it is. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so the layout, spacing and line length can be checked with a realistic amount of text. This placeholder will be replaced with the reviewed text from the Google.",
-    "signs_h": "[Dummy] Who this is for",
+    "intro": "Breastfeeding is natural, but it does not always come easily. With the right guidance, most problems can be solved within days.",
+    "what_h": "Common breastfeeding concerns",
+    "what": "New mothers often worry about whether the baby is getting enough milk, sore or cracked nipples, engorgement, blocked ducts, low supply, feeding after a C-section, or how to pump and store milk when going back to work. Medical issues such as mastitis and certain medicines also affect breastfeeding.",
+    "signs_h": "Reach out if you have",
     "signs": [
-      "[Dummy] Bullet point 1. This placeholder will be replaced with the reviewed.",
-      "[Dummy] Bullet point 2. This placeholder will be replaced with the reviewed.",
-      "[Dummy] Bullet point 3. This placeholder will be replaced with the reviewed.",
-      "[Dummy] Bullet point 4. This placeholder will be replaced with the reviewed.",
-      "[Dummy] Bullet point 5. This placeholder will be replaced with the reviewed.",
-      "[Dummy] Bullet point 6. This placeholder will be replaced with the reviewed."
+      "Pain during feeds or cracked, bleeding nipples",
+      "Worry that your milk supply is low",
+      "A baby who is not gaining weight well",
+      "Painful, swollen or red areas in the breast",
+      "Questions about medicines while breastfeeding",
+      "Plans to return to work and continue breastfeeding"
     ],
-    "approach_h": "[Dummy] My approach",
-    "approach": "[Dummy] Approach. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so the layout, spacing.",
+    "approach_h": "My approach",
+    "approach": "I look at both you and your baby: positioning, latch, feeding pattern and your own health, then give you a practical plan.",
     "approach_points": [
-      "[Dummy] Treatment option 1. This placeholder will be replaced with the reviewed.",
-      "[Dummy] Treatment option 2. This placeholder will be replaced with the reviewed.",
-      "[Dummy] Treatment option 3. This placeholder will be replaced with the reviewed.",
-      "[Dummy] Treatment option 4. This placeholder will be replaced with the reviewed.",
-      "[Dummy] Treatment option 5. This placeholder will be replaced with the reviewed."
+      "Help with positioning and latch",
+      "Assessment of milk supply and a plan to build it if needed",
+      "Treatment for sore nipples, engorgement and blocked ducts",
+      "Guidance on pumping, storing and returning to work",
+      "Checking which medicines are safe while breastfeeding"
     ],
     "expect_h": "What to expect",
     "expect": [
-      "[Dummy] Step 1. This placeholder will be replaced with the reviewed text.",
-      "[Dummy] Step 2. This placeholder will be replaced with the reviewed text.",
-      "[Dummy] Step 3. This placeholder will be replaced with the reviewed text."
+      "We discuss how feeding is going and any concerns.",
+      "If useful, you can show me a feed on a video call so I can see the latch.",
+      "You get a step-by-step plan and a follow-up if needed."
     ],
     "online_h": "Phone consultation or clinic visit?",
-    "online_text": "[Dummy] Phone or clinic. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so the layout, spacing and line length can be checked.",
+    "online_text": "Lactation support works well remotely. If you have signs of a breast infection or abscess, such as fever and a hot, red, painful area, you should be examined in person.",
     "faqs": [
       {
-        "q": "[Dummy] Frequently asked question 1 about lactation consultation?",
-        "a": "[Dummy] Answer 1. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so."
+        "q": "How do I know my baby is getting enough milk?",
+        "a": "Regular wet nappies, steady weight gain and a settled baby after feeds are good signs. I help you check these."
       },
       {
-        "q": "[Dummy] Frequently asked question 2 about lactation consultation?",
-        "a": "[Dummy] Answer 2. This placeholder will be replaced with the reviewed text."
+        "q": "Can I breastfeed after a C-section?",
+        "a": "Yes. Early skin-to-skin and frequent feeds help milk come in."
       },
       {
-        "q": "[Dummy] Frequently asked question 3 about lactation consultation?",
-        "a": "[Dummy] Answer 3. This placeholder will be replaced with the reviewed text from."
+        "q": "Is it safe to take medicines while breastfeeding?",
+        "a": "Many medicines are safe. Check with me before starting or stopping any medicine."
       },
       {
-        "q": "[Dummy] Frequently asked question 4 about lactation consultation?",
-        "a": "[Dummy] Answer 4. This placeholder will be replaced with the reviewed text from the Google Sheet. It."
+        "q": "How do I keep breastfeeding when I go back to work?",
+        "a": "With pumping and a storage plan. I help you plan this a few weeks before you return."
       }
     ],
     "related": [
@@ -602,7 +644,12 @@
       "caesarean-section",
       "prenatal-counselling"
     ],
-    "keywords": []
+    "keywords": [
+      "lactation consultant online",
+      "breastfeeding problems help",
+      "low milk supply advice"
+    ],
+    "reviewed": true
   },
   {
     "slug": "infertility-treatment",
@@ -610,61 +657,61 @@
     "category": "fertility",
     "schemaType": "MedicalTherapy",
     "online": "Partly",
-    "onlineNote": "[Dummy] Note on what can be done by phone for infertility treatment.",
-    "title": "Infertility treatment | Dr. Sanchari Pal",
-    "meta": "[Dummy] Meta description for Infertility treatment. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here.",
+    "onlineNote": "First consultation, report review and treatment planning by phone. Scans, IUI and procedures in person.",
+    "title": "Infertility Treatment in Mumbai & Online | Dr. Sanchari Pal",
+    "meta": "Step-by-step infertility care: tests for both partners, ovulation treatment, IUI, IVF and fertility surgery. Start with a phone consult with Dr. Sanchari Pal.",
     "h1": "Infertility treatment",
-    "intro": "[Dummy] Intro for Infertility treatment. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so the layout.",
-    "what_h": "[Dummy] What is infertility treatment?",
-    "what": "[Dummy] What it is. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so the layout, spacing and line length can be checked with a realistic amount of text. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so the layout, spacing and line length can be checked with a realistic amount of text. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so.",
-    "signs_h": "[Dummy] Who this is for",
+    "intro": "Trying for a baby without success can be stressful and isolating. A clear diagnosis and a step-by-step plan help you move forward with confidence.",
+    "what_h": "When to see a fertility specialist",
+    "what": "Infertility is usually defined as not conceiving after 12 months of regular unprotected sex, or after 6 months if you are 35 or older. It is common, and the cause can be in the woman, the man, both, or remain unexplained after testing. Ovulation problems such as PCOS, blocked tubes, endometriosis, fibroids, low egg reserve and low sperm count are among the common causes. Complicated cases, such as several failed treatments, very low egg reserve or a combination of factors, need a more detailed plan.",
+    "signs_h": "See a specialist sooner if you",
     "signs": [
-      "[Dummy] Bullet point 1. This placeholder will be replaced with the reviewed.",
-      "[Dummy] Bullet point 2. This placeholder will be replaced with the reviewed.",
-      "[Dummy] Bullet point 3. This placeholder will be replaced with the reviewed.",
-      "[Dummy] Bullet point 4. This placeholder will be replaced with the reviewed.",
-      "[Dummy] Bullet point 5. This placeholder will be replaced with the reviewed.",
-      "[Dummy] Bullet point 6. This placeholder will be replaced with the reviewed."
+      "Have irregular or absent periods",
+      "Have very painful periods or known endometriosis",
+      "Are 35 or older and have tried for 6 months",
+      "Have had pelvic infections, surgery or an ectopic pregnancy",
+      "Have had two or more miscarriages",
+      "Have a partner with a known sperm problem"
     ],
-    "approach_h": "[Dummy] My approach",
-    "approach": "[Dummy] Approach. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so the layout, spacing.",
+    "approach_h": "My approach",
+    "approach": "I test both partners early and choose the simplest treatment likely to work for you, moving to advanced options only when needed.",
     "approach_points": [
-      "[Dummy] Treatment option 1. This placeholder will be replaced with the reviewed.",
-      "[Dummy] Treatment option 2. This placeholder will be replaced with the reviewed.",
-      "[Dummy] Treatment option 3. This placeholder will be replaced with the reviewed.",
-      "[Dummy] Treatment option 4. This placeholder will be replaced with the reviewed.",
-      "[Dummy] Treatment option 5. This placeholder will be replaced with the reviewed.",
-      "[Dummy] Treatment option 6. This placeholder will be replaced with the reviewed."
+      "Tests for both partners: hormones, AMH, ultrasound, tubal test and semen analysis",
+      "Lifestyle and weight advice where it helps",
+      "Ovulation induction with timed intercourse",
+      "Intrauterine insemination (IUI)",
+      "IVF and ICSI when indicated",
+      "Keyhole surgery for fibroids, endometriosis, polyps or blocked tubes where it improves the chances"
     ],
     "expect_h": "What to expect",
     "expect": [
-      "[Dummy] Step 1. This placeholder will be replaced with the reviewed text.",
-      "[Dummy] Step 2. This placeholder will be replaced with the reviewed text.",
-      "[Dummy] Step 3. This placeholder will be replaced with the reviewed text.",
-      "[Dummy] Step 4. This placeholder will be replaced with the reviewed text."
+      "First consultation: history for both partners and a review of existing reports.",
+      "Tests: usually completed within one menstrual cycle.",
+      "Plan: an explanation of the diagnosis, options and realistic chances.",
+      "Treatment: monitored cycles with regular follow-up."
     ],
     "online_h": "Phone consultation or clinic visit?",
-    "online_text": "[Dummy] Phone or clinic. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so the layout, spacing and line length can be checked with a realistic.",
+    "online_text": "Your first consultation and report review can be done by phone from anywhere, and tests can often be done locally. If you are doing IUI or IVF with me from outside Mumbai, you can have your monitoring scans at a centre near you. IUI, egg retrieval, embryo transfer and surgery are done in person.",
     "faqs": [
       {
-        "q": "[Dummy] Frequently asked question 1 about infertility treatment?",
-        "a": "[Dummy] Answer 1. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so the layout."
+        "q": "Should my husband also be tested?",
+        "a": "Yes. A semen analysis is one of the first tests, because male factors play a part in a large share of couples."
       },
       {
-        "q": "[Dummy] Frequently asked question 2 about infertility treatment?",
-        "a": "[Dummy] Answer 2. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so the layout."
+        "q": "Do I need IVF straight away?",
+        "a": "Not always. Many couples conceive with simpler treatments. IVF is advised when other options are unlikely to work or have not worked."
       },
       {
-        "q": "[Dummy] Frequently asked question 3 about infertility treatment?",
-        "a": "[Dummy] Answer 3. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so."
+        "q": "What does AMH tell me?",
+        "a": "AMH gives an idea of egg reserve. It helps plan treatment but does not predict natural fertility on its own."
       },
       {
-        "q": "[Dummy] Frequently asked question 4 about infertility treatment?",
-        "a": "[Dummy] Answer 4. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so the layout."
+        "q": "I have been told I have unexplained infertility. What next?",
+        "a": "It means standard tests are normal. Options include continued natural cycle monitoring, IUI and IVF, depending on your age and how long you have been trying."
       },
       {
-        "q": "[Dummy] Frequently asked question 5 about infertility treatment?",
-        "a": "[Dummy] Answer 5. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so."
+        "q": "Can I start with an online consultation?",
+        "a": "Yes. Share your reports and I will advise which tests are still needed and what the next step should be."
       }
     ],
     "related": [
@@ -673,7 +720,12 @@
       "pcos-management",
       "repeated-ivf-failure"
     ],
-    "keywords": []
+    "keywords": [
+      "infertility doctor Mumbai",
+      "infertility treatment",
+      "fertility specialist online consultation"
+    ],
+    "reviewed": true
   },
   {
     "slug": "ivf-icsi",
@@ -681,62 +733,66 @@
     "category": "fertility",
     "schemaType": "MedicalTherapy",
     "online": "Partly",
-    "onlineNote": "[Dummy] Note on what can be done by phone for ivf and icsi.",
-    "title": "IVF and ICSI | Dr. Sanchari Pal",
-    "meta": "[Dummy] Meta description for IVF and ICSI. This placeholder will be replaced with the reviewed text from the Google Sheet. It is.",
-    "h1": "IVF and ICSI",
-    "intro": "[Dummy] Intro for IVF and ICSI. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so.",
-    "what_h": "[Dummy] What is ivf and icsi?",
-    "what": "[Dummy] What it is. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so the layout, spacing and line length can be checked with a realistic amount of text. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so the layout, spacing and line length can be checked with a realistic amount of text. This placeholder.",
-    "signs_h": "[Dummy] Who this is for",
+    "onlineNote": "Counselling and planning by phone. Monitoring scans, egg retrieval and embryo transfer in Mumbai.",
+    "title": "IVF & ICSI Treatment in Mumbai | Dr. Sanchari Pal",
+    "meta": "IVF and ICSI explained step by step: stimulation, egg retrieval, embryo culture, transfer and freezing. Plan your treatment with Dr. Sanchari Pal, Mumbai.",
+    "h1": "IVF and ICSI treatment",
+    "intro": "IVF has helped many couples who could not conceive with simpler treatments. Knowing what each step involves makes the process far less daunting.",
+    "what_h": "What are IVF and ICSI?",
+    "what": "In IVF (in vitro fertilisation), eggs are collected from the ovaries and fertilised with sperm in the laboratory. The resulting embryos grow for a few days, and one is placed in the womb. In ICSI (intracytoplasmic sperm injection), a single sperm is injected into each egg; this is used when sperm count or quality is low, or when fertilisation failed before. Spare good-quality embryos can be frozen for later use.",
+    "signs_h": "IVF or ICSI may be advised for",
     "signs": [
-      "[Dummy] Bullet point 1. This placeholder will be replaced with the reviewed.",
-      "[Dummy] Bullet point 2. This placeholder will be replaced with the reviewed.",
-      "[Dummy] Bullet point 3. This placeholder will be replaced with the reviewed.",
-      "[Dummy] Bullet point 4. This placeholder will be replaced with the reviewed.",
-      "[Dummy] Bullet point 5. This placeholder will be replaced with the reviewed.",
-      "[Dummy] Bullet point 6. This placeholder will be replaced with the reviewed."
+      "Blocked or damaged fallopian tubes",
+      "Low sperm count or poor sperm quality",
+      "Endometriosis or low egg reserve",
+      "Unexplained infertility after other treatments",
+      "Failed IUI cycles",
+      "Couples with recurrent pregnancy losses",
+      "Absent sperms in semen",
+      "Premature menopause",
+      "Uterine abnormalities like severe adenomyosis",
+      "Couples who need genetic testing of embryos"
     ],
-    "approach_h": "[Dummy] My approach",
-    "approach": "[Dummy] Approach. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so the layout, spacing and.",
+    "approach_h": "The IVF process",
+    "approach": "Each IVF cycle is planned around your age, BMI, egg reserve, past treatment and diagnosis. I explain every step and keep you updated throughout.",
     "approach_points": [
-      "[Dummy] Treatment option 1. This placeholder will be replaced with the reviewed.",
-      "[Dummy] Treatment option 2. This placeholder will be replaced with the reviewed.",
-      "[Dummy] Treatment option 3. This placeholder will be replaced with the reviewed.",
-      "[Dummy] Treatment option 4. This placeholder will be replaced with the reviewed.",
-      "[Dummy] Treatment option 5. This placeholder will be replaced with the reviewed.",
-      "[Dummy] Treatment option 6. This placeholder will be replaced with the reviewed."
+      "Ovarian stimulation: hormone injections for about 10 to 12 days, with scans to track egg growth",
+      "Egg retrieval: a short procedure under sedation",
+      "Fertilisation by IVF or ICSI, and embryo culture for 3 to 5 days",
+      "Embryo transfer: a simple, painless procedure",
+      "Freezing of spare embryos, and frozen embryo transfer when needed",
+      "Genetic testing of embryos (PGT) in selected cases"
     ],
     "expect_h": "What to expect",
     "expect": [
-      "[Dummy] Step 1. This placeholder will be replaced with the reviewed text.",
-      "[Dummy] Step 2. This placeholder will be replaced with the reviewed text.",
-      "[Dummy] Step 3. This placeholder will be replaced with the reviewed text.",
-      "[Dummy] Step 4. This placeholder will be replaced with the reviewed text.",
-      "[Dummy] Step 5. This placeholder will be replaced with the reviewed text."
+      "Counselling: your diagnosis, chances and costs.",
+      "Pre-IVF tests for both partners.",
+      "Stimulation and monitoring: about two weeks.",
+      "Egg retrieval, then embryo transfer 3 to 5 days later, or a frozen transfer in a later cycle.",
+      "Pregnancy test about two weeks after transfer."
     ],
     "online_h": "Phone consultation or clinic visit?",
-    "online_text": "[Dummy] Phone or clinic. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so the layout, spacing and line length can be checked with a realistic amount of text. This placeholder will be replaced with the reviewed.",
+    "online_text": "IVF counselling, planning and reviewing earlier cycles can all be done by phone. Monitoring scans can be done at a centre near you. Egg retrieval and embryo transfer take place at the IVF centre in Mumbai, so you need to be in the city for only two to three days of a cycle: a half-day admission for the egg retrieval, and another half day for the embryo transfer.",
     "faqs": [
       {
-        "q": "[Dummy] Frequently asked question 1 about ivf and icsi?",
-        "a": "[Dummy] Answer 1. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so the layout, spacing and line length can."
+        "q": "What is the success rate of IVF?",
+        "a": "It depends mainly on the woman's age, egg reserve and embryo quality. I give you a realistic estimate after reviewing your reports, rather than a general figure."
       },
       {
-        "q": "[Dummy] Frequently asked question 2 about ivf and icsi?",
-        "a": "[Dummy] Answer 2. This placeholder will be replaced with the reviewed text from the Google Sheet. It is."
+        "q": "Is egg retrieval painful?",
+        "a": "It is done under sedation, so you do not feel pain. Mild cramps for a day are common."
       },
       {
-        "q": "[Dummy] Frequently asked question 3 about ivf and icsi?",
-        "a": "[Dummy] Answer 3. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so the layout, spacing and line length can."
+        "q": "What is the difference between IVF and ICSI?",
+        "a": "In IVF, sperm and eggs are placed together to fertilise. In ICSI, a single sperm is injected into each egg, which helps when sperm quality is low."
       },
       {
-        "q": "[Dummy] Frequently asked question 4 about ivf and icsi?",
-        "a": "[Dummy] Answer 4. This placeholder will be replaced with the reviewed text from the Google Sheet. It is."
+        "q": "How many embryos are transferred?",
+        "a": "Usually one, sometimes two, depending on your age and embryo quality. Transferring one lowers the risk of twins."
       },
       {
-        "q": "[Dummy] Frequently asked question 5 about ivf and icsi?",
-        "a": "[Dummy] Answer 5. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so the."
+        "q": "Is there an age limit for IVF in India?",
+        "a": "Under the ART (Regulation) Act, 2021, women aged 21 to 50 and men aged 21 to 55 are eligible for treatment."
       }
     ],
     "related": [
@@ -745,7 +801,12 @@
       "repeated-ivf-failure",
       "male-infertility"
     ],
-    "keywords": []
+    "keywords": [
+      "IVF doctor Mumbai",
+      "IVF ICSI treatment",
+      "IVF consultation online India"
+    ],
+    "reviewed": true
   },
   {
     "slug": "male-infertility",
@@ -753,55 +814,55 @@
     "category": "fertility",
     "schemaType": "MedicalTherapy",
     "online": "Partly",
-    "onlineNote": "[Dummy] Note on what can be done by phone for male infertility.",
-    "title": "Male infertility | Dr. Sanchari Pal",
-    "meta": "[Dummy] Meta description for Male infertility. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here.",
+    "onlineNote": "Semen report review and treatment planning by phone. Procedures in person, with an andrologist where needed.",
+    "title": "Male Infertility & Low Sperm Count Care | Dr. Sanchari Pal",
+    "meta": "Help for male infertility: semen analysis review, low sperm count, lifestyle changes, IUI, ICSI and sperm retrieval. Phone consults for couples across India.",
     "h1": "Male infertility",
-    "intro": "[Dummy] Intro for Male infertility. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so the layout, spacing and.",
-    "what_h": "[Dummy] What is male infertility?",
-    "what": "[Dummy] What it is. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so the layout, spacing and line length can be checked with a realistic amount of text. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here.",
-    "signs_h": "[Dummy] Who this is for",
+    "intro": "In many couples who struggle to conceive, a sperm problem is part of the picture. It is common, often treatable, and nothing to feel ashamed about.",
+    "what_h": "Common causes",
+    "what": "Male infertility can be due to a low sperm count, poor movement (motility) or abnormal shape (morphology), or no sperm in the semen (azoospermia). Causes include hormonal problems, varicocele (swollen veins in the scrotum), past infections, genetic factors, some medicines, smoking, alcohol, heat exposure and obesity. Often no single cause is found.",
+    "signs_h": "Consider testing if",
     "signs": [
-      "[Dummy] Bullet point 1. This placeholder will be replaced with the reviewed.",
-      "[Dummy] Bullet point 2. This placeholder will be replaced with the reviewed.",
-      "[Dummy] Bullet point 3. This placeholder will be replaced with the reviewed.",
-      "[Dummy] Bullet point 4. This placeholder will be replaced with the reviewed.",
-      "[Dummy] Bullet point 5. This placeholder will be replaced with the reviewed."
+      "You have been trying for a year without success",
+      "A semen analysis report is abnormal",
+      "There is a history of testicular surgery, injury or mumps",
+      "There are problems with erection or ejaculation",
+      "You have a medical condition or take long-term medicines",
+      "You smoke, or have another long-term addiction"
     ],
-    "approach_h": "[Dummy] My approach",
-    "approach": "[Dummy] Approach. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so the layout, spacing.",
+    "approach_h": "My approach",
+    "approach": "As a fertility specialist, I look at the couple together. I work with andrologists and urologists when specialist male treatment is needed.",
     "approach_points": [
-      "[Dummy] Treatment option 1. This placeholder will be replaced with the reviewed.",
-      "[Dummy] Treatment option 2. This placeholder will be replaced with the reviewed.",
-      "[Dummy] Treatment option 3. This placeholder will be replaced with the reviewed.",
-      "[Dummy] Treatment option 4. This placeholder will be replaced with the reviewed.",
-      "[Dummy] Treatment option 5. This placeholder will be replaced with the reviewed.",
-      "[Dummy] Treatment option 6. This placeholder will be replaced with the reviewed."
+      "Semen analysis, repeated if the first result is abnormal",
+      "Hormone tests and further investigations when indicated",
+      "Lifestyle changes that improve sperm quality over 3 months",
+      "IUI for mild problems, ICSI for more severe ones",
+      "Surgical sperm retrieval for azoospermia, including testicular fine needle aspiration (TEFNA) and micro-TESE"
     ],
     "expect_h": "What to expect",
     "expect": [
-      "[Dummy] Step 1. This placeholder will be replaced with the reviewed text.",
-      "[Dummy] Step 2. This placeholder will be replaced with the reviewed text.",
-      "[Dummy] Step 3. This placeholder will be replaced with the reviewed text."
+      "We review the semen report and both partners' history.",
+      "Further tests if needed.",
+      "A treatment plan for the couple, with timelines."
     ],
     "online_h": "Phone consultation or clinic visit?",
-    "online_text": "[Dummy] Phone or clinic. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so the layout, spacing and line length can be checked with a realistic amount.",
+    "online_text": "Reviewing a semen report and planning next steps works well by phone, and many men find it easier to talk this way. Procedures such as IUI, ICSI and sperm retrieval are done in person.",
     "faqs": [
       {
-        "q": "[Dummy] Frequently asked question 1 about male infertility?",
-        "a": "[Dummy] Answer 1. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so the layout."
+        "q": "Can low sperm count be improved?",
+        "a": "Sometimes. Stopping smoking, cutting alcohol, losing weight and avoiding heat can improve sperm over about three months. Some causes respond to treatment."
       },
       {
-        "q": "[Dummy] Frequently asked question 2 about male infertility?",
-        "a": "[Dummy] Answer 2. This placeholder will be replaced with the reviewed text from the Google."
+        "q": "Is one abnormal semen report enough?",
+        "a": "No. Sperm counts vary, so an abnormal result is usually repeated after a few weeks."
       },
       {
-        "q": "[Dummy] Frequently asked question 3 about male infertility?",
-        "a": "[Dummy] Answer 3. This placeholder will be replaced with the reviewed text from the Google Sheet. It."
+        "q": "What if there are no sperm in the semen?",
+        "a": "This condition is called azoospermia. Sometimes, it may be due to an obstruction in the sperm pathway, and sometimes it may be due to the testes not forming sperms. Sperm can sometimes be found directly in the testes and used for ICSI. This needs specialist assessment."
       },
       {
-        "q": "[Dummy] Frequently asked question 4 about male infertility?",
-        "a": "[Dummy] Answer 4. This placeholder will be replaced with the reviewed text from the Google Sheet. It."
+        "q": "Do supplements help?",
+        "a": "Some antioxidants may help in certain cases, but evidence is mixed. I advise based on your report."
       }
     ],
     "related": [
@@ -809,7 +870,12 @@
       "ivf-icsi",
       "genetic-counselling"
     ],
-    "keywords": []
+    "keywords": [
+      "male infertility treatment",
+      "low sperm count treatment",
+      "semen analysis report consultation"
+    ],
+    "reviewed": true
   },
   {
     "slug": "egg-freezing",
@@ -817,55 +883,55 @@
     "category": "fertility",
     "schemaType": "MedicalTherapy",
     "online": "Partly",
-    "onlineNote": "[Dummy] Note on what can be done by phone for egg freezing and egg retrieval.",
-    "title": "Egg freezing and egg retrieval | Dr. Sanchari Pal",
-    "meta": "[Dummy] Meta description for Egg freezing and egg retrieval. This placeholder will be replaced with the reviewed text from the Google Sheet.",
+    "onlineNote": "Counselling and AMH review by phone. Stimulation scans and egg retrieval in Mumbai.",
+    "title": "Egg Freezing & Oocyte Retrieval in Mumbai | Dr. Sanchari Pal",
+    "meta": "Thinking about egg freezing? Learn the right age, the process, egg retrieval and success factors. Phone consultation with Dr. Sanchari Pal, Mumbai.",
     "h1": "Egg freezing and egg retrieval",
-    "intro": "[Dummy] Intro for Egg freezing and egg retrieval. This placeholder will be replaced with the reviewed text from the Google Sheet. It.",
-    "what_h": "[Dummy] What is egg freezing and egg retrieval?",
-    "what": "[Dummy] What it is. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so the layout, spacing and line length can be checked with a realistic amount of text. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so the layout, spacing and line length can be checked with a realistic amount of text. This placeholder will be replaced with the.",
-    "signs_h": "[Dummy] Who this is for",
+    "intro": "Egg freezing lets you preserve your fertility for the future, whether for personal reasons or before a medical treatment such as chemotherapy.",
+    "what_h": "How egg freezing works",
+    "what": "Egg freezing (oocyte cryopreservation) uses the same first steps as IVF. Hormone injections help several eggs mature, and the eggs are then collected in a short procedure called oocyte retrieval. A thin needle, guided by a vaginal ultrasound, collects the eggs from the ovaries under sedation. Mature eggs are frozen by vitrification, a fast-freezing method, and can be thawed and fertilised later. Embryo freezing and, for some cancer patients, ovarian tissue freezing are other options.",
+    "signs_h": "Egg freezing may suit you if",
     "signs": [
-      "[Dummy] Bullet point 1. This placeholder will be replaced with the reviewed.",
-      "[Dummy] Bullet point 2. This placeholder will be replaced with the reviewed.",
-      "[Dummy] Bullet point 3. This placeholder will be replaced with the reviewed.",
-      "[Dummy] Bullet point 4. This placeholder will be replaced with the reviewed.",
-      "[Dummy] Bullet point 5. This placeholder will be replaced with the reviewed."
+      "You want to delay pregnancy for personal or career reasons",
+      "You are about to start cancer treatment",
+      "You have endometriosis or ovarian surgery planned",
+      "You have low egg reserve for your age",
+      "There is a family history of early menopause"
     ],
-    "approach_h": "[Dummy] My approach",
-    "approach": "[Dummy] Approach. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so the layout, spacing and line length can.",
+    "approach_h": "My approach",
+    "approach": "I start with an honest discussion of your age, egg reserve and the realistic chances, so you can decide whether egg freezing is right for you.",
     "approach_points": [
-      "[Dummy] Treatment option 1. This placeholder will be replaced with the reviewed.",
-      "[Dummy] Treatment option 2. This placeholder will be replaced with the reviewed.",
-      "[Dummy] Treatment option 3. This placeholder will be replaced with the reviewed.",
-      "[Dummy] Treatment option 4. This placeholder will be replaced with the reviewed.",
-      "[Dummy] Treatment option 5. This placeholder will be replaced with the reviewed."
+      "AMH and ultrasound to assess egg reserve",
+      "A stimulation plan with regular scans",
+      "Oocyte retrieval under sedation, usually 15 to 30 minutes",
+      "Vitrification and secure storage",
+      "Advice on how many eggs to aim for, and whether more than one cycle may help"
     ],
     "expect_h": "What to expect",
     "expect": [
-      "[Dummy] Step 1. This placeholder will be replaced with the reviewed text.",
-      "[Dummy] Step 2. This placeholder will be replaced with the reviewed text.",
-      "[Dummy] Step 3. This placeholder will be replaced with the reviewed text.",
-      "[Dummy] Step 4. This placeholder will be replaced with the reviewed text."
+      "Counselling and tests.",
+      "About 10 to 12 days of injections with monitoring scans.",
+      "Egg retrieval, then rest for the day.",
+      "A report on how many mature eggs were frozen."
     ],
     "online_h": "Phone consultation or clinic visit?",
-    "online_text": "[Dummy] Phone or clinic. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so the layout, spacing and line length can.",
+    "online_text": "The first consultation and test review can be done by phone. You can have the monitoring scans done near you and send them to me. You need to come to Mumbai for the egg retrieval.",
     "faqs": [
       {
-        "q": "[Dummy] Frequently asked question 1 about egg freezing and egg retrieval?",
-        "a": "[Dummy] Answer 1. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here."
+        "q": "What is the best age to freeze eggs?",
+        "a": "Ideally before 35, when egg quality and numbers are higher. Freezing later is still possible but chances are lower."
       },
       {
-        "q": "[Dummy] Frequently asked question 2 about egg freezing and egg retrieval?",
-        "a": "[Dummy] Answer 2. This placeholder will be replaced with the reviewed text from the Google Sheet. It is."
+        "q": "Is egg retrieval painful?",
+        "a": "It is done under sedation. Most women feel mild cramps and are back to normal the next day."
       },
       {
-        "q": "[Dummy] Frequently asked question 3 about egg freezing and egg retrieval?",
-        "a": "[Dummy] Answer 3. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so."
+        "q": "How long can eggs stay frozen?",
+        "a": "Frozen eggs stay stable for many years. Storage rules under India's ART Act apply, and I explain them during counselling."
       },
       {
-        "q": "[Dummy] Frequently asked question 4 about egg freezing and egg retrieval?",
-        "a": "[Dummy] Answer 4. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here."
+        "q": "Does egg freezing guarantee a baby later?",
+        "a": "No. It improves your chances but does not guarantee a pregnancy. The number and quality of eggs frozen matter."
       }
     ],
     "related": [
@@ -873,7 +939,12 @@
       "infertility-treatment",
       "endometriosis-treatment"
     ],
-    "keywords": []
+    "keywords": [
+      "egg freezing Mumbai",
+      "egg freezing cost India",
+      "oocyte retrieval procedure"
+    ],
+    "reviewed": true
   },
   {
     "slug": "repeated-ivf-failure",
@@ -881,59 +952,63 @@
     "category": "fertility",
     "schemaType": "MedicalTherapy",
     "online": "Partly",
-    "onlineNote": "[Dummy] Note on what can be done by phone for repeated ivf failure.",
-    "title": "Repeated IVF failure | Dr. Sanchari Pal",
-    "meta": "[Dummy] Meta description for Repeated IVF failure. This placeholder will be replaced with the reviewed text from the Google Sheet. It is.",
+    "onlineNote": "Second opinions on failed cycles are well suited to phone consultations. Tests and procedures in person.",
+    "title": "Repeated IVF Failure: Second Opinion | Dr. Sanchari Pal",
+    "meta": "Had more than one failed IVF cycle? Get a detailed second opinion on why, and what can be done differently next time. Phone consults across India.",
     "h1": "Repeated IVF failure",
-    "intro": "[Dummy] Intro for Repeated IVF failure. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so the layout, spacing.",
-    "what_h": "[Dummy] What is repeated ivf failure?",
-    "what": "[Dummy] What it is. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so the layout, spacing and line length can be checked with a realistic amount of text. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so the layout, spacing and line length can be checked with a realistic amount of text. This placeholder will.",
-    "signs_h": "[Dummy] Who this is for",
+    "intro": "A failed IVF cycle is hard. Two or three can feel devastating. A careful review of what happened often shows something that can be done differently.",
+    "what_h": "Why IVF sometimes fails repeatedly",
+    "what": "When good-quality embryos fail to implant after several transfers, it is often called recurrent implantation failure. The reason may lie with the embryos (for example chromosomal problems, which become more common with age), with the uterus (polyps, fibroids, adhesions, a thin lining or a septum), with sperm quality, or with factors such as thyroid problems or blood clotting conditions. Sometimes no clear cause is found, but a structured review still helps.",
+    "signs_h": "A second opinion is worth it if you have had",
     "signs": [
-      "[Dummy] Bullet point 1. This placeholder will be replaced with the reviewed.",
-      "[Dummy] Bullet point 2. This placeholder will be replaced with the reviewed.",
-      "[Dummy] Bullet point 3. This placeholder will be replaced with the reviewed.",
-      "[Dummy] Bullet point 4. This placeholder will be replaced with the reviewed.",
-      "[Dummy] Bullet point 5. This placeholder will be replaced with the reviewed."
+      "Two or more failed embryo transfers",
+      "Poor egg or embryo numbers in previous cycles",
+      "Fertilisation failure",
+      "Early miscarriages after IVF",
+      "Conflicting advice from different clinics",
+      "A womb lining (endometrium) that stays thin or poor",
+      "IVF alongside an autoimmune condition, such as lupus or thyroiditis"
     ],
-    "approach_h": "[Dummy] My approach",
-    "approach": "[Dummy] Approach. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so the layout, spacing and line length can be checked with a realistic amount.",
+    "approach_h": "How I review failed IVF",
+    "approach": "I go through every earlier cycle in detail: the stimulation protocol, egg and embryo numbers and grades, transfer details and test results. Then I suggest what to check and what to change.",
     "approach_points": [
-      "[Dummy] Treatment option 1. This placeholder will be replaced with the reviewed.",
-      "[Dummy] Treatment option 2. This placeholder will be replaced with the reviewed.",
-      "[Dummy] Treatment option 3. This placeholder will be replaced with the reviewed.",
-      "[Dummy] Treatment option 4. This placeholder will be replaced with the reviewed.",
-      "[Dummy] Treatment option 5. This placeholder will be replaced with the reviewed.",
-      "[Dummy] Treatment option 6. This placeholder will be replaced with the reviewed."
+      "Detailed review of previous cycle records",
+      "Hysteroscopy to check the inside of the uterus",
+      "Tests for thyroid, clotting and other medical factors",
+      "Sperm DNA fragmentation testing in selected cases",
+      "A changed stimulation protocol or ICSI where appropriate",
+      "Genetic testing of embryos (PGT-A) where it may help",
+      "Immunomodulatory treatment where it is indicated",
+      "Evaluation for immunological causes, and therapies such as lymphocyte immunisation therapy (LIT) in selected cases"
     ],
     "expect_h": "What to expect",
     "expect": [
-      "[Dummy] Step 1. This placeholder will be replaced with the reviewed text.",
-      "[Dummy] Step 2. This placeholder will be replaced with the reviewed text.",
-      "[Dummy] Step 3. This placeholder will be replaced with the reviewed text."
+      "Before the call: share all your IVF records, embryo reports and test results.",
+      "Consultation: we go through each cycle and what it shows.",
+      "Plan: the tests still needed and the changes for the next cycle."
     ],
     "online_h": "Phone consultation or clinic visit?",
-    "online_text": "[Dummy] Phone or clinic. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so the layout, spacing and line length can be checked.",
+    "online_text": "A second opinion on repeated IVF failure is one of the most useful things to do by phone. Tests such as hysteroscopy, and any further cycle, are done in person.",
     "faqs": [
       {
-        "q": "[Dummy] Frequently asked question 1 about repeated ivf failure?",
-        "a": "[Dummy] Answer 1. This placeholder will be replaced with the reviewed text from the Google Sheet. It is."
+        "q": "How many failed cycles count as repeated failure?",
+        "a": "Definitions vary, but most doctors start a detailed evaluation after two or three failed transfers of good-quality embryos."
       },
       {
-        "q": "[Dummy] Frequently asked question 2 about repeated ivf failure?",
-        "a": "[Dummy] Answer 2. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so the layout."
+        "q": "Should I change my IVF clinic?",
+        "a": "Not necessarily. A second opinion helps you understand what happened. You can follow the plan at your current clinic or with me."
       },
       {
-        "q": "[Dummy] Frequently asked question 3 about repeated ivf failure?",
-        "a": "[Dummy] Answer 3. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so the."
+        "q": "Do immune tests and treatments help?",
+        "a": "Many are not supported by good evidence and can be costly. I recommend only tests and treatments with a clear reason. If an immunological cause is found, specific treatment may be advised."
       },
       {
-        "q": "[Dummy] Frequently asked question 4 about repeated ivf failure?",
-        "a": "[Dummy] Answer 4. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so the layout, spacing and line."
+        "q": "Is PGT right for me?",
+        "a": "It may help in some cases, such as older age or repeated miscarriage and recurrent implantation failures, but it is not for everyone. We decide based on your history."
       },
       {
-        "q": "[Dummy] Frequently asked question 5 about repeated ivf failure?",
-        "a": "[Dummy] Answer 5. This placeholder will be replaced with the reviewed text from the Google."
+        "q": "What records should I send?",
+        "a": "Stimulation charts, egg and embryo reports, transfer details, scans and blood tests from each cycle."
       }
     ],
     "related": [
@@ -942,7 +1017,12 @@
       "infertility-treatment",
       "genetic-counselling"
     ],
-    "keywords": []
+    "keywords": [
+      "repeated IVF failure",
+      "failed IVF second opinion",
+      "recurrent implantation failure treatment"
+    ],
+    "reviewed": true
   },
   {
     "slug": "recurrent-miscarriage",
@@ -950,59 +1030,59 @@
     "category": "fertility",
     "schemaType": "MedicalTherapy",
     "online": "Partly",
-    "onlineNote": "[Dummy] Note on what can be done by phone for recurrent miscarriage.",
-    "title": "Recurrent miscarriage | Dr. Sanchari Pal",
-    "meta": "[Dummy] Meta description for Recurrent miscarriage. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here.",
+    "onlineNote": "History review, test planning and counselling by phone. Some tests and scans in person.",
+    "title": "Recurrent Miscarriage Treatment | Dr. Sanchari Pal, Mumbai",
+    "meta": "Care after repeated miscarriage: finding the cause, targeted treatment and close support in your next pregnancy. Phone consults and Mumbai clinic.",
     "h1": "Recurrent miscarriage",
-    "intro": "[Dummy] Intro for Recurrent miscarriage. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so the layout, spacing and line length can be checked with a.",
-    "what_h": "[Dummy] What is recurrent miscarriage?",
-    "what": "[Dummy] What it is. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so the layout, spacing and line length can be checked with a realistic amount of text. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so the layout, spacing and line length can be checked with a.",
-    "signs_h": "[Dummy] Who this is for",
+    "intro": "Losing a pregnancy more than once is painful, and many women blame themselves. It is not your fault. With the right tests and support, most women go on to have a healthy pregnancy.",
+    "what_h": "What causes repeated miscarriage?",
+    "what": "Recurrent miscarriage usually means two or more pregnancy losses. Possible causes include chromosomal problems in the pregnancy or in a parent, antiphospholipid syndrome (a blood clotting condition), a uterine septum or other shape problems, thyroid disease or poorly controlled diabetes. In about half of couples no cause is found, and even then the chances of a successful next pregnancy are good with supportive care.",
+    "signs_h": "Consider evaluation if you have had",
     "signs": [
-      "[Dummy] Bullet point 1. This placeholder will be replaced with the reviewed.",
-      "[Dummy] Bullet point 2. This placeholder will be replaced with the reviewed.",
-      "[Dummy] Bullet point 3. This placeholder will be replaced with the reviewed.",
-      "[Dummy] Bullet point 4. This placeholder will be replaced with the reviewed."
+      "Two or more miscarriages",
+      "A miscarriage after 12 weeks",
+      "A stillbirth or very preterm birth",
+      "Miscarriages along with a known medical condition"
     ],
-    "approach_h": "[Dummy] My approach",
-    "approach": "[Dummy] Approach. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so the layout, spacing and line length.",
+    "approach_h": "My approach",
+    "approach": "I offer a structured set of tests for both partners and treat what we find. For your next pregnancy, I see you early and often.",
     "approach_points": [
-      "[Dummy] Treatment option 1. This placeholder will be replaced with the reviewed.",
-      "[Dummy] Treatment option 2. This placeholder will be replaced with the reviewed.",
-      "[Dummy] Treatment option 3. This placeholder will be replaced with the reviewed.",
-      "[Dummy] Treatment option 4. This placeholder will be replaced with the reviewed.",
-      "[Dummy] Treatment option 5. This placeholder will be replaced with the reviewed.",
-      "[Dummy] Treatment option 6. This placeholder will be replaced with the reviewed."
+      "Blood tests for antiphospholipid syndrome, thyroid, sugar and other factors",
+      "3D ultrasound or hysteroscopy to check the shape of the uterus",
+      "Chromosome tests for both partners when appropriate",
+      "Aspirin and heparin for antiphospholipid syndrome",
+      "Hysteroscopic removal of a septum where present",
+      "Early scans and close support in the next pregnancy"
     ],
     "expect_h": "What to expect",
     "expect": [
-      "[Dummy] Step 1. This placeholder will be replaced with the reviewed text.",
-      "[Dummy] Step 2. This placeholder will be replaced with the reviewed text.",
-      "[Dummy] Step 3. This placeholder will be replaced with the reviewed text.",
-      "[Dummy] Step 4. This placeholder will be replaced with the reviewed text."
+      "Detailed history and review of previous reports.",
+      "Tests, usually completed over one to two cycles.",
+      "A plan before you try again.",
+      "Early pregnancy care, with frequent reassurance scans."
     ],
     "online_h": "Phone consultation or clinic visit?",
-    "online_text": "[Dummy] Phone or clinic. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so.",
+    "online_text": "History review, test planning and emotional support work well by phone. Scans, hysteroscopy and early pregnancy checks are done in person.",
     "faqs": [
       {
-        "q": "[Dummy] Frequently asked question 1 about recurrent miscarriage?",
-        "a": "[Dummy] Answer 1. This placeholder will be replaced with the reviewed text from the Google Sheet."
+        "q": "Did I do something to cause the miscarriage?",
+        "a": "Almost never. Most miscarriages happen because of chromosomal problems in the pregnancy, not anything you did."
       },
       {
-        "q": "[Dummy] Frequently asked question 2 about recurrent miscarriage?",
-        "a": "[Dummy] Answer 2. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so the."
+        "q": "Will progesterone help?",
+        "a": "Progesterone may help women with bleeding in early pregnancy who have had a previous miscarriage. It is not helpful for everyone."
       },
       {
-        "q": "[Dummy] Frequently asked question 3 about recurrent miscarriage?",
-        "a": "[Dummy] Answer 3. This placeholder will be replaced with the reviewed text from."
+        "q": "Should my husband be tested?",
+        "a": "In some cases, yes, especially chromosome testing. We decide based on your history."
       },
       {
-        "q": "[Dummy] Frequently asked question 4 about recurrent miscarriage?",
-        "a": "[Dummy] Answer 4. This placeholder will be replaced with the reviewed text from the Google Sheet."
+        "q": "What are my chances next time?",
+        "a": "For most couples, even after several losses, the chance of a successful next pregnancy is good."
       },
       {
-        "q": "[Dummy] Frequently asked question 5 about recurrent miscarriage?",
-        "a": "[Dummy] Answer 5. This placeholder will be replaced with the reviewed text from."
+        "q": "How soon can we try again?",
+        "a": "Usually after one normal period, once tests are done and you feel ready."
       }
     ],
     "related": [
@@ -1011,7 +1091,12 @@
       "preconception-counselling",
       "high-risk-pregnancy"
     ],
-    "keywords": []
+    "keywords": [
+      "recurrent miscarriage treatment",
+      "repeated miscarriage causes",
+      "pregnancy loss specialist"
+    ],
+    "reviewed": true
   },
   {
     "slug": "preconception-counselling",
@@ -1019,55 +1104,55 @@
     "category": "fertility",
     "schemaType": "MedicalTherapy",
     "online": "Yes",
-    "onlineNote": "[Dummy] Note on what can be done by phone for preconception counselling.",
-    "title": "Preconception counselling | Dr. Sanchari Pal",
-    "meta": "[Dummy] Meta description for Preconception counselling. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here.",
+    "onlineNote": "Well suited to phone consultations.",
+    "title": "Preconception Counselling Online | Dr. Sanchari Pal",
+    "meta": "Planning a pregnancy? Get the right tests, vaccines, supplements and medicine review before you conceive. Phone consultation with Dr. Sanchari Pal.",
     "h1": "Preconception counselling",
-    "intro": "[Dummy] Intro for Preconception counselling. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so the layout.",
-    "what_h": "[Dummy] What is preconception counselling?",
-    "what": "[Dummy] What it is. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so the layout, spacing and line length can be checked with a realistic amount of text. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so the layout, spacing and line length can be.",
-    "signs_h": "[Dummy] Who this is for",
+    "intro": "The months before pregnancy are a good time to prepare. A few simple steps can lower the risk of complications and make conception easier.",
+    "what_h": "Why plan before pregnancy?",
+    "what": "Many important developments in a baby happen in the first weeks, often before you know you are pregnant. Starting folic acid, controlling conditions such as diabetes, thyroid disease or high blood pressure, updating vaccines and reviewing medicines before you conceive all help. It is especially useful if you have a medical condition, had a difficult previous pregnancy, or are over 35.",
+    "signs_h": "Preconception counselling is useful if you",
     "signs": [
-      "[Dummy] Bullet point 1. This placeholder will be replaced with the reviewed.",
-      "[Dummy] Bullet point 2. This placeholder will be replaced with the reviewed.",
-      "[Dummy] Bullet point 3. This placeholder will be replaced with the reviewed.",
-      "[Dummy] Bullet point 4. This placeholder will be replaced with the reviewed.",
-      "[Dummy] Bullet point 5. This placeholder will be replaced with the reviewed."
+      "Are planning to try for a baby in the next few months",
+      "Have diabetes, thyroid disease, PCOS, high BP or another condition",
+      "Take regular medicines",
+      "Had a miscarriage or complication in a previous pregnancy",
+      "Are over 35, or have a family history of genetic conditions"
     ],
-    "approach_h": "[Dummy] My approach",
-    "approach": "[Dummy] Approach. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so.",
+    "approach_h": "What we cover",
+    "approach": "I review your health, history and lifestyle and give you a clear checklist to follow before you start trying.",
     "approach_points": [
-      "[Dummy] Treatment option 1. This placeholder will be replaced with the reviewed.",
-      "[Dummy] Treatment option 2. This placeholder will be replaced with the reviewed.",
-      "[Dummy] Treatment option 3. This placeholder will be replaced with the reviewed.",
-      "[Dummy] Treatment option 4. This placeholder will be replaced with the reviewed.",
-      "[Dummy] Treatment option 5. This placeholder will be replaced with the reviewed.",
-      "[Dummy] Treatment option 6. This placeholder will be replaced with the reviewed."
+      "Folic acid, ideally started three months before conception",
+      "Blood tests: haemoglobin, thyroid, sugar, blood group and infections",
+      "Rubella and other vaccines if needed",
+      "Review of medicines and switching to pregnancy-safe ones",
+      "Weight, diet, exercise, smoking and alcohol",
+      "Understanding your fertile window"
     ],
     "expect_h": "What to expect",
     "expect": [
-      "[Dummy] Step 1. This placeholder will be replaced with the reviewed text.",
-      "[Dummy] Step 2. This placeholder will be replaced with the reviewed text.",
-      "[Dummy] Step 3. This placeholder will be replaced with the reviewed text."
+      "We go through your health and history.",
+      "You get a list of tests to do locally.",
+      "A follow-up to review results and give the go-ahead."
     ],
     "online_h": "Phone consultation or clinic visit?",
-    "online_text": "[Dummy] Phone or clinic. This placeholder will be replaced with the reviewed text from the Google Sheet.",
+    "online_text": "Preconception counselling works well by phone from anywhere. Tests can be done at any good local lab.",
     "faqs": [
       {
-        "q": "[Dummy] Frequently asked question 1 about preconception counselling?",
-        "a": "[Dummy] Answer 1. This placeholder will be replaced with the reviewed text from."
+        "q": "When should I start folic acid?",
+        "a": "Ideally three months before you start trying, and continue through the first trimester."
       },
       {
-        "q": "[Dummy] Frequently asked question 2 about preconception counselling?",
-        "a": "[Dummy] Answer 2. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so."
+        "q": "Do I need to stop my medicines?",
+        "a": "Do not stop any medicine on your own. Some need to be changed before pregnancy, and I advise which ones."
       },
       {
-        "q": "[Dummy] Frequently asked question 3 about preconception counselling?",
-        "a": "[Dummy] Answer 3. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so the layout, spacing and line length."
+        "q": "How long should we try before seeing a doctor?",
+        "a": "One year if you are under 35, six months if you are 35 or older, or sooner if you have irregular periods or a known problem."
       },
       {
-        "q": "[Dummy] Frequently asked question 4 about preconception counselling?",
-        "a": "[Dummy] Answer 4. This placeholder will be replaced with the reviewed text from the Google."
+        "q": "Does my partner need any tests?",
+        "a": "Sometimes. A general health check helps, and a semen analysis if there is any concern."
       }
     ],
     "related": [
@@ -1076,7 +1161,12 @@
       "pcos-management",
       "infertility-treatment"
     ],
-    "keywords": []
+    "keywords": [
+      "preconception counselling online",
+      "planning pregnancy checkup",
+      "pre pregnancy consultation India"
+    ],
+    "reviewed": true
   },
   {
     "slug": "genetic-counselling",

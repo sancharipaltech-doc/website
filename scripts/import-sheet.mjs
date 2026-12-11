@@ -7,6 +7,9 @@
 //   node scripts/import-sheet.mjs --dir sheet-export
 //
 // Add --approved-only to take only rows whose Status is "Approved" (other rows keep their current value).
+// Add --only <ids> to import only some pages: comma-separated treatment slugs, city-<slug>,
+// hub-treatments, hub-online or shared. Example: --only high-risk-pregnancy,ivf-icsi,shared
+// Add --mark-reviewed to mark the imported pages as reviewed (they can then be published).
 // For every row, Dr. Sanchari's edit is used when filled in; otherwise the draft content.
 import fs from "node:fs";
 import path from "node:path";
@@ -19,6 +22,10 @@ const arg = (name) => { const i = args.indexOf(name); return i >= 0 ? args[i + 1
 const SHEET = arg("--sheet");
 const DIR = arg("--dir");
 const APPROVED_ONLY = args.includes("--approved-only");
+const ONLY = arg("--only") ? new Set(arg("--only").split(",").map((x) => x.trim()).filter(Boolean)) : null;
+const MARK_REVIEWED = args.includes("--mark-reviewed");
+const wanted = (pageId) => !ONLY || ONLY.has(pageId);
+const touched = new Set();
 if (!SHEET && !DIR) {
   console.error("Usage: node scripts/import-sheet.mjs --sheet <id> | --dir <folder> [--approved-only]");
   process.exit(1);
@@ -105,10 +112,12 @@ function importRows(rows, resolve) {
     if (!id || !id.includes(".")) continue; // page header rows
     const [pageId, key] = [id.slice(0, id.indexOf(".")), id.slice(id.indexOf(".") + 1)];
     if (["url", "online_list", "shared"].includes(key)) continue; // fixed by the build
+    if (!wanted(pageId)) continue;
     if (APPROVED_ONLY && status !== "Approved") { stats.skipped++; continue; }
     const target = resolve(pageId, key);
     if (!target) { stats.unknown.push(id); continue; }
     apply(target.obj, target.key ?? key, value, id);
+    touched.add(pageId);
     stats.updated++;
   }
 }
@@ -142,10 +151,19 @@ for (const row of await loadTab("Page index")) {
   if (row["Page type"] !== "Treatment") continue;
   const t = treatments.find((x) => `/treatments/${x.slug}/` === row["URL"]);
   if (!t) { stats.unknown.push(row["URL"]); continue; }
+  if (!wanted(t.slug)) continue;
   if (APPROVED_ONLY && row["Status"] !== "Approved") continue;
   const decision = row["Your decision"] || row["Can be done by phone? (my suggestion)"];
   if (["Yes", "Partly", "Clinic only"].includes(decision)) t.online = decision;
   if (row["Why"]) t.onlineNote = row["Why"];
+}
+
+if (MARK_REVIEWED) {
+  for (const t of treatments) if (touched.has(t.slug)) t.reviewed = true;
+  for (const c of cities) if (touched.has(`city-${c.slug}`)) c.reviewed = true;
+  if (touched.has("hub-treatments")) hubs.treatments.reviewed = true;
+  if (touched.has("hub-online")) hubs.online.reviewed = true;
+  if (touched.has("shared")) shared.reviewed = true;
 }
 
 for (const c of cities) c.faqs = (c.faqs || []).filter((f) => f && f.q && f.a);
@@ -156,6 +174,7 @@ save("treatments.json", treatments);
 save("cities.json", cities);
 save("hubs.json", hubs);
 save("shared.json", shared);
+console.log(`Pages touched: ${[...touched].join(", ")}`);
 console.log(`Imported ${stats.updated} fields${APPROVED_ONLY ? `, skipped ${stats.skipped} not yet approved` : ""}.`);
 if (stats.unknown.length) console.warn("Not matched:\n  " + stats.unknown.join("\n  "));
 console.log("Next: node scripts/build.mjs --check");

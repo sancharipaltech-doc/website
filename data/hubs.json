@@ -1,18 +1,18 @@
 {
   "treatments": {
-    "title": "Treatments & Consultations | Dr. Sanchari Pal",
-    "meta": "[Dummy] Meta description for the treatments hub. This placeholder will be replaced with the reviewed text from the Google Sheet. It is.",
+    "title": "Treatments & Consultations | Dr. Sanchari Pal, Mumbai",
+    "meta": "Pregnancy, fertility and IVF, keyhole gynae surgery, scans, contraception and women's health care by Dr. Sanchari Pal. Phone consults and Mumbai clinic.",
     "h1": "Treatments and consultations",
-    "intro": "[Dummy] Intro for the treatments hub. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so the layout, spacing and line length can be checked with a realistic amount of text. This placeholder will be replaced with the.",
+    "intro": "I care for women at every stage of life, from the first period to menopause. Below are the treatments and consultations I offer. Many can start with a phone consultation from anywhere in India; others need a visit to my clinic in Mumbai.",
     "categories": {
-      "pregnancy": "[Dummy] Short intro for the pregnancy category. This placeholder will be replaced with the reviewed text from the Google Sheet. It is.",
-      "fertility": "[Dummy] Short intro for the fertility category. This placeholder will be replaced with the reviewed text from the Google Sheet. It is.",
-      "gynae": "[Dummy] Short intro for the gynae category. This placeholder will be replaced with the reviewed text from the Google Sheet. It is.",
-      "scans": "[Dummy] Short intro for the scans category. This placeholder will be replaced with the reviewed text from the Google Sheet. It is.",
-      "contraception": "[Dummy] Short intro for the contraception category. This placeholder will be replaced with the reviewed text from the Google Sheet. It is.",
-      "womens-health": "[Dummy] Short intro for the womens-health category. This placeholder will be replaced with the reviewed text from the Google Sheet. It is."
+      "pregnancy": "Care through pregnancy and birth, including high-risk pregnancies, normal and assisted deliveries, C-sections and breastfeeding support.",
+      "fertility": "Step-by-step fertility care for couples, from first tests to IUI, IVF and ICSI, egg freezing and second opinions after failed cycles or miscarriages.",
+      "gynae": "Treatment for fibroids, endometriosis, adenomyosis and PCOS, with keyhole (laparoscopic and hysteroscopic) surgery when it is needed.",
+      "scans": "Transvaginal and 3D ultrasound to diagnose and plan treatment precisely.",
+      "contraception": "Confidential advice on contraception, IUDs and permanent methods.",
+      "womens-health": "Adolescent health, menopause, cervical cancer prevention, safe MTP and regular health check-ups."
     },
-    "cta": "[Dummy] Closing line. This placeholder will be replaced with the reviewed text from the Google Sheet. It is."
+    "cta": "Not sure which consultation you need? Book a general phone consultation and we will work it out together."
   },
   "online": {
     "title": "Online Gynaecologist Consultation | Dr. Sanchari Pal",

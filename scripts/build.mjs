@@ -21,7 +21,7 @@ const NOT_PUBLIC = new Set([
 ]);
 
 const read = (f) => JSON.parse(fs.readFileSync(path.join(ROOT, "data", f), "utf8"));
-const ctx = {
+const all = {
   site: read("site.json"),
   treatments: read("treatments.json"),
   cities: read("cities.json"),
@@ -29,10 +29,27 @@ const ctx = {
   shared: read("shared.json"),
 };
 
+// Which pages go out. In draft mode (previews) every page is built. Otherwise only pages
+// marked "reviewed": true, so reviewed pages can go live while the rest are still being written.
+const DRAFT = all.site.draft;
+const live = (x) => DRAFT || x.reviewed === true;
+const ctx = {
+  ...all,
+  treatments: all.treatments.filter(live),
+  cities: all.cities.filter(live),
+};
+ctx.publish = {
+  treatmentsHub: ctx.treatments.length > 0,
+  onlineHub: DRAFT || (all.hubs.online.reviewed === true && ctx.cities.length > 0),
+};
+// Related links only point at pages that are built.
+const liveSlugs = new Set(ctx.treatments.map((t) => t.slug));
+ctx.treatments = ctx.treatments.map((t) => ({ ...t, related: (t.related || []).filter((r) => liveSlugs.has(r)) }));
+
 // ---------- Validation ----------
 const errors = [];
 const warnings = [];
-const { site, treatments, cities, hubs, shared } = ctx;
+const { site, treatments, cities, hubs, shared } = all;
 const catIds = new Set(site.categories.map((c) => c.id));
 const slugs = new Set();
 
@@ -70,13 +87,23 @@ for (const c of cities) {
 checkSeo("treatments hub", hubs.treatments.title, hubs.treatments.meta);
 checkSeo("online hub", hubs.online.title, hubs.online.meta);
 
-// The merge gate: real (non-draft) builds may not contain placeholders.
-if (!site.draft) {
-  const all = JSON.stringify({ treatments, cities, hubs, shared });
-  for (const marker of ["[Dummy", "[Please confirm", "[Automatic"]) {
-    const n = all.split(marker).length - 1;
-    if (n) errors.push(`draft is false but ${n} "${marker}" placeholder(s) are still in data/. Replace them before publishing.`);
+// The publishing gate: a live (non-draft) build may only contain reviewed text without placeholders.
+// Placeholders look like [Dummy …], [Please confirm …], [Automatic …] or any other [Capitalised note].
+const PLACEHOLDER = /\[(?:Dummy|Please confirm|Automatic|[A-Z][a-z]+ [a-z][^\]]{2,})[^\]]*\]/g;
+function gate(label, obj) {
+  const found = JSON.stringify(obj).match(PLACEHOLDER);
+  if (found) errors.push(`${label}: placeholder text left: ${[...new Set(found)].slice(0, 3).join(" · ")}`);
+}
+if (!DRAFT) {
+  for (const t of ctx.treatments) gate(`treatment "${t.slug}"`, t);
+  for (const c of ctx.cities) gate(`city "${c.slug}"`, c);
+  if (ctx.publish.treatmentsHub) {
+    if (hubs.treatments.reviewed !== true) errors.push('hubs.json: the treatments hub must be reviewed ("reviewed": true) before treatment pages go live');
+    gate("treatments hub", hubs.treatments);
   }
+  if (ctx.publish.onlineHub) gate("online hub", hubs.online);
+  if (shared.reviewed !== true) errors.push('shared.json: the shared blocks must be reviewed ("reviewed": true) before any page goes live');
+  gate("shared blocks", shared);
   if (!site.lastReviewed) warnings.push('site.json: set "lastReviewed" (YYYY-MM-DD) to the date Dr. Sanchari Pal approved the content');
 }
 if (!site.clinic.address) warnings.push("site.json: clinic address is empty");
@@ -87,7 +114,7 @@ if (errors.length) {
   console.error(`\n${errors.length} error(s). Build stopped.`);
   process.exit(1);
 }
-console.log(`Data OK: ${treatments.length} treatments, ${cities.length} cities, ${warnings.length} warning(s). Draft mode: ${site.draft}`);
+console.log(`Data OK. Draft mode: ${DRAFT}. Pages to build: ${ctx.treatments.length} of ${treatments.length} treatments, ${ctx.cities.length} of ${cities.length} cities. ${warnings.length} warning(s).`);
 if (CHECK_ONLY) process.exit(0);
 
 // ---------- Build ----------
@@ -105,15 +132,19 @@ const write = (urlPath, html) => {
   fs.writeFileSync(file, html);
 };
 
-write("/treatments/", treatmentsHub(ctx));
-write("/online-gynaecologist-consultation/", onlineHub(ctx));
-for (const t of treatments) write(treatmentUrl(t), treatmentPage(ctx, t));
-for (const c of cities) write(cityUrl(c), cityPage(ctx, c));
+if (ctx.publish.treatmentsHub) write("/treatments/", treatmentsHub(ctx));
+if (ctx.publish.onlineHub) write("/online-gynaecologist-consultation/", onlineHub(ctx));
+for (const t of ctx.treatments) write(treatmentUrl(t), treatmentPage(ctx, t));
+for (const c of ctx.cities) write(cityUrl(c), cityPage(ctx, c));
 
 // sitemap.xml: generated pages are only listed once draft is false.
 const today = new Date().toISOString().slice(0, 10);
 const urls = ["/"];
-if (!site.draft) urls.push("/treatments/", ...treatments.map(treatmentUrl), "/online-gynaecologist-consultation/", ...cities.map(cityUrl));
+if (!DRAFT) {
+  if (ctx.publish.treatmentsHub) urls.push("/treatments/", ...ctx.treatments.map(treatmentUrl));
+  if (ctx.publish.onlineHub) urls.push("/online-gynaecologist-consultation/");
+  urls.push(...ctx.cities.map(cityUrl));
+}
 fs.writeFileSync(
   path.join(OUT, "sitemap.xml"),
   `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${urls
@@ -124,4 +155,5 @@ fs.writeFileSync(
 // a robots.txt block would stop crawlers from seeing that noindex header.
 fs.writeFileSync(path.join(OUT, "robots.txt"), `User-agent: *\nAllow: /\n\nSitemap: ${site.domain}/sitemap.xml\n`);
 
-console.log(`Built ${2 + treatments.length + cities.length} pages into dist/`);
+const count = ctx.treatments.length + ctx.cities.length + (ctx.publish.treatmentsHub ? 1 : 0) + (ctx.publish.onlineHub ? 1 : 0);
+console.log(`Built ${count} pages into dist/`);

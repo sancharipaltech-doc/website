@@ -1,24 +1,24 @@
 {
-  "byline": "[Dummy] Medically reviewed by Dr. Sanchari Pal, MS (OBGY), DNB",
+  "byline": "Medically reviewed by Dr. Sanchari Pal, MS (OBGY, KEM Mumbai), DNB",
   "how_it_works_h": "How a phone consultation works",
   "how_it_works": [
-    "[Dummy] Step 1 of booking and the call. This placeholder will be replaced with.",
-    "[Dummy] Step 2 of booking and the call. This placeholder will be replaced with.",
-    "[Dummy] Step 3 of booking and the call. This placeholder will be replaced with.",
-    "[Dummy] Step 4 of booking and the call. This placeholder will be replaced with."
+    "Book a slot on Topmate and pay securely online.",
+    "Share your reports, scans and a list of your medicines before the call, if you have them.",
+    "I call you at the booked time. We go through your history and questions.",
+    "You get a clear plan: tests to do, treatment to start, and whether you need to be seen in person."
   ],
-  "languages": "[Dummy] Consultation languages",
-  "telemedicine_note": "[Dummy] Telemedicine note. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so the layout, spacing and line length can be checked with a realistic amount of text. This placeholder will be replaced.",
-  "in_person_note": "[Dummy] What needs an in-person visit. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so the layout, spacing and line length can.",
-  "emergency": "[Dummy] Emergency note. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so the layout, spacing and line length can be checked with a realistic amount of text.",
+  "languages": "[Please confirm] I consult in English and Hindi.",
+  "telemedicine_note": "Phone consultations follow India's Telemedicine Practice Guidelines. Some medicines can only be prescribed after a video or in-person consultation, and some conditions need an examination. I will always tell you when that is the case.",
+  "in_person_note": "Examinations, ultrasound scans, IUD insertion, procedures, surgery, IVF steps and delivery are done in person, at my clinic or hospital in Mumbai, or locally if you prefer.",
+  "emergency": "A phone consultation is not for emergencies. If you have heavy bleeding, severe pain, fainting, fits, high fever, or reduced baby movements in pregnancy, go to the nearest hospital straight away.",
   "pcpndt": "Sex determination of the foetus is prohibited by law in India (PCPNDT Act, 1994) and is not done or disclosed.",
   "cta_heading": "Book a phone consultation",
-  "cta_text": "[Dummy] Booking box text. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here.",
-  "cta_clinic": "[Dummy] Prefer to meet in person? Visit my clinic in Mumbai.",
-  "disclaimer": "Information on this site is for general awareness and is not a substitute for a consultation.",
+  "cta_text": "Pick a slot that suits you and I will call you. Booking and payment happen securely on Topmate.",
+  "cta_clinic": "Prefer to meet in person? Visit my clinic in Mumbai.",
+  "disclaimer": "The information on this site is for general awareness and is not a substitute for a consultation with a doctor.",
   "online_badge": {
     "Yes": "Available as a phone consultation",
-    "Partly": "Start with a phone consultation",
+    "Partly": "Start with a phone consultation; some steps need a clinic visit",
     "Clinic only": "In-person at my Mumbai clinic"
   }
 }
