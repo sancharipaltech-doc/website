@@ -1,0 +1,71 @@
+{
+  "_readme": "Typo and grammar fixes made after Dr. Sanchari's review. The import applies each fix only while the sheet cell still has exactly the 'from' text; if she edits the cell again, her new text is used instead.",
+  "high-risk-pregnancy.meta": {
+    "from": "Specialist care for high-risk pregnancy: BP, diabetes, twins, medical disorders, abnormal fetal doppler, previous loss or previous C-section. Consult Dr. Sanchari Pal by phone or at her Mumbai clinic.",
+    "to": "High-risk pregnancy care for BP, diabetes, twins, medical disorders, abnormal fetal Doppler, previous loss or C-section. Phone or Mumbai clinic."
+  },
+  "high-risk-pregnancy.signs": {
+    "from": "• High blood pressure, diabetes, thyroid, heart, kidney or autoimmune conditions\n• A history of miscarriage, preterm birth, stillbirth or a previous C-section\n• A twin or multiple pregnancy\n• Pregnancy after IVF, or at age 35 or above\n• A low-lying placenta (placenta previa) or bleeding in pregnancy\n• A baby that is small for dates or has a finding on a scan\nAnemia in pregnancy\nIf you have a negative blood group.",
+    "to": "• High blood pressure, diabetes, thyroid, heart, kidney or autoimmune conditions\n• A history of miscarriage, preterm birth, stillbirth or a previous C-section\n• A twin or multiple pregnancy\n• Pregnancy after IVF, or at age 35 or above\n• A low-lying placenta (placenta previa) or bleeding in pregnancy\n• A baby that is small for dates or has a finding on a scan\n• Anaemia in pregnancy\n• An Rh-negative blood group"
+  },
+  "hypertension-in-pregnancy.what": {
+    "from": "Some women have high blood pressure before pregnancy (chronic hypertension). Others develop it after 20 weeks (gestational hypertension). Preeclampsia is high blood pressure with signs that other organs are affected, such as protein in the urine or changes in blood tests. It can affect the kidneys, liver, brain and the baby's growth, which is why it needs careful monitoring. Eclampsia refers to seizures that arise as a consequene of uncontrolled blood pressure in pregnancy.",
+    "to": "Some women have high blood pressure before pregnancy (chronic hypertension). Others develop it after 20 weeks (gestational hypertension). Preeclampsia is high blood pressure with signs that other organs are affected, such as protein in the urine or changes in blood tests. It can affect the kidneys, liver, brain and the baby's growth, which is why it needs careful monitoring. Eclampsia means seizures (fits) caused by uncontrolled high blood pressure in pregnancy."
+  },
+  "hypertension-in-pregnancy.faq2_a": {
+    "from": "It cannot always be prevented, but low-dose aspirin and calcium (in second trimester) started early lowers the risk in women at higher risk. Regular checks help catch it early.",
+    "to": "It cannot always be prevented, but in women at higher risk, low-dose aspirin started early in pregnancy and calcium from the second trimester lower the risk. Regular checks help catch it early."
+  },
+  "hypertension-in-pregnancy.faq5_a": {
+    "from": "I give each patient their own target. As a general rule, a reading of 140/90 or higher is interpreted as pregnancy induced hypertension.BP> 160/110 mm Hg is termed severe preeclampsia and requires urgent management, or any warning symptom, needs urgent medical attention.",
+    "to": "I give each patient their own target. As a general rule, a reading of 140/90 or higher means high blood pressure in pregnancy. A reading of 160/110 or higher is severe and needs urgent treatment, as does any warning symptom."
+  },
+  "diabetes-in-pregnancy.what": {
+    "from": "Pregnancy hormones make the body less sensitive to insulin. When the body cannot make enough extra insulin, blood sugar rises: this is gestational diabetes. It usually appears in the second half of pregnancy and goes away after birth. Some women already have type 1 or type 2 diabetes before pregnancy, and they need planning even before conception. High sugar levels puts the developing baby at higher risk of neural and cardiac developmental abnormalities. It can also make the baby grow larger than usual and increase the chance of complications at birth, so good control matters.",
+    "to": "Pregnancy hormones make the body less sensitive to insulin. When the body cannot make enough extra insulin, blood sugar rises: this is gestational diabetes. It usually appears in the second half of pregnancy and goes away after birth. Some women already have type 1 or type 2 diabetes before pregnancy, and they need planning even before conception. High sugar levels put the developing baby at a higher risk of problems in the development of the brain, spine and heart. They can also make the baby grow larger than usual and increase the chance of complications at birth, so good control matters."
+  },
+  "diabetes-in-pregnancy.approach_points": {
+    "from": "• Glucose testing at the first visit and again at 24 to 28 weeks\n• A practical diet plan built around Indian meals, with a dietitian where needed\n• Home sugar monitoring with clear targets\n• Metformin or insulin when diet alone is not enough\n• Growth scans and a detailed Fetal echocardiogram to check for cardiac anomalies, baby size and weight, and planning the timing of delivery\n• A sugar test 6 to 12 weeks after birth, because the risk of type 2 diabetes later is higher",
+    "to": "• Glucose testing at the first visit and again at 24 to 28 weeks\n• A practical diet plan built around Indian meals, with a dietitian where needed\n• Home sugar monitoring with clear targets\n• Metformin or insulin when diet alone is not enough\n• Growth scans, and a detailed fetal echocardiogram to check the baby's heart, to follow the baby's size and weight and plan the timing of delivery\n• A sugar test 6 to 12 weeks after birth, because the risk of type 2 diabetes later is higher"
+  },
+  "diabetes-in-pregnancy.faq1_a": {
+    "from": "No, babies are not born with gestational diabetes. However, if the mother is on insulin, the baby is at an increased risk of hypoglycemia (low blood sugar). Good sugar control lowers the chance of a very large baby and low sugar in the baby after birth.",
+    "to": "No, babies are not born with gestational diabetes. However, if the mother needs insulin, the baby has a higher chance of low blood sugar (hypoglycaemia) after birth. Good sugar control lowers this risk and the chance of a very large baby."
+  },
+  "infertility-treatment.online_text": {
+    "from": "Your first consultation and report review can be done by phone from anywhere. Tests can often be done locally. Scans during treatment, IUI, egg retrieval and surgery are done in person in Mumbai. For my patients who do remote IVF/IUI with me from places outside Mumbai, they are free to do their scans at their local centre.",
+    "to": "Your first consultation and report review can be done by phone from anywhere, and tests can often be done locally. If you are doing IUI or IVF with me from outside Mumbai, you can have your monitoring scans at a centre near you. IUI, egg retrieval, embryo transfer and surgery are done in person."
+  },
+  "ivf-icsi.online_text": {
+    "from": "IVF counselling, planning and reviewing earlier cycles can all be done by phone. Monitoring scans can take place at your geographical location, egg retrieval and transfer take place at the IVF centre in Mumbai, so you need to be in the city for roughly two to three days of a cycle. Half day admission is required for the egg retrieval, and another half day of admission for the embryo transfer.",
+    "to": "IVF counselling, planning and reviewing earlier cycles can all be done by phone. Monitoring scans can be done at a centre near you. Egg retrieval and embryo transfer take place at the IVF centre in Mumbai, so you need to be in the city for only two to three days of a cycle: a half-day admission for the egg retrieval, and another half day for the embryo transfer."
+  },
+  "male-infertility.signs": {
+    "from": "• You have been trying for a year without success\n• A semen analysis report is abnormal\n• There is a history of testicular surgery, injury or mumps\n• There are problems with erection or ejaculation\n• You have a medical condition or take long-term medicines\nYou are a chronic smoker, other hronic addiction.",
+    "to": "• You have been trying for a year without success\n• A semen analysis report is abnormal\n• There is a history of testicular surgery, injury or mumps\n• There are problems with erection or ejaculation\n• You have a medical condition or take long-term medicines\n• You smoke, or have another long-term addiction"
+  },
+  "male-infertility.approach_points": {
+    "from": "• Semen analysis, repeated if the first result is abnormal\n• Hormone tests and further investigations when indicated\n• Lifestyle changes that improve sperm quality over 3 months\n• IUI for mild problems, ICSI for more severe ones\n• Surgical sperm retrieval for azoospermia, including procedures like TEFNA (testicular fine needle aspiration), microTESE",
+    "to": "• Semen analysis, repeated if the first result is abnormal\n• Hormone tests and further investigations when indicated\n• Lifestyle changes that improve sperm quality over 3 months\n• IUI for mild problems, ICSI for more severe ones\n• Surgical sperm retrieval for azoospermia, including testicular fine needle aspiration (TEFNA) and micro-TESE"
+  },
+  "male-infertility.expect": {
+    "from": "``1",
+    "to": "1. We review the semen report and both partners' history.\n2. Further tests if needed.\n3. A treatment plan for the couple, with timelines."
+  },
+  "egg-freezing.online_text": {
+    "from": "The first consultation and test review can be done by phone. You can get the monitoring scans done at your location and send them ocer to meneed to be in Mumbai for the stimulation scans and egg retrieval, usually around two weeks.",
+    "to": "The first consultation and test review can be done by phone. You can have the monitoring scans done near you and send them to me. You need to come to Mumbai for the egg retrieval."
+  },
+  "repeated-ivf-failure.signs": {
+    "from": "• Two or more failed embryo transfers\n• Poor egg or embryo numbers in previous cycles\n• Fertilisation failure\n• Early miscarriages after IVF\n• Conflicting advice from different clinics\nPersistent poor endometrium\nYou are attempting IVF with conditions like auto immune diseases (lupus, thyroiditis etc.)",
+    "to": "• Two or more failed embryo transfers\n• Poor egg or embryo numbers in previous cycles\n• Fertilisation failure\n• Early miscarriages after IVF\n• Conflicting advice from different clinics\n• A womb lining (endometrium) that stays thin or poor\n• IVF alongside an autoimmune condition, such as lupus or thyroiditis"
+  },
+  "repeated-ivf-failure.approach_points": {
+    "from": "• Detailed review of previous cycle records\n• Hysteroscopy to check the inside of the uterus\n• Tests for thyroid, clotting and other medical factors\n• Sperm DNA fragmentation testing in selected cases\n• A changed stimulation protocol or ICSI where appropriate\n• Genetic testing of embryos (PGT-A) where it may help\nAdvanced immunomodulator therapy, wherever applicable.\nEvaluation of immunological rejection and advanced therapies like Lymphocyte Immunisation Therapy (LIT)",
+    "to": "• Detailed review of previous cycle records\n• Hysteroscopy to check the inside of the uterus\n• Tests for thyroid, clotting and other medical factors\n• Sperm DNA fragmentation testing in selected cases\n• A changed stimulation protocol or ICSI where appropriate\n• Genetic testing of embryos (PGT-A) where it may help\n• Immunomodulatory treatment where it is indicated\n• Evaluation for immunological causes, and therapies such as lymphocyte immunisation therapy (LIT) in selected cases"
+  },
+  "repeated-ivf-failure.faq3_a": {
+    "from": "Many are not supported by good evidence and can be costly. I recommend only tests and treatments with a clear reason.If at all, there is an immunological mismatch, relevat treatments may be advised.",
+    "to": "Many are not supported by good evidence and can be costly. I recommend only tests and treatments with a clear reason. If an immunological cause is found, specific treatment may be advised."
+  }
+}

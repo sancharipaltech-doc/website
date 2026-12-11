@@ -42,19 +42,26 @@ When `"draft"` is set to `false`, the build **fails** if any page being publishe
 
 ## Updating content from the review sheet
 
-1. Make sure the Google Sheet "Dr Sanchari Pal – New website pages for review" is shared as **Anyone with the link: Viewer** (or download each tab as CSV into `sheet-export/`).
-2. Run one of:
-   ```
-   node scripts/import-sheet.mjs --sheet <google-sheet-id> --approved-only
-   node scripts/import-sheet.mjs --dir sheet-export --approved-only
-   ```
-   For each row, Dr. Sanchari's edit is used when filled in, otherwise the draft text. `--approved-only` takes only rows marked **Approved**.
-   To import only some pages, add `--only` with their IDs (treatment slugs, `city-<slug>`, `hub-treatments`, `hub-online`, `shared`), and `--mark-reviewed` to mark them ready to publish:
-   ```
-   node scripts/import-sheet.mjs --sheet <id> --only high-risk-pregnancy,ivf-icsi --mark-reviewed
-   ```
-3. Check: `node scripts/build.mjs --check`
-4. When everything is approved: set `"draft": false` and `"lastReviewed"` in `data/site.json`, fill in the clinic address, then build and commit.
+The Google Sheet "Dr Sanchari Pal – New website pages for review" is the source of the page text.
+
+**Dr. Sanchari's part, for each page:**
+1. Edit the text in the Treatments (or City pages) tab: directly in column C, or in the yellow edit column.
+2. When the page is done, set its **Status** to **Approved** in the **Page index** tab. That one cell is the publish switch.
+3. For the Shared blocks tab, set every row's Status to Approved once that text is done.
+
+**Then:** every morning (08:00 IST), the "Sync content from review sheet" GitHub workflow imports all approved pages and opens or updates a pull request called "Content update from the review sheet". The PR lists the newly approved pages and any likely typos. Merging it publishes them. To sync straight away: Actions tab → "Sync content from review sheet" → Run workflow. Setup steps are at the top of `.github/workflows/sync-sheet.yml`.
+
+Approved pages are re-imported on every sync, so later edits in the sheet flow through too.
+
+**Typo fixes:** fixes made in the repo after her review are kept in `data/corrections.json`. Each is applied only while the sheet cell still has the exact text it was made for; if she edits that cell again, her new text wins (and the PR says so). The tidier option is to correct the sheet itself.
+
+**Running the import by hand:**
+```
+node scripts/import-sheet.mjs --sheet <google-sheet-id> --approved-pages
+node scripts/import-sheet.mjs --dir sheet-export --approved-pages   # from CSVs downloaded per tab
+node scripts/import-sheet.mjs --sheet <id> --only ivf-icsi --mark-reviewed   # one page, regardless of status
+node scripts/build.mjs --check
+```
 
 ## Preview locally
 

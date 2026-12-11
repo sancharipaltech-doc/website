@@ -1,0 +1,76 @@
+name: Sync content from review sheet
+
+# Imports every page marked "Approved" in the review sheet's Page index tab and opens
+# (or updates) a pull request with the changes. Merging that pull request publishes them.
+#
+# Setup (once):
+#   1. Share the Google Sheet as "Anyone with the link: Viewer".
+#   2. Repo Settings → Secrets and variables → Actions → New repository secret:
+#      REVIEW_SHEET_ID = the long ID in the sheet's URL (between /d/ and /edit).
+#   3. Repo Settings → Actions → General → Workflow permissions:
+#      tick "Allow GitHub Actions to create and approve pull requests".
+# Runs every morning, or any time from the Actions tab → "Sync content from review sheet" → Run workflow.
+
+on:
+  schedule:
+    - cron: "30 2 * * *" # 08:00 IST
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pull-requests: write
+
+concurrency: sheet-sync
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+
+      - name: Import approved pages from the sheet
+        id: import
+        env:
+          SHEET_ID: ${{ secrets.REVIEW_SHEET_ID }}
+        run: |
+          if [ -z "$SHEET_ID" ]; then
+            echo "The REVIEW_SHEET_ID secret is not set, so there is nothing to sync."
+            echo "skip=true" >> "$GITHUB_OUTPUT"
+            exit 0
+          fi
+          node scripts/import-sheet.mjs --sheet "$SHEET_ID" --approved-pages --report sync-report.md
+
+      - name: Check the pages build
+        if: steps.import.outputs.skip != 'true'
+        run: |
+          if node scripts/build.mjs --check > check.log 2>&1; then
+            echo "" >> sync-report.md; echo "Build check passed." >> sync-report.md
+          else
+            { echo ""; echo "### ⚠️ Build check failed"; echo '```'; cat check.log; echo '```'; } >> sync-report.md
+          fi
+          cat check.log
+
+      - name: Open or update the pull request
+        if: steps.import.outputs.skip != 'true'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          if git diff --quiet -- data/; then
+            echo "Nothing new in the sheet."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git checkout -B content/sheet-sync
+          git add data/
+          git commit -m "Sync approved content from the review sheet"
+          git push -f origin content/sheet-sync
+          number=$(gh pr list --head content/sheet-sync --state open --json number --jq '.[0].number')
+          if [ -n "$number" ]; then
+            gh pr edit "$number" --body-file sync-report.md
+          else
+            gh pr create --head content/sheet-sync --base main --title "Content update from the review sheet" --body-file sync-report.md
+          fi
