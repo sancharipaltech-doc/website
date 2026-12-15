@@ -1,24 +1,25 @@
 {
-  "byline": "Medically reviewed by Dr. Sanchari Pal, MS (OBGY, KEM Mumbai), DNB",
+  "byline": "Written and medically reviewed by Dr. Sanchari Pal, MS (OBGY, KEM Mumbai), DNB, with fellowships in minimal access surgery and ART",
   "how_it_works_h": "How a phone consultation works",
   "how_it_works": [
     "Book a slot on Topmate and pay securely online.",
-    "Share your reports, scans and a list of your medicines before the call, if you have them.",
-    "I call you at the booked time. We go through your history and questions.",
+    "Keep your reports, scans and a list of your medicines ready for the call.",
+    "I call you at the booked time. We go through your history and your questions.",
     "You get a clear plan: tests to do, treatment to start, and whether you need to be seen in person."
   ],
-  "languages": "[Please confirm] I consult in English and Hindi.",
+  "languages": "",
   "telemedicine_note": "Phone consultations follow India's Telemedicine Practice Guidelines. Some medicines can only be prescribed after a video or in-person consultation, and some conditions need an examination. I will always tell you when that is the case.",
-  "in_person_note": "Examinations, ultrasound scans, IUD insertion, procedures, surgery, IVF steps and delivery are done in person, at my clinic or hospital in Mumbai, or locally if you prefer.",
-  "emergency": "A phone consultation is not for emergencies. If you have heavy bleeding, severe pain, fainting, fits, high fever, or reduced baby movements in pregnancy, go to the nearest hospital straight away.",
+  "in_person_note": "Examinations, ultrasound scans, IUD insertion, procedures, surgery, egg retrieval, embryo transfer and delivery are done in person, at my clinic or hospital in Mumbai. Many tests and monitoring scans can be done near you.",
+  "emergency": "A phone consultation is not for emergencies. If you have heavy bleeding, severe pain, fainting, fits, high fever, leaking fluid, or reduced baby movements in pregnancy, go to the nearest hospital straight away or call 108.",
   "pcpndt": "Sex determination of the foetus is prohibited by law in India (PCPNDT Act, 1994) and is not done or disclosed.",
   "cta_heading": "Book a phone consultation",
   "cta_text": "Pick a slot that suits you and I will call you. Booking and payment happen securely on Topmate.",
   "cta_clinic": "Prefer to meet in person? Visit my clinic in Mumbai.",
   "disclaimer": "The information on this site is for general awareness and is not a substitute for a consultation with a doctor.",
   "online_badge": {
-    "Yes": "Available as a phone consultation",
-    "Partly": "Start with a phone consultation; some steps need a clinic visit",
-    "Clinic only": "In-person at my Mumbai clinic"
-  }
+    "Yes": "Phone consultation available",
+    "Partly": "Phone consult + clinic visit",
+    "Clinic only": "In person at my Mumbai clinic"
+  },
+  "reviewed": true
 }

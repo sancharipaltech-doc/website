@@ -3,16 +3,17 @@
     "title": "Treatments & Consultations | Dr. Sanchari Pal, Mumbai",
     "meta": "Pregnancy, fertility and IVF, keyhole gynae surgery, scans, contraception and women's health care by Dr. Sanchari Pal. Phone consults and Mumbai clinic.",
     "h1": "Treatments and consultations",
-    "intro": "I care for women at every stage of life, from the first period to menopause. Below are the treatments and consultations I offer. Many can start with a phone consultation from anywhere in India; others need a visit to my clinic in Mumbai.",
+    "intro": "I care for women at every stage of life, from the first period to menopause. Below are the treatments and consultations I offer. Many can start with a phone consultation from anywhere in India; procedures, scans and deliveries happen at my clinic or hospital in Mumbai.",
     "categories": {
-      "pregnancy": "Care through pregnancy and birth, including high-risk pregnancies, normal and assisted deliveries, C-sections and breastfeeding support.",
-      "fertility": "Step-by-step fertility care for couples, from first tests to IUI, IVF and ICSI, egg freezing and second opinions after failed cycles or miscarriages.",
-      "gynae": "Treatment for fibroids, endometriosis, adenomyosis and PCOS, with keyhole (laparoscopic and hysteroscopic) surgery when it is needed.",
-      "scans": "Transvaginal and 3D ultrasound to diagnose and plan treatment precisely.",
-      "contraception": "Confidential advice on contraception, IUDs and permanent methods.",
-      "womens-health": "Adolescent health, menopause, cervical cancer prevention, safe MTP and regular health check-ups."
+      "pregnancy": "Care through pregnancy and birth: high-risk pregnancies, high blood pressure and diabetes in pregnancy, normal and assisted deliveries, C-sections and breastfeeding support.",
+      "fertility": "Step-by-step fertility care for couples, from first tests to IUI, IVF and ICSI, egg freezing, male infertility, and second opinions after failed IVF cycles or repeated miscarriages.",
+      "gynae": "Treatment for fibroids, endometriosis, adenomyosis and PCOS (now called PMOS), including keyhole surgery, deep endometriosis surgery and uterus-preserving treatment for adenomyosis.",
+      "scans": "Transvaginal, 3D and 4D ultrasound, including fibroid, endometriosis and adenomyosis mapping, to diagnose and plan treatment precisely.",
+      "contraception": "Confidential advice on every method: condoms, pills, injections, Copper T, Mirena and permanent methods.",
+      "womens-health": "Teenage gynaecology, menopause care, Pap smears and colposcopy, HPV vaccination, safe and confidential MTP, and regular health check-ups."
     },
-    "cta": "Not sure which consultation you need? Book a general phone consultation and we will work it out together."
+    "cta": "Not sure which consultation you need? Book a general phone consultation and we will work it out together.",
+    "reviewed": true
   },
   "online": {
     "title": "Online Gynaecologist Consultation | Dr. Sanchari Pal",

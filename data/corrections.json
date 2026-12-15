@@ -214,6 +214,62 @@
   },
   "shared.byline": {
     "from": "Medically reviewed by Dr. Sanchari Pal, MS (OBGY, KEM Mumbai), DNB · Last updated: [month year]",
-    "to": "Medically reviewed by Dr. Sanchari Pal, MS (OBGY, KEM Mumbai), DNB"
+    "to": "Written and medically reviewed by Dr. Sanchari Pal, MS (OBGY, KEM Mumbai), DNB, with fellowships in minimal access surgery and ART"
+  },
+  "shared.how_it_works": {
+    "from": "1. Book a slot on Topmate and pay securely online.\n2. Share your reports, scans and a list of your medicines before the call, if you have them.\n3. I call you at the booked time. We go through your history and questions.\n4. You get a clear plan: tests to do, treatment to start, and whether you need to be seen in person.",
+    "to": "1. Book a slot on Topmate and pay securely online.\n2. Keep your reports, scans and a list of your medicines ready for the call.\n3. I call you at the booked time. We go through your history and your questions.\n4. You get a clear plan: tests to do, treatment to start, and whether you need to be seen in person."
+  },
+  "shared.languages": {
+    "from": "[Please confirm] I consult in English and Hindi.",
+    "to": ""
+  },
+  "shared.in_person_note": {
+    "from": "Examinations, ultrasound scans, IUD insertion, procedures, surgery, IVF steps and delivery are done in person, at my clinic or hospital in Mumbai, or locally if you prefer.",
+    "to": "Examinations, ultrasound scans, IUD insertion, procedures, surgery, egg retrieval, embryo transfer and delivery are done in person, at my clinic or hospital in Mumbai. Many tests and monitoring scans can be done near you."
+  },
+  "shared.emergency": {
+    "from": "A phone consultation is not for emergencies. If you have heavy bleeding, severe pain, fainting, fits, high fever, or reduced baby movements in pregnancy, go to the nearest hospital straight away.",
+    "to": "A phone consultation is not for emergencies. If you have heavy bleeding, severe pain, fainting, fits, high fever, leaking fluid, or reduced baby movements in pregnancy, go to the nearest hospital straight away or call 108."
+  },
+  "shared.online_badge_yes": {
+    "from": "Available as a phone consultation",
+    "to": "Phone consultation available"
+  },
+  "shared.online_badge_partly": {
+    "from": "Start with a phone consultation; some steps need a clinic visit",
+    "to": "Phone consult + clinic visit"
+  },
+  "shared.online_badge_clinic": {
+    "from": "In-person at my Mumbai clinic",
+    "to": "In person at my Mumbai clinic"
+  },
+  "hub-treatments.cat_pregnancy": {
+    "from": "Care through pregnancy and birth, including high-risk pregnancies, normal and assisted deliveries, C-sections and breastfeeding support.",
+    "to": "Care through pregnancy and birth: high-risk pregnancies, high blood pressure and diabetes in pregnancy, normal and assisted deliveries, C-sections and breastfeeding support."
+  },
+  "hub-treatments.cat_fertility": {
+    "from": "Step-by-step fertility care for couples, from first tests to IUI, IVF and ICSI, egg freezing and second opinions after failed cycles or miscarriages.",
+    "to": "Step-by-step fertility care for couples, from first tests to IUI, IVF and ICSI, egg freezing, male infertility, and second opinions after failed IVF cycles or repeated miscarriages."
+  },
+  "hub-treatments.cat_gynae": {
+    "from": "Treatment for fibroids, endometriosis, adenomyosis and PCOS, with keyhole (laparoscopic and hysteroscopic) surgery when it is needed.",
+    "to": "Treatment for fibroids, endometriosis, adenomyosis and PCOS (now called PMOS), including keyhole surgery, deep endometriosis surgery and uterus-preserving treatment for adenomyosis."
+  },
+  "hub-treatments.cat_scans": {
+    "from": "Transvaginal and 3D ultrasound to diagnose and plan treatment precisely.",
+    "to": "Transvaginal, 3D and 4D ultrasound, including fibroid, endometriosis and adenomyosis mapping, to diagnose and plan treatment precisely."
+  },
+  "hub-treatments.cat_contraception": {
+    "from": "Confidential advice on contraception, IUDs and permanent methods.",
+    "to": "Confidential advice on every method: condoms, pills, injections, Copper T, Mirena and permanent methods."
+  },
+  "hub-treatments.cat_womens": {
+    "from": "Adolescent health, menopause, cervical cancer prevention, safe MTP and regular health check-ups.",
+    "to": "Teenage gynaecology, menopause care, Pap smears and colposcopy, HPV vaccination, safe and confidential MTP, and regular health check-ups."
+  },
+  "hub-treatments.intro": {
+    "from": "I care for women at every stage of life, from the first period to menopause. Below are the treatments and consultations I offer. Many can start with a phone consultation from anywhere in India; others need a visit to my clinic in Mumbai.",
+    "to": "I care for women at every stage of life, from the first period to menopause. Below are the treatments and consultations I offer. Many can start with a phone consultation from anywhere in India; procedures, scans and deliveries happen at my clinic or hospital in Mumbai."
   }
 }

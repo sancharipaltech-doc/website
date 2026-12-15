@@ -308,7 +308,7 @@ export function cityPage(ctx, c) {
     <article class="article">
       <h2>${esc(shared.how_it_works_h)}</h2>
       ${steps(shared.how_it_works)}
-      <p class="muted">${esc(shared.languages)}</p>
+      ${shared.languages ? `<p class="muted">${esc(shared.languages)}</p>` : ""}
       <h2>${esc(c.in_person_h)}</h2>
       ${paras(c.in_person)}
       <p class="note">${esc(shared.telemedicine_note)}</p>
