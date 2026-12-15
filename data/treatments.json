@@ -1174,55 +1174,55 @@
     "category": "fertility",
     "schemaType": "MedicalTherapy",
     "online": "Yes",
-    "onlineNote": "[Dummy] Note on what can be done by phone for genetic counselling in pregnancy.",
-    "title": "Genetic counselling in pregnancy | Dr. Sanchari Pal",
-    "meta": "[Dummy] Meta description for Genetic counselling in pregnancy. This placeholder will be replaced with the reviewed text from the Google Sheet. It.",
+    "onlineNote": "Well suited to phone consultations. Tests are done locally or at the clinic.",
+    "title": "Genetic Counselling in Pregnancy | Dr. Sanchari Pal",
+    "meta": "Understand screening, NIPT, carrier tests and abnormal results before or during pregnancy. Clear guidance by phone from Dr. Sanchari Pal.",
     "h1": "Genetic counselling in pregnancy",
-    "intro": "[Dummy] Intro for Genetic counselling in pregnancy. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so the layout.",
-    "what_h": "[Dummy] What is genetic counselling in pregnancy?",
-    "what": "[Dummy] What it is. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so the layout, spacing and line length can be checked with a realistic amount of text. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so the layout, spacing and line length can be checked with a realistic amount of text. This placeholder will be replaced with the reviewed.",
-    "signs_h": "[Dummy] Who this is for",
+    "intro": "Genetic test results can be confusing and worrying. Genetic counselling helps you understand your risk, your options and what each test can and cannot tell you.",
+    "what_h": "What genetic counselling covers",
+    "what": "Genetic counselling can happen before pregnancy, for couples with a family history or a previous affected child, or during pregnancy, to explain screening and diagnostic tests. In India, carrier screening for thalassaemia is important. During pregnancy, screening tests such as the double marker, NT scan and NIPT estimate the chance of conditions like Down syndrome, while tests such as CVS or amniocentesis can confirm a diagnosis. Where needed, I work with clinical geneticists for specialised testing.",
+    "signs_h": "Genetic counselling may help if",
     "signs": [
-      "[Dummy] Bullet point 1. This placeholder will be replaced with the reviewed.",
-      "[Dummy] Bullet point 2. This placeholder will be replaced with the reviewed.",
-      "[Dummy] Bullet point 3. This placeholder will be replaced with the reviewed.",
-      "[Dummy] Bullet point 4. This placeholder will be replaced with the reviewed.",
-      "[Dummy] Bullet point 5. This placeholder will be replaced with the reviewed.",
-      "[Dummy] Bullet point 6. This placeholder will be replaced with the reviewed."
+      "You or your partner have a family history of a genetic condition",
+      "You had a previous pregnancy with a genetic or structural problem",
+      "A screening test or scan has shown a high-risk result",
+      "You are both carriers of thalassaemia or another condition",
+      "You are related to your partner by blood",
+      "You have had recurrent miscarriages"
     ],
-    "approach_h": "[Dummy] My approach",
-    "approach": "[Dummy] Approach. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so the layout, spacing.",
+    "approach_h": "My approach",
+    "approach": "I explain your results in plain language, the options available, and what each option means for you, without pressure in any direction.",
     "approach_points": [
-      "[Dummy] Treatment option 1. This placeholder will be replaced with the reviewed.",
-      "[Dummy] Treatment option 2. This placeholder will be replaced with the reviewed.",
-      "[Dummy] Treatment option 3. This placeholder will be replaced with the reviewed.",
-      "[Dummy] Treatment option 4. This placeholder will be replaced with the reviewed.",
-      "[Dummy] Treatment option 5. This placeholder will be replaced with the reviewed."
+      "Carrier screening, including thalassaemia",
+      "Explanation of the double marker, NT scan, quadruple test and NIPT",
+      "Counselling after a high-risk screening result",
+      "Information on CVS and amniocentesis",
+      "Referral to a clinical geneticist when specialised testing is needed"
     ],
     "expect_h": "What to expect",
     "expect": [
-      "[Dummy] Step 1. This placeholder will be replaced with the reviewed text.",
-      "[Dummy] Step 2. This placeholder will be replaced with the reviewed text.",
-      "[Dummy] Step 3. This placeholder will be replaced with the reviewed text."
+      "Before the call: share your reports and family history.",
+      "Consultation: your risk, the tests available and their limits.",
+      "Next steps: tests to do and follow-up."
     ],
     "online_h": "Phone consultation or clinic visit?",
-    "online_text": "[Dummy] Phone or clinic. This placeholder will be replaced with the reviewed text from the Google Sheet. It is.",
+    "online_text": "Genetic counselling works well by phone. Tests are done at your local lab or hospital, or at my clinic.",
     "faqs": [
       {
-        "q": "[Dummy] Frequently asked question 1 about genetic counselling in pregnancy?",
-        "a": "[Dummy] Answer 1. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so the layout, spacing."
+        "q": "Is NIPT better than the double marker test?",
+        "a": "NIPT is more accurate for some conditions, but it is still a screening test. A high-risk result needs confirmation with a diagnostic test."
       },
       {
-        "q": "[Dummy] Frequently asked question 2 about genetic counselling in pregnancy?",
-        "a": "[Dummy] Answer 2. This placeholder will be replaced with the reviewed text from the Google Sheet. It is."
+        "q": "Does a high-risk screening result mean my baby has a problem?",
+        "a": "No. It means the chance is higher, and a diagnostic test is offered to give a clear answer."
       },
       {
-        "q": "[Dummy] Frequently asked question 3 about genetic counselling in pregnancy?",
-        "a": "[Dummy] Answer 3. This placeholder will be replaced with the reviewed text from the Google."
+        "q": "Is amniocentesis safe?",
+        "a": "The risk of miscarriage is small. I explain the risks and benefits before you decide."
       },
       {
-        "q": "[Dummy] Frequently asked question 4 about genetic counselling in pregnancy?",
-        "a": "[Dummy] Answer 4. This placeholder will be replaced with the reviewed text from the Google Sheet. It."
+        "q": "Can you tell me the sex of the baby?",
+        "a": "No. Sex determination is illegal in India under the PCPNDT Act, and is not done or disclosed."
       }
     ],
     "related": [
@@ -1230,7 +1230,12 @@
       "preconception-counselling",
       "recurrent-miscarriage"
     ],
-    "keywords": []
+    "keywords": [
+      "genetic counselling pregnancy",
+      "NIPT consultation",
+      "thalassemia carrier screening"
+    ],
+    "reviewed": true
   },
   {
     "slug": "laparoscopic-surgery",
@@ -1238,70 +1243,82 @@
     "category": "gynae",
     "schemaType": "MedicalProcedure",
     "online": "Partly",
-    "onlineNote": "[Dummy] Note on what can be done by phone for laparoscopic and hysteroscopic surgery.",
-    "title": "Laparoscopic and hysteroscopic surgery | Dr. Sanchari Pal",
-    "meta": "[Dummy] Meta description for Laparoscopic and hysteroscopic surgery. This placeholder will be replaced with the reviewed text from the Google Sheet. I",
+    "onlineNote": "Surgical opinions and report review by phone. Surgery and post-operative checks in Mumbai.",
+    "title": "Laparoscopic Gynae Surgery in Mumbai | Dr. Sanchari Pal",
+    "meta": "Keyhole (laparoscopic and hysteroscopic) surgery for fibroids, cysts, endometriosis, polyps and septum, with smaller cuts and faster recovery. Mumbai.",
     "h1": "Laparoscopic and hysteroscopic surgery",
-    "intro": "[Dummy] Intro for Laparoscopic and hysteroscopic surgery. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so the layout, spacing and line length can be checked with a realistic.",
-    "what_h": "[Dummy] What is laparoscopic and hysteroscopic surgery?",
-    "what": "[Dummy] What it is. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so the layout, spacing and line length can be checked with a realistic amount of text. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so the layout, spacing and line length can be checked with a realistic amount of text. This placeholder will be replaced with the reviewed text from the Google Sheet.",
-    "signs_h": "[Dummy] Who this is for",
+    "intro": "Many gynaecological operations can now be done through small keyhole cuts, or through the vagina with no cuts at all. That usually means less pain, a shorter hospital stay and a quicker return to normal life.",
+    "what_h": "What is minimal access surgery?",
+    "what": "In laparoscopy, a thin camera and fine instruments are passed through small cuts in the abdomen, usually 5 to 10 mm. It is used to remove fibroids and ovarian cysts, treat endometriosis, manage ectopic pregnancy, check and open the fallopian tubes, and perform hysterectomy. In hysteroscopy, a thin camera is passed through the cervix to look inside the uterus and remove polyps, fibroids, a septum or adhesions, with no cuts on the abdomen. I hold a fellowship in minimal access surgery.",
+    "signs_h": "Keyhole surgery is used for",
     "signs": [
-      "[Dummy] Bullet point 1. This placeholder will be replaced with the reviewed.",
-      "[Dummy] Bullet point 2. This placeholder will be replaced with the reviewed.",
-      "[Dummy] Bullet point 3. This placeholder will be replaced with the reviewed.",
-      "[Dummy] Bullet point 4. This placeholder will be replaced with the reviewed.",
-      "[Dummy] Bullet point 5. This placeholder will be replaced with the reviewed.",
-      "[Dummy] Bullet point 6. This placeholder will be replaced with the reviewed."
+      "Fibroids (myomectomy) and ovarian cysts",
+      "Endometriosis and adhesions",
+      "Ectopic pregnancy",
+      "Adenomyosis surgery",
+      "Blocked tubes and fertility-enhancing surgery",
+      "Polyps, septum and adhesions inside the uterus",
+      "Hysterectomy, when it is needed"
     ],
-    "approach_h": "[Dummy] My approach",
-    "approach": "[Dummy] Approach. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so the layout, spacing and line length can be checked with a realistic amount.",
+    "approach_h": "My approach",
+    "approach": "I recommend surgery only when it will help, and I choose the least invasive safe option. Before any operation, I explain what will be done, the risks, and what recovery looks like.",
     "approach_points": [
-      "[Dummy] Treatment option 1. This placeholder will be replaced with the reviewed.",
-      "[Dummy] Treatment option 2. This placeholder will be replaced with the reviewed.",
-      "[Dummy] Treatment option 3. This placeholder will be replaced with the reviewed.",
-      "[Dummy] Treatment option 4. This placeholder will be replaced with the reviewed.",
-      "[Dummy] Treatment option 5. This placeholder will be replaced with the reviewed."
+      "Careful pre-operative assessment, including detailed scans",
+      "Fertility-preserving techniques where pregnancy is still planned",
+      "Day-care or short-stay surgery where possible",
+      "Clear pain relief and recovery instructions",
+      "Follow-up with results and next steps"
     ],
     "expect_h": "What to expect",
     "expect": [
-      "[Dummy] Step 1. This placeholder will be replaced with the reviewed text.",
-      "[Dummy] Step 2. This placeholder will be replaced with the reviewed text.",
-      "[Dummy] Step 3. This placeholder will be replaced with the reviewed text.",
-      "[Dummy] Step 4. This placeholder will be replaced with the reviewed text.",
-      "[Dummy] Step 5. This placeholder will be replaced with the reviewed text."
+      "Consultation and scans to plan the surgery.",
+      "Pre-operative tests and anaesthesia check.",
+      "Surgery under general anaesthesia (laparoscopy) or short anaesthesia (hysteroscopy).",
+      "Discharge usually the same day or the next day.",
+      "Most women return to desk work within one to two weeks."
     ],
     "online_h": "Phone consultation or clinic visit?",
-    "online_text": "[Dummy] Phone or clinic. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so the layout, spacing and line length can be checked with a realistic.",
+    "online_text": "If you have been advised surgery, a phone consultation is a good way to get a second opinion and understand your options. Surgery, examinations and stitch checks are done in person in Mumbai.",
     "faqs": [
       {
-        "q": "[Dummy] Frequently asked question 1 about laparoscopic and hysteroscopic surgery?",
-        "a": "[Dummy] Answer 1. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so the layout, spacing and line length."
+        "q": "How long does recovery take after laparoscopy?",
+        "a": "After laparoscopy, most women go home within a day and return to light work in one to two weeks. After hysteroscopy, most women go home within a few hours of the procedure; rarely, recovery takes more than a day."
       },
       {
-        "q": "[Dummy] Frequently asked question 2 about laparoscopic and hysteroscopic surgery?",
-        "a": "[Dummy] Answer 2. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so."
+        "q": "Will there be scars?",
+        "a": "Only small cuts, usually 3 or 4 of 5 to 10 mm, which fade over time. Hysteroscopy leaves no scars."
       },
       {
-        "q": "[Dummy] Frequently asked question 3 about laparoscopic and hysteroscopic surgery?",
-        "a": "[Dummy] Answer 3. This placeholder will be replaced with the reviewed text from the Google Sheet. It is."
+        "q": "Can fibroids be removed without removing the uterus?",
+        "a": "Yes. Myomectomy removes the fibroids and keeps the uterus, which is important if you want to get pregnant."
       },
       {
-        "q": "[Dummy] Frequently asked question 4 about laparoscopic and hysteroscopic surgery?",
-        "a": "[Dummy] Answer 4. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here."
+        "q": "Is laparoscopic surgery safe?",
+        "a": "It is a well-established, safe approach. Like any surgery it has some risks, which I explain before you decide."
       },
       {
-        "q": "[Dummy] Frequently asked question 5 about laparoscopic and hysteroscopic surgery?",
-        "a": "[Dummy] Answer 5. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so."
+        "q": "When can I try to conceive after surgery?",
+        "a": "It depends on the operation. After hysteroscopy, often in the next cycle. After a myomectomy, usually after 3 to 4 months."
       }
     ],
     "related": [
       "fibroid-treatment",
       "endometriosis-treatment",
+      "adenomyosis-treatment",
       "hysterectomy",
       "3d-pelvic-scan-fibroid-mapping"
     ],
-    "keywords": []
+    "keywords": [
+      "laparoscopic gynaecologist Mumbai",
+      "laparoscopic surgeon Mumbai",
+      "robotic surgeon Mumbai",
+      "minimal access surgeon Mumbai",
+      "gynaec endoscopy Mumbai",
+      "hysteroscopy Mumbai",
+      "keyhole surgery for fibroids cysts",
+      "hysteroscopy Mumbai"
+    ],
+    "reviewed": true
   },
   {
     "slug": "hysterectomy",
@@ -1309,56 +1326,56 @@
     "category": "gynae",
     "schemaType": "MedicalProcedure",
     "online": "Partly",
-    "onlineNote": "[Dummy] Note on what can be done by phone for hysterectomy.",
-    "title": "Hysterectomy | Dr. Sanchari Pal",
-    "meta": "[Dummy] Meta description for Hysterectomy. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so.",
+    "onlineNote": "Second opinions and counselling by phone. Surgery in person.",
+    "title": "Laparoscopic Hysterectomy in Mumbai | Dr. Sanchari Pal",
+    "meta": "Considering a hysterectomy? Understand the reasons, alternatives, laparoscopic options and recovery. Second opinions by phone with Dr. Sanchari Pal.",
     "h1": "Hysterectomy",
-    "intro": "[Dummy] Intro for Hysterectomy. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so the layout, spacing and line length can.",
-    "what_h": "[Dummy] What is hysterectomy?",
-    "what": "[Dummy] What it is. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so the layout, spacing and line length can be checked with a realistic amount of text. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so the layout, spacing and line length can be checked with a realistic amount of text.",
-    "signs_h": "[Dummy] Who this is for",
+    "intro": "A hysterectomy is a big decision. I make sure you understand why it is recommended, what the alternatives are, and how to recover well if you go ahead.",
+    "what_h": "What is a hysterectomy?",
+    "what": "A hysterectomy is the removal of the uterus. It may be total (uterus and cervix) or subtotal, and the ovaries and tubes may or may not be removed, depending on your age and condition. In younger women I usually try to keep the ovaries, because they continue to make hormones. Most hysterectomies can be done laparoscopically or through the vagina, which means a faster recovery than open surgery.",
+    "signs_h": "Hysterectomy may be considered for",
     "signs": [
-      "[Dummy] Bullet point 1. This placeholder will be replaced with the reviewed.",
-      "[Dummy] Bullet point 2. This placeholder will be replaced with the reviewed.",
-      "[Dummy] Bullet point 3. This placeholder will be replaced with the reviewed.",
-      "[Dummy] Bullet point 4. This placeholder will be replaced with the reviewed.",
-      "[Dummy] Bullet point 5. This placeholder will be replaced with the reviewed."
+      "Heavy bleeding that has not responded to other treatment",
+      "Large or multiple fibroids",
+      "Adenomyosis or endometriosis with ongoing pain",
+      "Uterine prolapse",
+      "Pre-cancerous or cancerous conditions"
     ],
-    "approach_h": "[Dummy] My approach",
-    "approach": "[Dummy] Approach. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so the layout, spacing and line length can be checked with a realistic amount.",
+    "approach_h": "My approach",
+    "approach": "For non-cancerous conditions, I first discuss alternatives such as medicines, the hormonal IUD (Mirena), or removing only the fibroids. If hysterectomy is the right choice, I plan the least invasive safe route.",
     "approach_points": [
-      "[Dummy] Treatment option 1. This placeholder will be replaced with the reviewed.",
-      "[Dummy] Treatment option 2. This placeholder will be replaced with the reviewed.",
-      "[Dummy] Treatment option 3. This placeholder will be replaced with the reviewed.",
-      "[Dummy] Treatment option 4. This placeholder will be replaced with the reviewed.",
-      "[Dummy] Treatment option 5. This placeholder will be replaced with the reviewed."
+      "Honest discussion of alternatives",
+      "Laparoscopic or vaginal hysterectomy where possible",
+      "Keeping the ovaries when appropriate",
+      "Early mobility and a short hospital stay",
+      "Advice on menopause symptoms if the ovaries are removed"
     ],
     "expect_h": "What to expect",
     "expect": [
-      "[Dummy] Step 1. This placeholder will be replaced with the reviewed text.",
-      "[Dummy] Step 2. This placeholder will be replaced with the reviewed text.",
-      "[Dummy] Step 3. This placeholder will be replaced with the reviewed text.",
-      "[Dummy] Step 4. This placeholder will be replaced with the reviewed text.",
-      "[Dummy] Step 5. This placeholder will be replaced with the reviewed text."
+      "Consultation, scans and, where needed, a Pap smear or biopsy.",
+      "Pre-operative tests.",
+      "Surgery, usually 1 to 3 hours.",
+      "Hospital stay of 1 to 3 days for laparoscopic surgery.",
+      "Return to light activity in 2 weeks and full activity in about 6 weeks."
     ],
     "online_h": "Phone consultation or clinic visit?",
-    "online_text": "[Dummy] Phone or clinic. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so the layout, spacing and line length can be checked.",
+    "online_text": "If you have been advised a hysterectomy, a phone consultation helps you understand whether it is necessary and what the alternatives are. The surgery and follow-up are done in person.",
     "faqs": [
       {
-        "q": "[Dummy] Frequently asked question 1 about hysterectomy?",
-        "a": "[Dummy] Answer 1. This placeholder will be replaced with the reviewed text from the Google Sheet. It is."
+        "q": "Will I go into menopause after a hysterectomy?",
+        "a": "Only if both ovaries are removed. If the ovaries are kept, they keep making hormones, though periods stop."
       },
       {
-        "q": "[Dummy] Frequently asked question 2 about hysterectomy?",
-        "a": "[Dummy] Answer 2. This placeholder will be replaced with the reviewed text from the Google Sheet. It."
+        "q": "Is there an alternative to hysterectomy for heavy periods?",
+        "a": "Often yes: medicines, the Mirena IUD, or removing fibroids or polyps. We try these first where suitable."
       },
       {
-        "q": "[Dummy] Frequently asked question 3 about hysterectomy?",
-        "a": "[Dummy] Answer 3. This placeholder will be replaced with the reviewed text from the."
+        "q": "How soon can I return to work?",
+        "a": "After laparoscopic hysterectomy, most women return to desk work in 2 to 3 weeks."
       },
       {
-        "q": "[Dummy] Frequently asked question 4 about hysterectomy?",
-        "a": "[Dummy] Answer 4. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so the layout, spacing."
+        "q": "Will it affect my sex life?",
+        "a": "For most women, sex is not negatively affected once healing is complete, and some find it improves when pain or bleeding is gone."
       }
     ],
     "related": [
@@ -1367,7 +1384,12 @@
       "laparoscopic-surgery",
       "menopause-care"
     ],
-    "keywords": []
+    "keywords": [
+      "hysterectomy Mumbai",
+      "laparoscopic hysterectomy",
+      "uterus removal surgery second opinion"
+    ],
+    "reviewed": true
   },
   {
     "slug": "fibroid-treatment",
@@ -1375,60 +1397,60 @@
     "category": "gynae",
     "schemaType": "MedicalProcedure",
     "online": "Partly",
-    "onlineNote": "[Dummy] Note on what can be done by phone for fibroid treatment.",
-    "title": "Fibroid treatment | Dr. Sanchari Pal",
-    "meta": "[Dummy] Meta description for Fibroid treatment. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here.",
+    "onlineNote": "Scan review and treatment planning by phone. Surgery and some scans in person.",
+    "title": "Fibroid Treatment & Myomectomy in Mumbai | Dr. Sanchari Pal",
+    "meta": "Fibroid care from medicines to keyhole myomectomy, with 3D fibroid mapping and fertility-preserving options. Phone consults across India.",
     "h1": "Fibroid treatment",
-    "intro": "[Dummy] Intro for Fibroid treatment. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so the layout, spacing and line length can.",
-    "what_h": "[Dummy] What is fibroid treatment?",
-    "what": "[Dummy] What it is. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so the layout, spacing and line length can be checked with a realistic amount of text. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so the layout, spacing and line length can.",
-    "signs_h": "[Dummy] Who this is for",
+    "intro": "Fibroids are very common and are not cancer. Many need no treatment at all. When they do cause problems, there are good options, including ones that keep your uterus.",
+    "what_h": "What are fibroids?",
+    "what": "Fibroids are non-cancerous growths of muscle in the uterus. They vary from a few millimetres to several centimetres, and their position matters as much as their size. Fibroids inside the cavity often cause heavy bleeding and can affect fertility, while large fibroids on the outside can press on the bladder or bowel. 3D fibroid mapping helps plan the right treatment.",
+    "signs_h": "Common symptoms",
     "signs": [
-      "[Dummy] Bullet point 1. This placeholder will be replaced with the reviewed.",
-      "[Dummy] Bullet point 2. This placeholder will be replaced with the reviewed.",
-      "[Dummy] Bullet point 3. This placeholder will be replaced with the reviewed.",
-      "[Dummy] Bullet point 4. This placeholder will be replaced with the reviewed.",
-      "[Dummy] Bullet point 5. This placeholder will be replaced with the reviewed."
+      "Heavy or prolonged periods, sometimes leading to anaemia",
+      "Pelvic pain or pressure",
+      "Frequent urination or constipation",
+      "A swelling in the lower abdomen",
+      "Difficulty conceiving or repeated miscarriage"
     ],
-    "approach_h": "[Dummy] My approach",
-    "approach": "[Dummy] Approach. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so the layout.",
+    "approach_h": "Treatment options",
+    "approach": "Treatment depends on your symptoms, the size and position of the fibroids, your age and whether you plan to get pregnant.",
     "approach_points": [
-      "[Dummy] Treatment option 1. This placeholder will be replaced with the reviewed.",
-      "[Dummy] Treatment option 2. This placeholder will be replaced with the reviewed.",
-      "[Dummy] Treatment option 3. This placeholder will be replaced with the reviewed.",
-      "[Dummy] Treatment option 4. This placeholder will be replaced with the reviewed.",
-      "[Dummy] Treatment option 5. This placeholder will be replaced with the reviewed.",
-      "[Dummy] Treatment option 6. This placeholder will be replaced with the reviewed."
+      "Watchful waiting for small fibroids without symptoms",
+      "Medicines to reduce bleeding and pain",
+      "The Mirena IUD for heavy bleeding in suitable cases",
+      "Hysteroscopic removal of fibroids inside the cavity",
+      "Laparoscopic myomectomy to remove fibroids and keep the uterus",
+      "Hysterectomy when other options are not suitable and family is complete"
     ],
     "expect_h": "What to expect",
     "expect": [
-      "[Dummy] Step 1. This placeholder will be replaced with the reviewed text.",
-      "[Dummy] Step 2. This placeholder will be replaced with the reviewed text.",
-      "[Dummy] Step 3. This placeholder will be replaced with the reviewed text.",
-      "[Dummy] Step 4. This placeholder will be replaced with the reviewed text."
+      "Review of your symptoms and scans.",
+      "3D fibroid mapping if surgery is being considered.",
+      "A plan, with the pros and cons of each option.",
+      "Treatment and follow-up."
     ],
     "online_h": "Phone consultation or clinic visit?",
-    "online_text": "[Dummy] Phone or clinic. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so the layout, spacing and line length can be checked.",
+    "online_text": "You can share your ultrasound or MRI report for a phone consultation and get advice on whether treatment is needed. Scans for mapping and any surgery are done in person.",
     "faqs": [
       {
-        "q": "[Dummy] Frequently asked question 1 about fibroid treatment?",
-        "a": "[Dummy] Answer 1. This placeholder will be replaced with the reviewed text."
+        "q": "Can fibroids turn into cancer?",
+        "a": "This is extremely rare. Fibroids are almost always benign."
       },
       {
-        "q": "[Dummy] Frequently asked question 2 about fibroid treatment?",
-        "a": "[Dummy] Answer 2. This placeholder will be replaced with the reviewed text from the Google Sheet."
+        "q": "Can fibroids go away without surgery?",
+        "a": "They often shrink after menopause. Medicines can control symptoms but do not usually make fibroids disappear."
       },
       {
-        "q": "[Dummy] Frequently asked question 3 about fibroid treatment?",
-        "a": "[Dummy] Answer 3. This placeholder will be replaced with the reviewed text from the Google Sheet. It."
+        "q": "Can I get pregnant with fibroids?",
+        "a": "Many women do. Fibroids inside the cavity are more likely to affect fertility and may need removal."
       },
       {
-        "q": "[Dummy] Frequently asked question 4 about fibroid treatment?",
-        "a": "[Dummy] Answer 4. This placeholder will be replaced with the reviewed text."
+        "q": "Will fibroids come back after myomectomy?",
+        "a": "New fibroids can grow over time, but most women get lasting relief."
       },
       {
-        "q": "[Dummy] Frequently asked question 5 about fibroid treatment?",
-        "a": "[Dummy] Answer 5. This placeholder will be replaced with the reviewed text from."
+        "q": "Do I need surgery if my fibroid is 5 cm?",
+        "a": "Not necessarily. The decision depends on symptoms and position more than size alone."
       }
     ],
     "related": [
@@ -1437,7 +1459,12 @@
       "hysterectomy",
       "mirena-insertion"
     ],
-    "keywords": []
+    "keywords": [
+      "fibroid treatment Mumbai",
+      "fibroids in uterus treatment without surgery",
+      "myomectomy"
+    ],
+    "reviewed": true
   },
   {
     "slug": "endometriosis-treatment",
@@ -1445,56 +1472,56 @@
     "category": "gynae",
     "schemaType": "MedicalProcedure",
     "online": "Partly",
-    "onlineNote": "[Dummy] Note on what can be done by phone for endometriosis treatment.",
-    "title": "Endometriosis treatment | Dr. Sanchari Pal",
-    "meta": "[Dummy] Meta description for Endometriosis treatment. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here.",
+    "onlineNote": "Symptom review, medicine plans and second opinions by phone. Examination, scans and surgery in person.",
+    "title": "Endometriosis Treatment in Mumbai | Dr. Sanchari Pal",
+    "meta": "Help for endometriosis pain and fertility problems: diagnosis, hormonal treatment and laparoscopic excision. Phone consultations across India.",
     "h1": "Endometriosis treatment",
-    "intro": "[Dummy] Intro for Endometriosis treatment. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so the layout, spacing and line length can.",
-    "what_h": "[Dummy] What is endometriosis treatment?",
-    "what": "[Dummy] What it is. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so the layout, spacing and line length can be checked with a realistic amount of text. This placeholder will be replaced with the reviewed text from the Google Sheet. It is.",
-    "signs_h": "[Dummy] Who this is for",
+    "intro": "Painful periods that stop you from working, studying or living normally are not something you have to put up with. Endometriosis is common, often missed for years, and treatable.",
+    "what_h": "What is endometriosis?",
+    "what": "Endometriosis is a condition in which tissue similar to the lining of the womb grows outside it, on the ovaries, tubes, pelvic lining or bowel. It causes inflammation, scarring and pain, and can affect fertility. Ovarian cysts filled with old blood, called endometriomas or chocolate cysts, are one form of it. Often, endometriosis spreads beyond the ovaries to the pelvic ligaments, the bowel, and even the bladder and ureters. This is called deep endometriosis; the most advanced form is stage 4 endometriosis.",
+    "signs_h": "Common symptoms",
     "signs": [
-      "[Dummy] Bullet point 1. This placeholder will be replaced with the reviewed.",
-      "[Dummy] Bullet point 2. This placeholder will be replaced with the reviewed.",
-      "[Dummy] Bullet point 3. This placeholder will be replaced with the reviewed.",
-      "[Dummy] Bullet point 4. This placeholder will be replaced with the reviewed.",
-      "[Dummy] Bullet point 5. This placeholder will be replaced with the reviewed.",
-      "[Dummy] Bullet point 6. This placeholder will be replaced with the reviewed."
+      "Severe period pain that gets worse over time",
+      "Pain during or after sex",
+      "Pelvic pain outside periods",
+      "Pain with bowel movements or pain while passing urine during periods",
+      "Difficulty getting pregnant",
+      "Fatigue"
     ],
-    "approach_h": "[Dummy] My approach",
-    "approach": "[Dummy] Approach. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so the layout, spacing and line length.",
+    "approach_h": "My approach",
+    "approach": "I take your pain seriously and aim for a diagnosis without unnecessary delay. Treatment depends on your symptoms and whether you want to get pregnant.",
     "approach_points": [
-      "[Dummy] Treatment option 1. This placeholder will be replaced with the reviewed.",
-      "[Dummy] Treatment option 2. This placeholder will be replaced with the reviewed.",
-      "[Dummy] Treatment option 3. This placeholder will be replaced with the reviewed.",
-      "[Dummy] Treatment option 4. This placeholder will be replaced with the reviewed.",
-      "[Dummy] Treatment option 5. This placeholder will be replaced with the reviewed."
+      "Detailed history, examination and ultrasound, including endometriosis mapping with a 3D ultrasound",
+      "Pain relief and hormonal treatment to control symptoms",
+      "Laparoscopic excision of endometriosis and cysts when needed",
+      "Fertility-focused care, including IVF when appropriate",
+      "Long-term follow-up, since endometriosis can come back"
     ],
     "expect_h": "What to expect",
     "expect": [
-      "[Dummy] Step 1. This placeholder will be replaced with the reviewed text.",
-      "[Dummy] Step 2. This placeholder will be replaced with the reviewed text.",
-      "[Dummy] Step 3. This placeholder will be replaced with the reviewed text.",
-      "[Dummy] Step 4. This placeholder will be replaced with the reviewed text."
+      "Consultation and scan.",
+      "A trial of medical treatment for most women.",
+      "Surgery if symptoms persist, cysts are large, or fertility is affected.",
+      "Regular follow-up."
     ],
     "online_h": "Phone consultation or clinic visit?",
-    "online_text": "[Dummy] Phone or clinic. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so the layout, spacing and line.",
+    "online_text": "Phone consultations are useful for reviewing symptoms and reports, adjusting medicines and getting a second opinion on surgery. Examination, scans and surgery are done in person.",
     "faqs": [
       {
-        "q": "[Dummy] Frequently asked question 1 about endometriosis treatment?",
-        "a": "[Dummy] Answer 1. This placeholder will be replaced with the reviewed text from the Google Sheet. It."
+        "q": "Can endometriosis be cured?",
+        "a": "There is no permanent cure, but symptoms can be well controlled with medicines and, when needed, surgery. In deep endometriosis, complete removal of all endometriosis deposits by an experienced endometriosis surgeon often gives long-term relief."
       },
       {
-        "q": "[Dummy] Frequently asked question 2 about endometriosis treatment?",
-        "a": "[Dummy] Answer 2. This placeholder will be replaced with the reviewed text from the."
+        "q": "Can I get pregnant with endometriosis?",
+        "a": "Many women with endometriosis conceive naturally. Others need treatment such as surgery or IVF."
       },
       {
-        "q": "[Dummy] Frequently asked question 3 about endometriosis treatment?",
-        "a": "[Dummy] Answer 3. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here."
+        "q": "Do I need surgery to diagnose endometriosis?",
+        "a": "Not always. A diagnosis can often be made from symptoms, examination and ultrasound, particularly 3D endometriosis mapping, and treatment can start without surgery."
       },
       {
-        "q": "[Dummy] Frequently asked question 4 about endometriosis treatment?",
-        "a": "[Dummy] Answer 4. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here."
+        "q": "Is it normal to have very painful periods?",
+        "a": "Some discomfort is common, but pain that stops you from daily activities is not normal and should be checked."
       }
     ],
     "related": [
@@ -1503,7 +1530,12 @@
       "infertility-treatment",
       "egg-freezing"
     ],
-    "keywords": []
+    "keywords": [
+      "endometriosis specialist Mumbai",
+      "endometriosis treatment",
+      "painful periods treatment"
+    ],
+    "reviewed": true
   },
   {
     "slug": "adenomyosis-treatment",
@@ -1511,54 +1543,56 @@
     "category": "gynae",
     "schemaType": "MedicalProcedure",
     "online": "Partly",
-    "onlineNote": "[Dummy] Note on what can be done by phone for adenomyosis treatment.",
-    "title": "Adenomyosis treatment | Dr. Sanchari Pal",
-    "meta": "[Dummy] Meta description for Adenomyosis treatment. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here.",
+    "onlineNote": "Report review and medicine planning by phone. Scans and procedures in person.",
+    "title": "Adenomyosis Treatment in Mumbai | Dr. Sanchari Pal",
+    "meta": "Treatment for adenomyosis and a bulky uterus: medicines, Mirena and surgery options for heavy, painful periods. Phone consults across India.",
     "h1": "Adenomyosis treatment",
-    "intro": "[Dummy] Intro for Adenomyosis treatment. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so the layout, spacing and line length.",
-    "what_h": "[Dummy] What is adenomyosis treatment?",
-    "what": "[Dummy] What it is. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so the layout, spacing and line length can be checked with a realistic amount of text. This placeholder will be replaced with the reviewed text from the Google Sheet.",
-    "signs_h": "[Dummy] Who this is for",
+    "intro": "If your periods are heavy, painful and getting worse, and you have been told your uterus is bulky, adenomyosis may be the reason. It can be managed well.",
+    "what_h": "What is adenomyosis?",
+    "what": "In adenomyosis, the lining of the womb grows into its muscular wall. The uterus becomes enlarged and tender, causing heavy and painful periods. It is most common in women in their 30s and 40s and often occurs alongside endometriosis or fibroids. It is usually diagnosed on ultrasound or MRI.",
+    "signs_h": "Common symptoms",
     "signs": [
-      "[Dummy] Bullet point 1. This placeholder will be replaced with the reviewed.",
-      "[Dummy] Bullet point 2. This placeholder will be replaced with the reviewed.",
-      "[Dummy] Bullet point 3. This placeholder will be replaced with the reviewed.",
-      "[Dummy] Bullet point 4. This placeholder will be replaced with the reviewed.",
-      "[Dummy] Bullet point 5. This placeholder will be replaced with the reviewed."
+      "Heavy periods, sometimes with clots",
+      "Severe, worsening period pain",
+      "A feeling of heaviness in the pelvis",
+      "Pain during sex",
+      "Anaemia from blood loss"
     ],
-    "approach_h": "[Dummy] My approach",
-    "approach": "[Dummy] Approach. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so the layout, spacing.",
+    "approach_h": "Treatment options",
+    "approach": "I start with the least invasive option that works for you, taking into account whether you want a pregnancy in the future.",
     "approach_points": [
-      "[Dummy] Treatment option 1. This placeholder will be replaced with the reviewed.",
-      "[Dummy] Treatment option 2. This placeholder will be replaced with the reviewed.",
-      "[Dummy] Treatment option 3. This placeholder will be replaced with the reviewed.",
-      "[Dummy] Treatment option 4. This placeholder will be replaced with the reviewed.",
-      "[Dummy] Treatment option 5. This placeholder will be replaced with the reviewed."
+      "Pain relief and medicines to reduce bleeding",
+      "Hormonal tablets that shrink the lining and reduce pain",
+      "The Mirena IUD, which is often very effective",
+      "Fertility planning, since adenomyosis can affect implantation",
+      "Microwave ablation of adenomyosis: a uterus-preserving procedure that uses heat to destroy the affected adenomyosis tissue without damaging the normal uterine muscle. I published the first Indian study on this procedure, and more than 500 patients have benefited from it.",
+      "Adenomyomectomy: surgically removing the diseased adenomyosis tissue while keeping the uterus",
+      "Hysterectomy for severe symptoms when family is complete"
     ],
     "expect_h": "What to expect",
     "expect": [
-      "[Dummy] Step 1. This placeholder will be replaced with the reviewed text.",
-      "[Dummy] Step 2. This placeholder will be replaced with the reviewed text.",
-      "[Dummy] Step 3. This placeholder will be replaced with the reviewed text."
+      "Review of your symptoms, and a scan with adenomyosis mapping or an MRI.",
+      "Blood test for anaemia.",
+      "A treatment plan and follow-up after 3 months."
     ],
     "online_h": "Phone consultation or clinic visit?",
-    "online_text": "[Dummy] Phone or clinic. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so the layout, spacing and line length.",
+    "online_text": "If you already have a scan or MRI report, a phone consultation can confirm the diagnosis and start treatment. Mirena insertion and surgery are done in person.",
     "faqs": [
       {
-        "q": "[Dummy] Frequently asked question 1 about adenomyosis treatment?",
-        "a": "[Dummy] Answer 1. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so the."
+        "q": "Is adenomyosis the same as endometriosis?",
+        "a": "They are related but different. In adenomyosis the tissue grows into the uterine wall; in endometriosis it grows outside the uterus."
       },
       {
-        "q": "[Dummy] Frequently asked question 2 about adenomyosis treatment?",
-        "a": "[Dummy] Answer 2. This placeholder will be replaced with the reviewed text from the Google."
+        "q": "Can I get pregnant with adenomyosis?",
+        "a": "Yes, many women do, though it can lower the chances. Treatment before trying may help."
       },
       {
-        "q": "[Dummy] Frequently asked question 3 about adenomyosis treatment?",
-        "a": "[Dummy] Answer 3. This placeholder will be replaced with the reviewed text."
+        "q": "Does adenomyosis go away?",
+        "a": "Symptoms usually settle after menopause."
       },
       {
-        "q": "[Dummy] Frequently asked question 4 about adenomyosis treatment?",
-        "a": "[Dummy] Answer 4. This placeholder will be replaced with the reviewed text from the Google Sheet."
+        "q": "Do I need a hysterectomy?",
+        "a": "Not usually as a first step. Many women do well with medicines or the Mirena IUD. For women who need surgery, microwave ablation and adenomyomectomy work very well in experienced hands, and both keep the uterus."
       }
     ],
     "related": [
@@ -1567,7 +1601,12 @@
       "mirena-insertion",
       "hysterectomy"
     ],
-    "keywords": []
+    "keywords": [
+      "adenomyosis treatment",
+      "bulky uterus treatment",
+      "heavy painful periods"
+    ],
+    "reviewed": true
   },
   {
     "slug": "pcos-management",
@@ -1575,59 +1614,59 @@
     "category": "gynae",
     "schemaType": "MedicalProcedure",
     "online": "Yes",
-    "onlineNote": "[Dummy] Note on what can be done by phone for pcos management.",
-    "title": "PCOS management | Dr. Sanchari Pal",
-    "meta": "[Dummy] Meta description for PCOS management. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here.",
+    "onlineNote": "Well suited to phone consultations. A baseline scan can be done locally.",
+    "title": "PCOS / PCOD Treatment Online & in Mumbai | Dr. Sanchari Pal",
+    "meta": "Practical PCOS care for irregular periods, weight, acne, hair growth and fertility. Consult Dr. Sanchari Pal by phone from anywhere in India.",
     "h1": "PCOS management",
-    "intro": "[Dummy] Intro for PCOS management. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so the layout, spacing and line.",
-    "what_h": "[Dummy] What is pcos management?",
-    "what": "[Dummy] What it is. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so the layout, spacing and line length can be checked with a realistic amount of text. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so the layout, spacing and line length can be checked with a realistic amount of text. This placeholder will be.",
-    "signs_h": "[Dummy] Who this is for",
+    "intro": "PCOS is one of the most common hormonal conditions in women. It affects periods, skin, weight and fertility, and it is very manageable with the right plan.",
+    "what_h": "What is PCOS?",
+    "what": "Polycystic ovary syndrome (PCOS, also called PCOD, and recently renamed polyendocrine metabolic ovarian syndrome, or PMOS) is diagnosed when a woman has at least two of three features: irregular or absent ovulation, signs of high male hormones such as acne or excess hair, and ovaries with many small follicles on ultrasound. It is often linked to insulin resistance, which raises the long-term risk of diabetes, high cholesterol and heart disease. PCOS looks different in each woman, so treatment should be individualised.",
+    "signs_h": "Common signs",
     "signs": [
-      "[Dummy] Bullet point 1. This placeholder will be replaced with the reviewed.",
-      "[Dummy] Bullet point 2. This placeholder will be replaced with the reviewed.",
-      "[Dummy] Bullet point 3. This placeholder will be replaced with the reviewed.",
-      "[Dummy] Bullet point 4. This placeholder will be replaced with the reviewed.",
-      "[Dummy] Bullet point 5. This placeholder will be replaced with the reviewed.",
-      "[Dummy] Bullet point 6. This placeholder will be replaced with the reviewed."
+      "Irregular, infrequent or absent periods",
+      "Acne, oily skin or excess facial and body hair",
+      "Hair thinning on the scalp",
+      "Weight gain, especially around the waist",
+      "Difficulty getting pregnant",
+      "Dark patches of skin on the neck or underarms"
     ],
-    "approach_h": "[Dummy] My approach",
-    "approach": "[Dummy] Approach. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so the layout, spacing and line length can be.",
+    "approach_h": "How I treat PCOS",
+    "approach": "I focus on what matters most to you right now, whether that is regular periods, skin and hair, weight or pregnancy, while keeping long-term health in mind.",
     "approach_points": [
-      "[Dummy] Treatment option 1. This placeholder will be replaced with the reviewed.",
-      "[Dummy] Treatment option 2. This placeholder will be replaced with the reviewed.",
-      "[Dummy] Treatment option 3. This placeholder will be replaced with the reviewed.",
-      "[Dummy] Treatment option 4. This placeholder will be replaced with the reviewed.",
-      "[Dummy] Treatment option 5. This placeholder will be replaced with the reviewed."
+      "Realistic diet and activity changes that fit Indian lifestyles",
+      "Improving insulin resistance with medicines such as metformin, low glycaemic index food and, where needed, losing about 10% of body weight",
+      "Hormonal treatment to regulate periods and improve acne and hair growth",
+      "Ovulation induction (such as letrozole) when you want to conceive",
+      "Screening for diabetes, cholesterol and thyroid"
     ],
     "expect_h": "What to expect",
     "expect": [
-      "[Dummy] Step 1. This placeholder will be replaced with the reviewed text.",
-      "[Dummy] Step 2. This placeholder will be replaced with the reviewed text.",
-      "[Dummy] Step 3. This placeholder will be replaced with the reviewed text."
+      "Review of your periods, symptoms and any existing reports.",
+      "Tests: hormones, sugar, thyroid and an ultrasound if not done.",
+      "A plan for your main goal, with follow-up every few months."
     ],
     "online_h": "Phone consultation or clinic visit?",
-    "online_text": "[Dummy] Phone or clinic. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so.",
+    "online_text": "PCOS is well suited to phone consultations. Blood tests and an ultrasound can be done locally, and we review them together.",
     "faqs": [
       {
-        "q": "[Dummy] Frequently asked question 1 about pcos management?",
-        "a": "[Dummy] Answer 1. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so the."
+        "q": "Can PCOS be cured?",
+        "a": "It cannot be cured permanently, but symptoms can be well controlled. Many women see big improvements with lifestyle changes and treatment."
       },
       {
-        "q": "[Dummy] Frequently asked question 2 about pcos management?",
-        "a": "[Dummy] Answer 2. This placeholder will be replaced with the reviewed text from the."
+        "q": "Can I get pregnant with PCOS?",
+        "a": "Yes. Most women with PCOS can conceive, often with simple medicines to help ovulation."
       },
       {
-        "q": "[Dummy] Frequently asked question 3 about pcos management?",
-        "a": "[Dummy] Answer 3. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so the layout, spacing and line length can."
+        "q": "Do I have to lose weight?",
+        "a": "If you are overweight, losing even 5 to 10 percent of your weight can restart regular periods. If you are not overweight, treatment focuses on other aspects."
       },
       {
-        "q": "[Dummy] Frequently asked question 4 about pcos management?",
-        "a": "[Dummy] Answer 4. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so the."
+        "q": "Are birth control pills safe for PCOS?",
+        "a": "For most women, yes. They regulate periods and improve acne and hair growth. I check whether they are right for you."
       },
       {
-        "q": "[Dummy] Frequently asked question 5 about pcos management?",
-        "a": "[Dummy] Answer 5. This placeholder will be replaced with the reviewed text from the Google Sheet. It."
+        "q": "Is PCOS the same as PCOD?",
+        "a": "Yes, the two names are used for the same condition in India. In 2026 an international consensus renamed it polyendocrine metabolic ovarian syndrome (PMOS), because it affects hormones and metabolism throughout the body, not just the ovaries. You may see all three names."
       }
     ],
     "related": [
@@ -1635,7 +1674,16 @@
       "adolescent-gynaecology",
       "diabetes-in-pregnancy"
     ],
-    "keywords": []
+    "keywords": [
+      "PCOS doctor online",
+      "PCOS treatment India",
+      "PCOD treatment Mumbai",
+      "Non hormonal treatment of PCOD",
+      "Pregnancy with PCOS",
+      "NAtural pregnancy with PCOS",
+      "IVF success with PCOS"
+    ],
+    "reviewed": true
   },
   {
     "slug": "3d-4d-ultrasound",
@@ -1643,52 +1691,53 @@
     "category": "scans",
     "schemaType": "MedicalTest",
     "online": "Clinic only",
-    "onlineNote": "[Dummy] Note on what can be done by phone for 3d and 4d ultrasound.",
-    "title": "3D and 4D ultrasound | Dr. Sanchari Pal",
-    "meta": "[Dummy] Meta description for 3D and 4D ultrasound. This placeholder will be replaced with the reviewed text from the Google Sheet. It.",
+    "onlineNote": "Scans are done in person. Reports can be reviewed by phone afterwards.",
+    "title": "3D & 4D Ultrasound in Mumbai | Dr. Sanchari Pal",
+    "meta": "3D and 4D ultrasound in pregnancy and gynaecology for detailed views of the baby, uterus and ovaries, with results explained by your doctor. Mumbai clinic.",
     "h1": "3D and 4D ultrasound",
-    "intro": "[Dummy] Intro for 3D and 4D ultrasound. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so the layout, spacing and.",
-    "what_h": "[Dummy] What is 3d and 4d ultrasound?",
-    "what": "[Dummy] What it is. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so the layout, spacing and line length can be checked with a realistic amount of text. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so the layout, spacing and line length can be checked with a realistic amount of text. This placeholder will be replaced with the reviewed text from the.",
-    "signs_h": "[Dummy] Who this is for",
+    "intro": "3D ultrasound builds a three-dimensional picture from many 2D images, and 4D adds movement in real time. In some situations this gives information that a standard scan cannot.",
+    "what_h": "How 3D and 4D scans help",
+    "what": "In pregnancy, 3D and 4D imaging can give a clearer view of certain parts of the baby, such as the face, spine, hands and feet, and can help assess some findings seen on a 2D scan. In gynaecology, 3D ultrasound shows the shape of the uterus and its cavity, which helps diagnose a septum or other uterine anomalies, map fibroids, and look at adenomyosis and ovarian cysts. Standard 2D scans remain the main tool for checking growth and wellbeing.",
+    "signs_h": "A 3D scan may be advised for",
     "signs": [
-      "[Dummy] Bullet point 1. This placeholder will be replaced with the reviewed.",
-      "[Dummy] Bullet point 2. This placeholder will be replaced with the reviewed.",
-      "[Dummy] Bullet point 3. This placeholder will be replaced with the reviewed.",
-      "[Dummy] Bullet point 4. This placeholder will be replaced with the reviewed.",
-      "[Dummy] Bullet point 5. This placeholder will be replaced with the reviewed."
+      "A closer look at a finding on a routine pregnancy scan",
+      "Suspected uterine anomalies, such as a septate, unicornuate or bicornuate uterus",
+      "Fibroid and adenomyosis assessment before treatment",
+      "Adenomyosis and endometriosis mapping",
+      "Recurrent miscarriage or infertility evaluation",
+      "Complex ovarian cysts"
     ],
-    "approach_h": "[Dummy] My approach",
-    "approach": "[Dummy] Approach. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so the layout, spacing and line length can.",
+    "approach_h": "My approach",
+    "approach": "I recommend a 3D or 4D scan when it adds useful information, not as a routine extra. Results are explained to you in the same visit.",
     "approach_points": [
-      "[Dummy] Treatment option 1. This placeholder will be replaced with the reviewed.",
-      "[Dummy] Treatment option 2. This placeholder will be replaced with the reviewed.",
-      "[Dummy] Treatment option 3. This placeholder will be replaced with the reviewed."
+      "Detailed scans by experienced pelvic sonologists",
+      "Results explained in clear language",
+      "A treatment plan based on what the scan shows"
     ],
     "expect_h": "What to expect",
     "expect": [
-      "[Dummy] Step 1. This placeholder will be replaced with the reviewed text.",
-      "[Dummy] Step 2. This placeholder will be replaced with the reviewed text.",
-      "[Dummy] Step 3. This placeholder will be replaced with the reviewed text."
+      "No special preparation for most pregnancy or gynaecological scans.",
+      "The scan takes about 20 to 40 minutes, or longer for detailed endometriosis or adenomyosis mapping.",
+      "Images and a report on the same day."
     ],
     "online_h": "Phone consultation or clinic visit?",
-    "online_text": "[Dummy] Phone or clinic. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so the layout.",
+    "online_text": "Scans need to be done in person. If you have had a scan elsewhere, you can share the report for a phone consultation.",
     "faqs": [
       {
-        "q": "[Dummy] Frequently asked question 1 about 3d and 4d ultrasound?",
-        "a": "[Dummy] Answer 1. This placeholder will be replaced with the reviewed text from the Google Sheet. It."
+        "q": "Is 3D or 4D ultrasound safe in pregnancy?",
+        "a": "Ultrasound has been used in pregnancy for decades and is considered safe when used for medical reasons."
       },
       {
-        "q": "[Dummy] Frequently asked question 2 about 3d and 4d ultrasound?",
-        "a": "[Dummy] Answer 2. This placeholder will be replaced with the reviewed text from the Google Sheet."
+        "q": "Is a 3D scan better than a normal scan?",
+        "a": "It is useful in specific situations. For most routine checks, a standard 2D scan is enough."
       },
       {
-        "q": "[Dummy] Frequently asked question 3 about 3d and 4d ultrasound?",
-        "a": "[Dummy] Answer 3. This placeholder will be replaced with the reviewed text."
+        "q": "When is the best time for a 3D scan in pregnancy?",
+        "a": "Usually between 24 and 32 weeks, depending on the purpose."
       },
       {
-        "q": "[Dummy] Frequently asked question 4 about 3d and 4d ultrasound?",
-        "a": "[Dummy] Answer 4. This placeholder will be replaced with the reviewed text from the Google Sheet."
+        "q": "Can the scan tell the sex of the baby?",
+        "a": "Sex determination is illegal in India under the PCPNDT Act, and is not done or disclosed."
       }
     ],
     "related": [
@@ -1696,7 +1745,12 @@
       "3d-pelvic-scan-fibroid-mapping",
       "high-risk-pregnancy"
     ],
-    "keywords": []
+    "keywords": [
+      "3D ultrasound Mumbai",
+      "4D pregnancy scan",
+      "anomaly scan Mumbai"
+    ],
+    "reviewed": true
   },
   {
     "slug": "transvaginal-ultrasound",
@@ -1704,54 +1758,55 @@
     "category": "scans",
     "schemaType": "MedicalTest",
     "online": "Clinic only",
-    "onlineNote": "[Dummy] Note on what can be done by phone for transvaginal ultrasound.",
-    "title": "Transvaginal ultrasound | Dr. Sanchari Pal",
-    "meta": "[Dummy] Meta description for Transvaginal ultrasound. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here.",
+    "onlineNote": "Scans are done in person. Reports can be reviewed by phone afterwards.",
+    "title": "Transvaginal Ultrasound (TVS) in Mumbai | Dr. Sanchari Pal",
+    "meta": "Transvaginal ultrasound for early pregnancy, fertility tracking, ovaries, uterus and abnormal bleeding. Quick, safe, and explained by your doctor.",
     "h1": "Transvaginal ultrasound",
-    "intro": "[Dummy] Intro for Transvaginal ultrasound. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so the layout, spacing and.",
-    "what_h": "[Dummy] What is transvaginal ultrasound?",
-    "what": "[Dummy] What it is. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so the layout, spacing and line length can be checked with a realistic amount of text. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so the layout, spacing and.",
-    "signs_h": "[Dummy] Who this is for",
+    "intro": "A transvaginal scan gives a much clearer view of the uterus and ovaries than a scan through the abdomen. It is quick, safe and usually painless.",
+    "what_h": "What is a transvaginal ultrasound?",
+    "what": "In a transvaginal ultrasound (TVS), a thin probe covered with a sterile sheath is gently placed in the vagina. Because it is close to the pelvic organs, it shows fine detail of the uterus, its lining, the ovaries and early pregnancy. It is the standard scan for fertility monitoring and for investigating pelvic pain or abnormal bleeding.",
+    "signs_h": "A TVS is commonly used for",
     "signs": [
-      "[Dummy] Bullet point 1. This placeholder will be replaced with the reviewed.",
-      "[Dummy] Bullet point 2. This placeholder will be replaced with the reviewed.",
-      "[Dummy] Bullet point 3. This placeholder will be replaced with the reviewed.",
-      "[Dummy] Bullet point 4. This placeholder will be replaced with the reviewed.",
-      "[Dummy] Bullet point 5. This placeholder will be replaced with the reviewed.",
-      "[Dummy] Bullet point 6. This placeholder will be replaced with the reviewed."
+      "Confirming and dating early pregnancy",
+      "Follicle monitoring during fertility treatment",
+      "Checking the uterine lining and polyps",
+      "Assessing ovarian cysts and PCOS",
+      "Abnormal bleeding or pelvic pain",
+      "Assessing endometriosis, adenomyosis, fibroids and complex uterine anomalies, including MRKH syndrome",
+      "Checking the position of an IUD"
     ],
-    "approach_h": "[Dummy] My approach",
-    "approach": "[Dummy] Approach. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so the layout, spacing and line.",
+    "approach_h": "My approach",
+    "approach": "I explain the scan before we start and you can ask to stop at any time. A female attendant is present during the scan.",
     "approach_points": [
-      "[Dummy] Treatment option 1. This placeholder will be replaced with the reviewed.",
-      "[Dummy] Treatment option 2. This placeholder will be replaced with the reviewed.",
-      "[Dummy] Treatment option 3. This placeholder will be replaced with the reviewed."
+      "Done with an empty bladder",
+      "Takes 10 to 15 minutes, or up to 30 minutes for complete pelvic mapping for endometriosis and adenomyosis",
+      "Findings explained straight away"
     ],
     "expect_h": "What to expect",
     "expect": [
-      "[Dummy] Step 1. This placeholder will be replaced with the reviewed text.",
-      "[Dummy] Step 2. This placeholder will be replaced with the reviewed text.",
-      "[Dummy] Step 3. This placeholder will be replaced with the reviewed text.",
-      "[Dummy] Step 4. This placeholder will be replaced with the reviewed text."
+      "Empty your bladder before the scan.",
+      "You lie on your back with knees bent.",
+      "The probe is gently inserted; most women feel mild pressure only.",
+      "Results are explained after the scan."
     ],
     "online_h": "Phone consultation or clinic visit?",
-    "online_text": "[Dummy] Phone or clinic. This placeholder will be replaced with the reviewed text from the Google Sheet.",
+    "online_text": "Scans need to be done in person. You can share an existing report for a phone consultation.",
     "faqs": [
       {
-        "q": "[Dummy] Frequently asked question 1 about transvaginal ultrasound?",
-        "a": "[Dummy] Answer 1. This placeholder will be replaced with the reviewed text from the Google Sheet. It is."
+        "q": "Is a transvaginal scan painful?",
+        "a": "Most women feel only mild pressure. Tell us if you are uncomfortable and we will adjust or stop."
       },
       {
-        "q": "[Dummy] Frequently asked question 2 about transvaginal ultrasound?",
-        "a": "[Dummy] Answer 2. This placeholder will be replaced with the reviewed text from the Google Sheet."
+        "q": "Is it safe in early pregnancy?",
+        "a": "Yes. It is the standard way to check early pregnancy and does not harm the baby."
       },
       {
-        "q": "[Dummy] Frequently asked question 3 about transvaginal ultrasound?",
-        "a": "[Dummy] Answer 3. This placeholder will be replaced with the reviewed text from the Google Sheet."
+        "q": "Can it be done if I am unmarried or have never had sex?",
+        "a": "We discuss this first. A transvaginal scan can be done and is the best way to see problems in the pelvis clearly. If you are not comfortable with it, an abdominal or other scan can be used instead."
       },
       {
-        "q": "[Dummy] Frequently asked question 4 about transvaginal ultrasound?",
-        "a": "[Dummy] Answer 4. This placeholder will be replaced with the reviewed text from the Google Sheet."
+        "q": "Can I have a TVS during my period?",
+        "a": "Yes, if needed. Some scans, like follicle tracking, are timed to specific days of the cycle."
       }
     ],
     "related": [
@@ -1759,7 +1814,12 @@
       "infertility-treatment",
       "pcos-management"
     ],
-    "keywords": []
+    "keywords": [
+      "transvaginal ultrasound Mumbai",
+      "TVS scan",
+      "follicle monitoring scan"
+    ],
+    "reviewed": true
   },
   {
     "slug": "3d-pelvic-scan-fibroid-mapping",
@@ -1767,52 +1827,52 @@
     "category": "scans",
     "schemaType": "MedicalTest",
     "online": "Clinic only",
-    "onlineNote": "[Dummy] Note on what can be done by phone for 3d pelvic scan and fibroid mapping.",
-    "title": "3D pelvic scan and fibroid mapping | Dr. Sanchari Pal",
-    "meta": "[Dummy] Meta description for 3D pelvic scan and fibroid mapping. This placeholder will be replaced with the reviewed text from the Google.",
+    "onlineNote": "Scans are done in person. Reports can be reviewed by phone afterwards.",
+    "title": "3D Pelvic Scan & Fibroid Mapping | Dr. Sanchari Pal",
+    "meta": "3D pelvic ultrasound and fibroid mapping to plan treatment for fibroids, adenomyosis, septum and uterine anomalies precisely. Mumbai clinic.",
     "h1": "3D pelvic scan and fibroid mapping",
-    "intro": "[Dummy] Intro for 3D pelvic scan and fibroid mapping. This placeholder will be replaced with the reviewed text from the Google Sheet.",
-    "what_h": "[Dummy] What is 3d pelvic scan and fibroid mapping?",
-    "what": "[Dummy] What it is. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so the layout, spacing and line length can be checked with a realistic amount of text. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so the layout, spacing and line length can be checked with a realistic amount of text. This.",
-    "signs_h": "[Dummy] Who this is for",
+    "intro": "Before treating fibroids or a uterine anomaly, it helps to know exactly where everything is. A 3D pelvic scan gives that detail.",
+    "what_h": "What a 3D pelvic scan shows",
+    "what": "A 3D pelvic ultrasound creates a three-dimensional image of the uterus, showing the outline of the cavity and the outer surface together. Fibroid mapping records the number, size and position of each fibroid, including how far it reaches into the cavity or the wall. This guides the choice between medicines, hysteroscopic removal and laparoscopic myomectomy. It also helps tell a septate uterus from other shape differences, such as a unicornuate or bicornuate uterus, and assess adenomyosis.",
+    "signs_h": "It is useful for",
     "signs": [
-      "[Dummy] Bullet point 1. This placeholder will be replaced with the reviewed.",
-      "[Dummy] Bullet point 2. This placeholder will be replaced with the reviewed.",
-      "[Dummy] Bullet point 3. This placeholder will be replaced with the reviewed.",
-      "[Dummy] Bullet point 4. This placeholder will be replaced with the reviewed.",
-      "[Dummy] Bullet point 5. This placeholder will be replaced with the reviewed."
+      "Planning fibroid surgery",
+      "Heavy bleeding with suspected fibroids or polyps",
+      "Recurrent miscarriage or infertility",
+      "Suspected uterine septum or other anomaly",
+      "Adenomyosis assessment"
     ],
-    "approach_h": "[Dummy] My approach",
-    "approach": "[Dummy] Approach. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so the layout, spacing and line.",
+    "approach_h": "My approach",
+    "approach": "I use 3D mapping when it changes the treatment decision, so that surgery, if needed, is planned precisely and is as limited as possible.",
     "approach_points": [
-      "[Dummy] Treatment option 1. This placeholder will be replaced with the reviewed.",
-      "[Dummy] Treatment option 2. This placeholder will be replaced with the reviewed.",
-      "[Dummy] Treatment option 3. This placeholder will be replaced with the reviewed."
+      "A detailed fibroid map with size and position",
+      "Assessment of the uterine cavity and shape",
+      "A treatment plan discussed in the same visit"
     ],
     "expect_h": "What to expect",
     "expect": [
-      "[Dummy] Step 1. This placeholder will be replaced with the reviewed text.",
-      "[Dummy] Step 2. This placeholder will be replaced with the reviewed text.",
-      "[Dummy] Step 3. This placeholder will be replaced with the reviewed text."
+      "Usually done as a transvaginal scan.",
+      "Takes about 20 to 30 minutes.",
+      "Images and report the same day."
     ],
     "online_h": "Phone consultation or clinic visit?",
-    "online_text": "[Dummy] Phone or clinic. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so.",
+    "online_text": "The scan is done in person. If you have an MRI or scan report, I can review it by phone first.",
     "faqs": [
       {
-        "q": "[Dummy] Frequently asked question 1 about 3d pelvic scan and fibroid mapping?",
-        "a": "[Dummy] Answer 1. This placeholder will be replaced with the reviewed text from the Google Sheet."
+        "q": "Do I need an MRI instead?",
+        "a": "For most women, a 3D ultrasound gives enough detail. MRI is useful in some complex cases."
       },
       {
-        "q": "[Dummy] Frequently asked question 2 about 3d pelvic scan and fibroid mapping?",
-        "a": "[Dummy] Answer 2. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so the layout, spacing."
+        "q": "Why does the position of a fibroid matter?",
+        "a": "Fibroids inside the cavity often cause heavy bleeding and fertility problems and can be removed hysteroscopically. Others may need laparoscopic removal, or a combination of hysteroscopy and laparoscopy. Smaller fibroids outside the cavity usually need no treatment, only regular check-ups."
       },
       {
-        "q": "[Dummy] Frequently asked question 3 about 3d pelvic scan and fibroid mapping?",
-        "a": "[Dummy] Answer 3. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so."
+        "q": "How is a septum diagnosed?",
+        "a": "A 3D scan shows the outer shape and the cavity together, which helps tell a septum from other uterine shapes."
       },
       {
-        "q": "[Dummy] Frequently asked question 4 about 3d pelvic scan and fibroid mapping?",
-        "a": "[Dummy] Answer 4. This placeholder will be replaced with the reviewed text from the Google Sheet. It."
+        "q": "Is any preparation needed?",
+        "a": "Usually only an empty bladder. Some scans are best timed to a particular part of the cycle."
       }
     ],
     "related": [
@@ -1821,7 +1881,12 @@
       "adenomyosis-treatment",
       "recurrent-miscarriage"
     ],
-    "keywords": []
+    "keywords": [
+      "3D pelvic ultrasound",
+      "fibroid mapping",
+      "uterine anomaly scan"
+    ],
+    "reviewed": true
   },
   {
     "slug": "contraception-family-planning",
@@ -1829,56 +1894,58 @@
     "category": "contraception",
     "schemaType": "MedicalTherapy",
     "online": "Yes",
-    "onlineNote": "[Dummy] Note on what can be done by phone for contraception and family planning.",
-    "title": "Contraception and family planning | Dr. Sanchari Pal",
-    "meta": "[Dummy] Meta description for Contraception and family planning. This placeholder will be replaced with the reviewed text from the Google Sheet. It.",
+    "onlineNote": "Advice and choosing a method by phone. IUD insertion, injections and procedures in person.",
+    "title": "Contraception & Family Planning Advice | Dr. Sanchari Pal",
+    "meta": "Find the right birth control for you: condoms, pills, IUDs, injections, emergency contraception and permanent options. Confidential phone consults.",
     "h1": "Contraception and family planning",
-    "intro": "[Dummy] Intro for Contraception and family planning. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here.",
-    "what_h": "[Dummy] What is contraception and family planning?",
-    "what": "[Dummy] What it is. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so the layout, spacing and line length can be checked with a realistic amount of text. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so the layout, spacing and.",
-    "signs_h": "[Dummy] Who this is for",
+    "intro": "The right contraception is the one that suits your health, your relationship and your plans. I help you compare options honestly and confidentially.",
+    "what_h": "Your options",
+    "what": "Contraception ranges from short-term methods you control, such as condoms and pills, to long-acting ones, such as the Copper T, the hormonal IUD (Mirena) and injections, which last months or years and are very effective. Permanent options include tubal ligation for women and vasectomy for men. Emergency contraception can prevent pregnancy after unprotected sex if used quickly.",
+    "signs_h": "Talk to me if you",
     "signs": [
-      "[Dummy] Bullet point 1. This placeholder will be replaced with the reviewed.",
-      "[Dummy] Bullet point 2. This placeholder will be replaced with the reviewed.",
-      "[Dummy] Bullet point 3. This placeholder will be replaced with the reviewed.",
-      "[Dummy] Bullet point 4. This placeholder will be replaced with the reviewed.",
-      "[Dummy] Bullet point 5. This placeholder will be replaced with the reviewed.",
-      "[Dummy] Bullet point 6. This placeholder will be replaced with the reviewed."
+      "Want to start or change contraception",
+      "Have side effects from your current method",
+      "Have a medical condition and are unsure what is safe",
+      "Need emergency contraception",
+      "Have completed your family and are considering permanent options",
+      "Want to space pregnancies after delivery",
+      "Have a condition such as PCOS, adenomyosis or a thickened womb lining, where the pill or progesterone is also used as treatment"
     ],
-    "approach_h": "[Dummy] My approach",
-    "approach": "[Dummy] Approach. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so the layout, spacing and line length can be checked with a.",
+    "approach_h": "My approach",
+    "approach": "I listen to what you want, check your medical history for anything that rules a method out, and help you choose. There is no judgement and your consultation is private.",
     "approach_points": [
-      "[Dummy] Treatment option 1. This placeholder will be replaced with the reviewed.",
-      "[Dummy] Treatment option 2. This placeholder will be replaced with the reviewed.",
-      "[Dummy] Treatment option 3. This placeholder will be replaced with the reviewed.",
-      "[Dummy] Treatment option 4. This placeholder will be replaced with the reviewed.",
-      "[Dummy] Treatment option 5. This placeholder will be replaced with the reviewed.",
-      "[Dummy] Treatment option 6. This placeholder will be replaced with the reviewed."
+      "Combined and progestogen-only pills",
+      "Copper T and the Mirena hormonal IUD",
+      "Contraceptive injections",
+      "Emergency contraception",
+      "Tubal ligation and information on vasectomy",
+      "Contraception after childbirth and while breastfeeding",
+      "Barrier methods, such as male and female condoms"
     ],
     "expect_h": "What to expect",
     "expect": [
-      "[Dummy] Step 1. This placeholder will be replaced with the reviewed text.",
-      "[Dummy] Step 2. This placeholder will be replaced with the reviewed text.",
-      "[Dummy] Step 3. This placeholder will be replaced with the reviewed text."
+      "We discuss your health, plans and preferences.",
+      "I explain the options that suit you, with pros and cons.",
+      "You start the method, or book a visit for an IUD or procedure."
     ],
     "online_h": "Phone consultation or clinic visit?",
-    "online_text": "[Dummy] Phone or clinic. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so the layout, spacing.",
+    "online_text": "Choosing a method, starting pills and managing side effects can all be done by phone. IUD insertion and permanent methods need a clinic visit.",
     "faqs": [
       {
-        "q": "[Dummy] Frequently asked question 1 about contraception and family planning?",
-        "a": "[Dummy] Answer 1. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here."
+        "q": "What is the most effective contraception?",
+        "a": "Long-acting methods such as IUDs and sterilisation are the most effective because they do not depend on daily use."
       },
       {
-        "q": "[Dummy] Frequently asked question 2 about contraception and family planning?",
-        "a": "[Dummy] Answer 2. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here."
+        "q": "Do pills cause weight gain or infertility?",
+        "a": "Modern pills do not cause infertility, and most women do not gain significant weight. Fertility returns soon after stopping."
       },
       {
-        "q": "[Dummy] Frequently asked question 3 about contraception and family planning?",
-        "a": "[Dummy] Answer 3. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so the layout."
+        "q": "How soon after unprotected sex should I take emergency contraception?",
+        "a": "As soon as possible. Pills work best within 72 hours, and a Copper T can be inserted up to 5 days after."
       },
       {
-        "q": "[Dummy] Frequently asked question 4 about contraception and family planning?",
-        "a": "[Dummy] Answer 4. This placeholder will be replaced with the reviewed text from."
+        "q": "What contraception can I use while breastfeeding?",
+        "a": "Progestogen-only pills, the Copper T, Mirena and condoms are all suitable while breastfeeding."
       }
     ],
     "related": [
@@ -1887,7 +1954,12 @@
       "tubal-ligation",
       "safe-confidential-mtp"
     ],
-    "keywords": []
+    "keywords": [
+      "contraception advice online",
+      "family planning doctor",
+      "birth control options India"
+    ],
+    "reviewed": true
   },
   {
     "slug": "tubal-ligation",
@@ -1895,53 +1967,53 @@
     "category": "contraception",
     "schemaType": "MedicalTherapy",
     "online": "Partly",
-    "onlineNote": "[Dummy] Note on what can be done by phone for tubal ligation.",
-    "title": "Tubal ligation | Dr. Sanchari Pal",
-    "meta": "[Dummy] Meta description for Tubal ligation. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here.",
+    "onlineNote": "Counselling by phone. Procedure in person.",
+    "title": "Tubal Ligation (Tubectomy) in Mumbai | Dr. Sanchari Pal",
+    "meta": "Laparoscopic tubal ligation for permanent contraception: how it works, recovery and alternatives. Counselling by phone with Dr. Sanchari Pal.",
     "h1": "Tubal ligation",
-    "intro": "[Dummy] Intro for Tubal ligation. This placeholder will be replaced with the reviewed text from the Google Sheet. It.",
-    "what_h": "[Dummy] What is tubal ligation?",
-    "what": "[Dummy] What it is. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so the layout, spacing and line length can be checked with a realistic amount of text. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so the layout, spacing and line length can be checked with a.",
-    "signs_h": "[Dummy] Who this is for",
+    "intro": "Tubal ligation is a permanent method of contraception for women who are sure they do not want more children.",
+    "what_h": "What is tubal ligation?",
+    "what": "In tubal ligation, also called tubectomy or female sterilisation, the fallopian tubes are blocked, tied or removed so that eggs and sperm cannot meet. It is usually done laparoscopically through small cuts, either as a separate procedure or at the time of a C-section. Removing the tubes completely (salpingectomy) may also lower the risk of some ovarian cancers. Periods and hormones are not affected.",
+    "signs_h": "Consider it if you",
     "signs": [
-      "[Dummy] Bullet point 1. This placeholder will be replaced with the reviewed.",
-      "[Dummy] Bullet point 2. This placeholder will be replaced with the reviewed.",
-      "[Dummy] Bullet point 3. This placeholder will be replaced with the reviewed.",
-      "[Dummy] Bullet point 4. This placeholder will be replaced with the reviewed."
+      "Are certain your family is complete",
+      "Want a permanent method that needs no daily attention",
+      "Cannot use hormonal methods for medical reasons",
+      "Are having a C-section and do not want more children"
     ],
-    "approach_h": "[Dummy] My approach",
-    "approach": "[Dummy] Approach. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so the layout, spacing and.",
+    "approach_h": "My approach",
+    "approach": "Because it is permanent, I make sure you have considered all options, including long-acting IUDs and vasectomy for your partner, before you decide.",
     "approach_points": [
-      "[Dummy] Treatment option 1. This placeholder will be replaced with the reviewed.",
-      "[Dummy] Treatment option 2. This placeholder will be replaced with the reviewed.",
-      "[Dummy] Treatment option 3. This placeholder will be replaced with the reviewed.",
-      "[Dummy] Treatment option 4. This placeholder will be replaced with the reviewed."
+      "Counselling on permanence and alternatives",
+      "Laparoscopic procedure under anaesthesia",
+      "Option of complete tube removal",
+      "Day-care or short stay"
     ],
     "expect_h": "What to expect",
     "expect": [
-      "[Dummy] Step 1. This placeholder will be replaced with the reviewed text.",
-      "[Dummy] Step 2. This placeholder will be replaced with the reviewed text.",
-      "[Dummy] Step 3. This placeholder will be replaced with the reviewed text.",
-      "[Dummy] Step 4. This placeholder will be replaced with the reviewed text."
+      "Counselling and consent.",
+      "Procedure: about 30 minutes.",
+      "Home the same day or next day.",
+      "Back to normal activity in about a week."
     ],
     "online_h": "Phone consultation or clinic visit?",
-    "online_text": "[Dummy] Phone or clinic. This placeholder will be replaced with the reviewed text from.",
+    "online_text": "Counselling and decision-making can be done by phone. The procedure is done in person.",
     "faqs": [
       {
-        "q": "[Dummy] Frequently asked question 1 about tubal ligation?",
-        "a": "[Dummy] Answer 1. This placeholder will be replaced with the reviewed text from the."
+        "q": "Can tubal ligation be reversed?",
+        "a": "Reversal is sometimes possible but is not always successful. It should be considered permanent."
       },
       {
-        "q": "[Dummy] Frequently asked question 2 about tubal ligation?",
-        "a": "[Dummy] Answer 2. This placeholder will be replaced with the reviewed text."
+        "q": "Will it change my periods or hormones?",
+        "a": "No. Your ovaries keep working normally."
       },
       {
-        "q": "[Dummy] Frequently asked question 3 about tubal ligation?",
-        "a": "[Dummy] Answer 3. This placeholder will be replaced with the reviewed text from the Google Sheet."
+        "q": "Is vasectomy a better option?",
+        "a": "Vasectomy is simpler and has a quicker recovery. Both are effective; it depends on the couple."
       },
       {
-        "q": "[Dummy] Frequently asked question 4 about tubal ligation?",
-        "a": "[Dummy] Answer 4. This placeholder will be replaced with the reviewed text."
+        "q": "Can it be done during a C-section?",
+        "a": "Yes, if you have decided and consented in advance."
       }
     ],
     "related": [
@@ -1949,7 +2021,12 @@
       "copper-t-insertion",
       "caesarean-section"
     ],
-    "keywords": []
+    "keywords": [
+      "tubal ligation Mumbai",
+      "laparoscopic tubectomy",
+      "female sterilisation"
+    ],
+    "reviewed": true
   },
   {
     "slug": "mirena-insertion",
@@ -1957,54 +2034,56 @@
     "category": "contraception",
     "schemaType": "MedicalTherapy",
     "online": "Partly",
-    "onlineNote": "[Dummy] Note on what can be done by phone for mirena (hormonal iud) insertion.",
-    "title": "Mirena (hormonal IUD) insertion | Dr. Sanchari Pal",
-    "meta": "[Dummy] Meta description for Mirena (hormonal IUD) insertion. This placeholder will be replaced with the reviewed text from the Google Sheet. It.",
-    "h1": "Mirena (hormonal IUD) insertion",
-    "intro": "[Dummy] Intro for Mirena (hormonal IUD) insertion. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so the layout, spacing and line.",
-    "what_h": "[Dummy] What is mirena (hormonal iud) insertion?",
-    "what": "[Dummy] What it is. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so the layout, spacing and line length can be checked with a realistic amount of text. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so the layout, spacing and line length can be checked with a realistic amount of.",
-    "signs_h": "[Dummy] Who this is for",
+    "onlineNote": "Counselling and follow-up by phone. Insertion and removal in person.",
+    "title": "Mirena Insertion in Mumbai | Dr. Sanchari Pal",
+    "meta": "Mirena hormonal IUD for long-term contraception and for heavy or painful periods, adenomyosis and HRT. Counselling by phone, insertion in Mumbai.",
+    "h1": "Mirena insertion",
+    "intro": "Mirena is a small hormonal device placed in the uterus. It is one of the most effective contraceptives, and it is also a treatment for heavy and painful periods.",
+    "what_h": "How Mirena works",
+    "what": "Mirena is a T-shaped intrauterine system that releases a low dose of the hormone levonorgestrel directly into the uterus. It thins the lining and thickens cervical mucus. It prevents pregnancy for several years and greatly reduces menstrual bleeding in most women, which is why it is often used for heavy periods, fibroids, adenomyosis and to protect the lining during menopausal hormone therapy. Fertility returns quickly after removal.",
+    "signs_h": "Mirena may suit you if you want",
     "signs": [
-      "[Dummy] Bullet point 1. This placeholder will be replaced with the reviewed.",
-      "[Dummy] Bullet point 2. This placeholder will be replaced with the reviewed.",
-      "[Dummy] Bullet point 3. This placeholder will be replaced with the reviewed.",
-      "[Dummy] Bullet point 4. This placeholder will be replaced with the reviewed."
+      "Long-term, low-maintenance contraception",
+      "Lighter, less painful periods",
+      "Treatment for adenomyosis or heavy bleeding without surgery",
+      "Womb protection while on hormone therapy for menopause",
+      "A thickened womb lining causing heavy bleeding, when you want to avoid the side effects of progesterone tablets",
+      "Hormonal suppression after surgery for endometriosis or adenomyosis"
     ],
-    "approach_h": "[Dummy] My approach",
-    "approach": "[Dummy] Approach. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so the layout, spacing and.",
+    "approach_h": "My approach",
+    "approach": "I check that Mirena is right for you, explain what to expect in the first months, and insert it gently in the clinic.",
     "approach_points": [
-      "[Dummy] Treatment option 1. This placeholder will be replaced with the reviewed.",
-      "[Dummy] Treatment option 2. This placeholder will be replaced with the reviewed.",
-      "[Dummy] Treatment option 3. This placeholder will be replaced with the reviewed.",
-      "[Dummy] Treatment option 4. This placeholder will be replaced with the reviewed."
+      "Counselling on benefits and side effects",
+      "Insertion in a few minutes in the clinic",
+      "Pain relief options for insertion",
+      "Follow-up to check the position"
     ],
     "expect_h": "What to expect",
     "expect": [
-      "[Dummy] Step 1. This placeholder will be replaced with the reviewed text.",
-      "[Dummy] Step 2. This placeholder will be replaced with the reviewed text.",
-      "[Dummy] Step 3. This placeholder will be replaced with the reviewed text.",
-      "[Dummy] Step 4. This placeholder will be replaced with the reviewed text.",
-      "[Dummy] Step 5. This placeholder will be replaced with the reviewed text."
+      "Consultation and, if needed, a scan or tests.",
+      "Insertion takes about 5 to 10 minutes.",
+      "Some cramping for a day or two.",
+      "Irregular spotting is common for the first 3 to 6 months.",
+      "Check-up after 4 to 6 weeks."
     ],
     "online_h": "Phone consultation or clinic visit?",
-    "online_text": "[Dummy] Phone or clinic. This placeholder will be replaced with the reviewed text from the Google Sheet.",
+    "online_text": "Counselling and follow-up questions can be done by phone. Insertion, checks and removal need a clinic visit.",
     "faqs": [
       {
-        "q": "[Dummy] Frequently asked question 1 about mirena (hormonal iud) insertion?",
-        "a": "[Dummy] Answer 1. This placeholder will be replaced with the reviewed text from the Google Sheet. It is."
+        "q": "How long does Mirena last?",
+        "a": "It is commonly used for five years for contraception, and sometimes longer. I advise when to replace it."
       },
       {
-        "q": "[Dummy] Frequently asked question 2 about mirena (hormonal iud) insertion?",
-        "a": "[Dummy] Answer 2. This placeholder will be replaced with the reviewed text from the Google."
+        "q": "Will my periods stop?",
+        "a": "Many women have much lighter periods, and some have none at all. This is safe."
       },
       {
-        "q": "[Dummy] Frequently asked question 3 about mirena (hormonal iud) insertion?",
-        "a": "[Dummy] Answer 3. This placeholder will be replaced with the reviewed text from."
+        "q": "Is insertion painful?",
+        "a": "Most women feel cramping for a few minutes. Pain relief can be given."
       },
       {
-        "q": "[Dummy] Frequently asked question 4 about mirena (hormonal iud) insertion?",
-        "a": "[Dummy] Answer 4. This placeholder will be replaced with the reviewed text from the Google Sheet. It is."
+        "q": "Can Mirena cause weight gain?",
+        "a": "The hormone dose is low and mostly stays in the uterus. Most women do not notice weight change."
       }
     ],
     "related": [
@@ -2013,7 +2092,12 @@
       "fibroid-treatment",
       "menopause-care"
     ],
-    "keywords": []
+    "keywords": [
+      "Mirena insertion Mumbai",
+      "hormonal IUD",
+      "Mirena for heavy periods"
+    ],
+    "reviewed": true
   },
   {
     "slug": "copper-t-insertion",
@@ -2021,54 +2105,54 @@
     "category": "contraception",
     "schemaType": "MedicalTherapy",
     "online": "Partly",
-    "onlineNote": "[Dummy] Note on what can be done by phone for copper t insertion.",
-    "title": "Copper T insertion | Dr. Sanchari Pal",
-    "meta": "[Dummy] Meta description for Copper T insertion. This placeholder will be replaced with the reviewed text from the Google Sheet. It is.",
+    "onlineNote": "Counselling by phone. Insertion and removal in person.",
+    "title": "Copper T Insertion & Removal, Mumbai | Dr. Sanchari Pal",
+    "meta": "Copper T: hormone-free, long-term contraception that can also be used as emergency contraception. Counselling by phone, insertion in Mumbai.",
     "h1": "Copper T insertion",
-    "intro": "[Dummy] Intro for Copper T insertion. This placeholder will be replaced with the reviewed text from the Google.",
-    "what_h": "[Dummy] What is copper t insertion?",
-    "what": "[Dummy] What it is. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so the layout, spacing and line length can be checked with a realistic amount of text. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so the layout, spacing and line length can be checked with a realistic amount of text. This placeholder will be replaced.",
-    "signs_h": "[Dummy] Who this is for",
+    "intro": "The Copper T is a small, hormone-free device placed in the uterus. It provides reliable contraception for years.",
+    "what_h": "How the Copper T works",
+    "what": "The Copper T is a T-shaped intrauterine device with copper wire. Copper stops sperm from fertilising an egg. Depending on the type, it lasts 5 or 10 years. It contains no hormones, so it suits women who cannot or do not want to use hormonal methods. It can also be used as emergency contraception if inserted within 5 days of unprotected sex. It can be inserted after delivery and is safe while breastfeeding.",
+    "signs_h": "The Copper T may suit you if you want",
     "signs": [
-      "[Dummy] Bullet point 1. This placeholder will be replaced with the reviewed.",
-      "[Dummy] Bullet point 2. This placeholder will be replaced with the reviewed.",
-      "[Dummy] Bullet point 3. This placeholder will be replaced with the reviewed.",
-      "[Dummy] Bullet point 4. This placeholder will be replaced with the reviewed."
+      "Long-term contraception without hormones",
+      "Contraception after childbirth or while breastfeeding",
+      "Emergency contraception",
+      "A reversible alternative to sterilisation"
     ],
-    "approach_h": "[Dummy] My approach",
-    "approach": "[Dummy] Approach. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so the layout, spacing and line.",
+    "approach_h": "My approach",
+    "approach": "I make sure the Copper T suits you, since it can make periods heavier for some women, and insert it gently in the clinic.",
     "approach_points": [
-      "[Dummy] Treatment option 1. This placeholder will be replaced with the reviewed.",
-      "[Dummy] Treatment option 2. This placeholder will be replaced with the reviewed.",
-      "[Dummy] Treatment option 3. This placeholder will be replaced with the reviewed.",
-      "[Dummy] Treatment option 4. This placeholder will be replaced with the reviewed."
+      "Counselling on benefits and side effects",
+      "Insertion in a few minutes",
+      "Follow-up to check the position",
+      "Painless removal when you want to conceive"
     ],
     "expect_h": "What to expect",
     "expect": [
-      "[Dummy] Step 1. This placeholder will be replaced with the reviewed text.",
-      "[Dummy] Step 2. This placeholder will be replaced with the reviewed text.",
-      "[Dummy] Step 3. This placeholder will be replaced with the reviewed text.",
-      "[Dummy] Step 4. This placeholder will be replaced with the reviewed text.",
-      "[Dummy] Step 5. This placeholder will be replaced with the reviewed text."
+      "Consultation.",
+      "Insertion in about 5 to 10 minutes.",
+      "Mild cramping for a day or two.",
+      "Periods may be heavier for the first few months.",
+      "Check-up after 4 to 6 weeks."
     ],
     "online_h": "Phone consultation or clinic visit?",
-    "online_text": "[Dummy] Phone or clinic. This placeholder will be replaced with the reviewed text from.",
+    "online_text": "Counselling can be done by phone. Insertion, checks and removal need a clinic visit.",
     "faqs": [
       {
-        "q": "[Dummy] Frequently asked question 1 about copper t insertion?",
-        "a": "[Dummy] Answer 1. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so the layout."
+        "q": "Copper T or Mirena: which is better?",
+        "a": "Copper T has no hormones. Mirena makes periods lighter. The choice depends on your periods and preferences."
       },
       {
-        "q": "[Dummy] Frequently asked question 2 about copper t insertion?",
-        "a": "[Dummy] Answer 2. This placeholder will be replaced with the reviewed text."
+        "q": "Does a Copper T cause infertility?",
+        "a": "No. Fertility returns soon after removal."
       },
       {
-        "q": "[Dummy] Frequently asked question 3 about copper t insertion?",
-        "a": "[Dummy] Answer 3. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here."
+        "q": "Can I feel the Copper T?",
+        "a": "No. You may feel the threads with your finger, but neither you nor your partner should feel the device."
       },
       {
-        "q": "[Dummy] Frequently asked question 4 about copper t insertion?",
-        "a": "[Dummy] Answer 4. This placeholder will be replaced with the reviewed text."
+        "q": "How soon can I get pregnant after removal?",
+        "a": "Fertility returns almost immediately."
       }
     ],
     "related": [
@@ -2076,7 +2160,12 @@
       "mirena-insertion",
       "tubal-ligation"
     ],
-    "keywords": []
+    "keywords": [
+      "Copper T insertion Mumbai",
+      "copper IUD",
+      "Cu T removal"
+    ],
+    "reviewed": true
   },
   {
     "slug": "adolescent-gynaecology",
@@ -2084,55 +2173,56 @@
     "category": "womens-health",
     "schemaType": "MedicalTherapy",
     "online": "Yes",
-    "onlineNote": "[Dummy] Note on what can be done by phone for adolescent gynaecology.",
-    "title": "Adolescent gynaecology | Dr. Sanchari Pal",
-    "meta": "[Dummy] Meta description for Adolescent gynaecology. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here.",
+    "onlineNote": "Most concerns can be discussed by phone, with a parent or guardian present for girls under 18.",
+    "title": "Adolescent Gynaecology & Teen Health | Dr. Sanchari Pal",
+    "meta": "Gentle, confidential care for teenage girls: periods, pain, PCOS, acne, weight and HPV vaccination. Phone consults across India and Mumbai clinic.",
     "h1": "Adolescent gynaecology",
-    "intro": "[Dummy] Intro for Adolescent gynaecology. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so the layout, spacing and.",
-    "what_h": "[Dummy] What is adolescent gynaecology?",
-    "what": "[Dummy] What it is. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so the layout, spacing and line length can be checked with a realistic amount of text. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so the layout, spacing and line length can be checked.",
-    "signs_h": "[Dummy] Who this is for",
+    "intro": "The teenage years bring many changes, and girls often hesitate to ask about them. I offer a safe, unhurried space for young girls and their parents.",
+    "what_h": "What adolescent gynaecology covers",
+    "what": "Adolescent gynaecology focuses on girls from their first period through their late teens. Common concerns include periods that have not started, irregular or very heavy periods, painful periods, PCOS, acne and excess hair, weight changes, vaginal discharge, and questions about puberty and body changes. It also includes prevention, such as HPV vaccination and healthy habits, and age-appropriate information about relationships and safety. Very heavy periods in a young girl are sometimes the first sign of a bleeding disorder, such as von Willebrand disease, that has not been diagnosed yet.",
+    "signs_h": "See a gynaecologist if your daughter",
     "signs": [
-      "[Dummy] Bullet point 1. This placeholder will be replaced with the reviewed.",
-      "[Dummy] Bullet point 2. This placeholder will be replaced with the reviewed.",
-      "[Dummy] Bullet point 3. This placeholder will be replaced with the reviewed.",
-      "[Dummy] Bullet point 4. This placeholder will be replaced with the reviewed.",
-      "[Dummy] Bullet point 5. This placeholder will be replaced with the reviewed.",
-      "[Dummy] Bullet point 6. This placeholder will be replaced with the reviewed."
+      "Has not had a period by age 15",
+      "Has periods that are very heavy, last more than 7 days or come too often",
+      "Has very heavy periods from her first period, or bruises or bleeds easily, which can point to an undiagnosed bleeding disorder",
+      "Misses school because of period pain",
+      "Has irregular periods two years after starting",
+      "Has acne, excess hair or rapid weight gain",
+      "Has questions she is not comfortable asking at home"
     ],
-    "approach_h": "[Dummy] My approach",
-    "approach": "[Dummy] Approach. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so the layout, spacing and line length.",
+    "approach_h": "My approach",
+    "approach": "I keep consultations gentle and age-appropriate. An internal examination is rarely needed for teenagers. I talk to the girl directly and involve parents as appropriate.",
     "approach_points": [
-      "[Dummy] Treatment option 1. This placeholder will be replaced with the reviewed.",
-      "[Dummy] Treatment option 2. This placeholder will be replaced with the reviewed.",
-      "[Dummy] Treatment option 3. This placeholder will be replaced with the reviewed.",
-      "[Dummy] Treatment option 4. This placeholder will be replaced with the reviewed.",
-      "[Dummy] Treatment option 5. This placeholder will be replaced with the reviewed."
+      "Evaluation of period problems and anaemia",
+      "Management of period pain",
+      "Early diagnosis and lifestyle-first care for PCOS",
+      "HPV vaccination",
+      "Guidance on nutrition, weight and body image"
     ],
     "expect_h": "What to expect",
     "expect": [
-      "[Dummy] Step 1. This placeholder will be replaced with the reviewed text.",
-      "[Dummy] Step 2. This placeholder will be replaced with the reviewed text.",
-      "[Dummy] Step 3. This placeholder will be replaced with the reviewed text."
+      "A conversation, often with a parent present for part of it.",
+      "Blood tests or an abdominal ultrasound if needed.",
+      "A simple plan and follow-up."
     ],
     "online_h": "Phone consultation or clinic visit?",
-    "online_text": "[Dummy] Phone or clinic. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so the layout, spacing and line length.",
+    "online_text": "Most adolescent concerns can be discussed by phone, which many girls find easier. For girls under 18, a parent or guardian should be part of the consultation.",
     "faqs": [
       {
-        "q": "[Dummy] Frequently asked question 1 about adolescent gynaecology?",
-        "a": "[Dummy] Answer 1. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so the layout."
+        "q": "Is it normal for periods to be irregular in the first years?",
+        "a": "Yes, for the first one to two years. If they stay very irregular, very heavy or very painful, they should be checked."
       },
       {
-        "q": "[Dummy] Frequently asked question 2 about adolescent gynaecology?",
-        "a": "[Dummy] Answer 2. This placeholder will be replaced with the reviewed text from the Google."
+        "q": "Will my daughter need an internal examination?",
+        "a": "Rarely. Most teenage problems can be assessed with history, blood tests and an abdominal scan."
       },
       {
-        "q": "[Dummy] Frequently asked question 3 about adolescent gynaecology?",
-        "a": "[Dummy] Answer 3. This placeholder will be replaced with the reviewed text."
+        "q": "At what age should the HPV vaccine be given?",
+        "a": "Ideally between 9 and 14, before any sexual contact. At this age, two doses given 6 to 12 months apart are enough. From 15 years, three doses are needed, at 0, 2 and 6 months. The government programme now also offers a free single dose to girls aged 14. My HPV vaccination page explains the different vaccines."
       },
       {
-        "q": "[Dummy] Frequently asked question 4 about adolescent gynaecology?",
-        "a": "[Dummy] Answer 4. This placeholder will be replaced with the reviewed text."
+        "q": "Can my daughter speak to you privately?",
+        "a": "Yes, for part of the consultation, while keeping parents involved as appropriate."
       }
     ],
     "related": [
@@ -2140,7 +2230,12 @@
       "hpv-vaccination",
       "endometriosis-treatment"
     ],
-    "keywords": []
+    "keywords": [
+      "adolescent gynaecologist",
+      "teenage period problems doctor",
+      "gynaecologist for teenager online"
+    ],
+    "reviewed": true
   },
   {
     "slug": "menopause-care",
@@ -2148,56 +2243,57 @@
     "category": "womens-health",
     "schemaType": "MedicalTherapy",
     "online": "Yes",
-    "onlineNote": "[Dummy] Note on what can be done by phone for menopause care.",
-    "title": "Menopause care | Dr. Sanchari Pal",
-    "meta": "[Dummy] Meta description for Menopause care. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here.",
+    "onlineNote": "Well suited to phone consultations. A pelvic exam and some tests in person.",
+    "title": "Menopause Care & HRT Advice | Dr. Sanchari Pal",
+    "meta": "Help with hot flushes, sleep, mood, vaginal dryness and bone health around menopause, including whether HRT is right for you. Phone consults across India.",
     "h1": "Menopause care",
-    "intro": "[Dummy] Intro for Menopause care. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so the layout, spacing and.",
-    "what_h": "[Dummy] What is menopause care?",
-    "what": "[Dummy] What it is. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so the layout, spacing and line length can be checked with a realistic amount of text. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so the layout, spacing and line length can be checked with a realistic amount of.",
-    "signs_h": "[Dummy] Who this is for",
+    "intro": "Menopause is a natural stage, but its symptoms can affect sleep, work, relationships and long-term health. You do not have to just put up with them.",
+    "what_h": "What happens at menopause?",
+    "what": "Menopause is your last period, confirmed after 12 months without one. In India it happens earlier than in Western countries: studies put the average age at about 46 years (46.2 in the Indian Menopause Society's nationwide survey), compared with about 51 in the West. The years before, called perimenopause, often bring irregular periods and the first symptoms. Falling oestrogen can cause hot flushes, night sweats, poor sleep, mood changes, vaginal dryness and bladder symptoms, and increases the long-term risk of osteoporosis and heart disease. Menopause before 40 needs specific evaluation.",
+    "signs_h": "Common symptoms",
     "signs": [
-      "[Dummy] Bullet point 1. This placeholder will be replaced with the reviewed.",
-      "[Dummy] Bullet point 2. This placeholder will be replaced with the reviewed.",
-      "[Dummy] Bullet point 3. This placeholder will be replaced with the reviewed.",
-      "[Dummy] Bullet point 4. This placeholder will be replaced with the reviewed.",
-      "[Dummy] Bullet point 5. This placeholder will be replaced with the reviewed.",
-      "[Dummy] Bullet point 6. This placeholder will be replaced with the reviewed."
+      "Hot flushes and night sweats",
+      "Sleep problems, low mood or anxiety",
+      "Irregular or heavy periods in perimenopause",
+      "Weight gain, especially around the belly",
+      "Vaginal dryness and pain during sex",
+      "Joint aches",
+      "Frequent urination or urine leaks"
     ],
-    "approach_h": "[Dummy] My approach",
-    "approach": "[Dummy] Approach. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so the layout, spacing and line length can be checked with a realistic amount.",
+    "approach_h": "My approach",
+    "approach": "I look at your symptoms, health history and preferences, and explain the options clearly, including the real benefits and risks of hormone therapy. I am a member of the Indian Menopause Society.",
     "approach_points": [
-      "[Dummy] Treatment option 1. This placeholder will be replaced with the reviewed.",
-      "[Dummy] Treatment option 2. This placeholder will be replaced with the reviewed.",
-      "[Dummy] Treatment option 3. This placeholder will be replaced with the reviewed.",
-      "[Dummy] Treatment option 4. This placeholder will be replaced with the reviewed.",
-      "[Dummy] Treatment option 5. This placeholder will be replaced with the reviewed.",
-      "[Dummy] Treatment option 6. This placeholder will be replaced with the reviewed."
+      "Lifestyle advice on sleep, diet, exercise and weight",
+      "Menopausal hormone therapy when suitable",
+      "Non-hormonal medicines for those who cannot or prefer not to take hormones",
+      "Local treatment for vaginal dryness",
+      "Bone health: calcium, vitamin D and bone density testing",
+      "Screening for heart health, diabetes and cancers"
     ],
     "expect_h": "What to expect",
     "expect": [
-      "[Dummy] Step 1. This placeholder will be replaced with the reviewed text.",
-      "[Dummy] Step 2. This placeholder will be replaced with the reviewed text.",
-      "[Dummy] Step 3. This placeholder will be replaced with the reviewed text."
+      "We review your symptoms and health history.",
+      "Tests as needed: blood tests, mammogram, bone density, Pap smear.",
+      "A treatment plan and follow-up after 3 months."
     ],
     "online_h": "Phone consultation or clinic visit?",
-    "online_text": "[Dummy] Phone or clinic. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so the layout, spacing and line length.",
+    "online_text": "Menopause care is well suited to phone consultations, and tests can be done locally. A pelvic examination is needed in some cases, such as bleeding after menopause.",
     "faqs": [
       {
-        "q": "[Dummy] Frequently asked question 1 about menopause care?",
-        "a": "[Dummy] Answer 1. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so the layout, spacing and line length can."
+        "q": "Is HRT safe?",
+        "a": "For most healthy women under 60 or within 10 years of menopause, the benefits usually outweigh the risks. It depends on your health, and we decide together."
       },
       {
-        "q": "[Dummy] Frequently asked question 2 about menopause care?",
-        "a": "[Dummy] Answer 2. This placeholder will be replaced with the reviewed text."
+        "q": "Is bleeding after menopause normal?",
+        "a": "No. Any bleeding after menopause should be checked promptly."
       },
       {
-        "q": "[Dummy] Frequently asked question 3 about menopause care?",
-        "a": "[Dummy] Answer 3. This placeholder will be replaced with the reviewed text."
+        "q": "How long do symptoms last?",
+        "a": "Hot flushes often last several years. Treatment can help throughout."
       },
       {
-        "q": "[Dummy] Frequently asked question 4 about menopause care?",
-        "a": "[Dummy] Answer 4. This placeholder will be replaced with the reviewed text from the Google Sheet."
+        "q": "Can menopause cause weight gain?",
+        "a": "Hormonal changes and age make weight gain around the waist more common. Diet and exercise help."
       }
     ],
     "related": [
@@ -2206,7 +2302,12 @@
       "mirena-insertion",
       "hysterectomy"
     ],
-    "keywords": []
+    "keywords": [
+      "menopause doctor online",
+      "menopause treatment India",
+      "HRT consultation"
+    ],
+    "reviewed": true
   },
   {
     "slug": "pap-smear-colposcopy",
@@ -2214,53 +2315,53 @@
     "category": "womens-health",
     "schemaType": "MedicalTherapy",
     "online": "Partly",
-    "onlineNote": "[Dummy] Note on what can be done by phone for pap smear and colposcopy.",
-    "title": "Pap smear and colposcopy | Dr. Sanchari Pal",
-    "meta": "[Dummy] Meta description for Pap smear and colposcopy. This placeholder will be replaced with the reviewed text from the Google Sheet. It.",
+    "onlineNote": "Results review and follow-up planning by phone. Tests and colposcopy in person.",
+    "title": "Pap Smear & Colposcopy in Mumbai | Dr. Sanchari Pal",
+    "meta": "Cervical cancer screening with Pap smear and HPV test, and colposcopy after an abnormal result. Results explained clearly by Dr. Sanchari Pal.",
     "h1": "Pap smear and colposcopy",
-    "intro": "[Dummy] Intro for Pap smear and colposcopy. This placeholder will be replaced with the reviewed text from the Google Sheet. It is.",
-    "what_h": "[Dummy] What is pap smear and colposcopy?",
-    "what": "[Dummy] What it is. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so the layout, spacing and line length can be checked with a realistic amount of text. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so the layout, spacing and line length can be checked with a realistic amount of text. This placeholder will be replaced with the reviewed text from the Google.",
-    "signs_h": "[Dummy] Who this is for",
+    "intro": "Cervical cancer is one of the few cancers that can be prevented. Regular screening finds changes years before they turn into cancer.",
+    "what_h": "How cervical screening works",
+    "what": "A Pap smear collects cells from the cervix to look for abnormal changes. An HPV test checks for the virus that causes most cervical cancers, and is often done with the Pap smear. Both take a few minutes and are usually painless. If a result is abnormal, a colposcopy is the next step: the cervix is looked at closely with a magnifying instrument, and a small biopsy may be taken. Most abnormal changes can be treated simply in the clinic.",
+    "signs_h": "When to get screened",
     "signs": [
-      "[Dummy] Bullet point 1. This placeholder will be replaced with the reviewed.",
-      "[Dummy] Bullet point 2. This placeholder will be replaced with the reviewed.",
-      "[Dummy] Bullet point 3. This placeholder will be replaced with the reviewed.",
-      "[Dummy] Bullet point 4. This placeholder will be replaced with the reviewed."
+      "Every 3 years with a Pap smear from age 25, or as advised",
+      "Every 5 years with a combined Pap and HPV test from age 30",
+      "If you have bleeding after sex or between periods",
+      "If a previous result was abnormal"
     ],
-    "approach_h": "[Dummy] My approach",
-    "approach": "[Dummy] Approach. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so the layout, spacing and line length.",
+    "approach_h": "My approach",
+    "approach": "I explain each result clearly, because an abnormal Pap smear is common and usually not cancer. I follow established guidelines for what to do next.",
     "approach_points": [
-      "[Dummy] Treatment option 1. This placeholder will be replaced with the reviewed.",
-      "[Dummy] Treatment option 2. This placeholder will be replaced with the reviewed.",
-      "[Dummy] Treatment option 3. This placeholder will be replaced with the reviewed.",
-      "[Dummy] Treatment option 4. This placeholder will be replaced with the reviewed."
+      "Pap smear and HPV testing",
+      "Colposcopy with biopsy if needed",
+      "Treatment of pre-cancerous changes, such as LEEP",
+      "A follow-up schedule after treatment"
     ],
     "expect_h": "What to expect",
     "expect": [
-      "[Dummy] Step 1. This placeholder will be replaced with the reviewed text.",
-      "[Dummy] Step 2. This placeholder will be replaced with the reviewed text.",
-      "[Dummy] Step 3. This placeholder will be replaced with the reviewed text.",
-      "[Dummy] Step 4. This placeholder will be replaced with the reviewed text."
+      "Avoid your period, intercourse and vaginal creams for 48 hours before the test.",
+      "The test takes about 5 minutes.",
+      "Results in about a week.",
+      "Colposcopy, if needed, takes 10 to 20 minutes in the clinic."
     ],
     "online_h": "Phone consultation or clinic visit?",
-    "online_text": "[Dummy] Phone or clinic. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so the layout, spacing and line length.",
+    "online_text": "The test and colposcopy are done in person. If you have a result from elsewhere, I can review it by phone and advise what to do next.",
     "faqs": [
       {
-        "q": "[Dummy] Frequently asked question 1 about pap smear and colposcopy?",
-        "a": "[Dummy] Answer 1. This placeholder will be replaced with the reviewed text from the Google Sheet. It."
+        "q": "Does an abnormal Pap smear mean I have cancer?",
+        "a": "No. Most abnormal results show minor changes that often clear on their own or are easily treated."
       },
       {
-        "q": "[Dummy] Frequently asked question 2 about pap smear and colposcopy?",
-        "a": "[Dummy] Answer 2. This placeholder will be replaced with the reviewed text."
+        "q": "Is a Pap smear painful?",
+        "a": "Most women feel slight discomfort only, for a minute or two."
       },
       {
-        "q": "[Dummy] Frequently asked question 3 about pap smear and colposcopy?",
-        "a": "[Dummy] Answer 3. This placeholder will be replaced with the reviewed text."
+        "q": "I have had the HPV vaccine. Do I still need screening?",
+        "a": "Yes. The vaccine does not protect against all cancer-causing HPV types."
       },
       {
-        "q": "[Dummy] Frequently asked question 4 about pap smear and colposcopy?",
-        "a": "[Dummy] Answer 4. This placeholder will be replaced with the reviewed text from the Google."
+        "q": "When can I stop screening?",
+        "a": "Usually around 65, if previous results have been normal. I advise based on your history."
       }
     ],
     "related": [
@@ -2268,7 +2369,12 @@
       "well-woman-health-check",
       "menopause-care"
     ],
-    "keywords": []
+    "keywords": [
+      "Pap smear test Mumbai",
+      "colposcopy Mumbai",
+      "abnormal Pap smear"
+    ],
+    "reviewed": true
   },
   {
     "slug": "hpv-vaccination",
@@ -2276,52 +2382,53 @@
     "category": "womens-health",
     "schemaType": "MedicalTherapy",
     "online": "Partly",
-    "onlineNote": "[Dummy] Note on what can be done by phone for cervical cancer (hpv) vaccination.",
-    "title": "Cervical cancer (HPV) vaccination | Dr. Sanchari Pal",
-    "meta": "[Dummy] Meta description for Cervical cancer (HPV) vaccination. This placeholder will be replaced with the reviewed text from the Google Sheet. It.",
+    "onlineNote": "Advice by phone. Vaccine given in person.",
+    "title": "HPV Vaccine for Cervical Cancer in Mumbai | Dr. Sanchari Pal",
+    "meta": "HPV vaccination to protect against cervical cancer: the right age, number of doses and safety, explained by Dr. Sanchari Pal. Vaccination in Mumbai.",
     "h1": "Cervical cancer (HPV) vaccination",
-    "intro": "[Dummy] Intro for Cervical cancer (HPV) vaccination. This placeholder will be replaced with the reviewed text from the Google Sheet. It is.",
-    "what_h": "[Dummy] What is cervical cancer (hpv) vaccination?",
-    "what": "[Dummy] What it is. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so the layout, spacing and line length can be checked with a realistic amount of text. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so the layout, spacing and line length can be checked with.",
-    "signs_h": "[Dummy] Who this is for",
+    "intro": "The HPV vaccine protects against the virus types that cause most cervical cancers. It is safe and works best when given early.",
+    "what_h": "About the HPV vaccine",
+    "what": "Human papillomavirus (HPV) is a common infection passed through sexual contact. Persistent infection with high-risk types can lead to cervical cancer years later. The vaccine prevents infection with these types and is most effective when given before any sexual contact. Girls aged 9 to 14 need two doses; older girls and women need three. Vaccines are available in India, including an Indian-made vaccine.",
+    "signs_h": "Who should get vaccinated",
     "signs": [
-      "[Dummy] Bullet point 1. This placeholder will be replaced with the reviewed.",
-      "[Dummy] Bullet point 2. This placeholder will be replaced with the reviewed.",
-      "[Dummy] Bullet point 3. This placeholder will be replaced with the reviewed.",
-      "[Dummy] Bullet point 4. This placeholder will be replaced with the reviewed."
+      "Girls aged 9 to 14: two doses, 6 to 12 months apart",
+      "Girls and young women aged 15 to 26: three doses, at 0, 2 and 6 months",
+      "Some women up to 45, after discussion",
+      "Boys, who can also be vaccinated to protect against other HPV cancers"
     ],
-    "approach_h": "[Dummy] My approach",
-    "approach": "[Dummy] Approach. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so the.",
+    "approach_h": "My approach",
+    "approach": "HPV vaccines differ in how many types of HPV they protect against. I explain the options available in India, help you choose, and keep a record of the dose schedule.",
     "approach_points": [
-      "[Dummy] Treatment option 1. This placeholder will be replaced with the reviewed.",
-      "[Dummy] Treatment option 2. This placeholder will be replaced with the reviewed.",
-      "[Dummy] Treatment option 3. This placeholder will be replaced with the reviewed."
+      "Quadrivalent vaccines protect against 4 HPV types (6, 11, 16 and 18). Types 16 and 18 cause most cervical cancers, and 6 and 11 cause genital warts. Examples are Gardasil and the Indian-made Cervavac.",
+      "The nonavalent vaccine, Gardasil 9, protects against 9 types: the same 4, plus 5 more cancer-causing types (31, 33, 45, 52 and 58). It covers a larger share of cervical cancers.",
+      "Vaccination in the clinic",
+      "A reminder for the next dose"
     ],
     "expect_h": "What to expect",
     "expect": [
-      "[Dummy] Step 1. This placeholder will be replaced with the reviewed text.",
-      "[Dummy] Step 2. This placeholder will be replaced with the reviewed text.",
-      "[Dummy] Step 3. This placeholder will be replaced with the reviewed text.",
-      "[Dummy] Step 4. This placeholder will be replaced with the reviewed text."
+      "A short consultation.",
+      "The injection in the upper arm.",
+      "A 15-minute wait afterwards.",
+      "The next dose as scheduled."
     ],
     "online_h": "Phone consultation or clinic visit?",
-    "online_text": "[Dummy] Phone or clinic. This placeholder will be replaced with the reviewed text from the Google.",
+    "online_text": "Questions about the vaccine can be answered by phone. The vaccine itself is given in person.",
     "faqs": [
       {
-        "q": "[Dummy] Frequently asked question 1 about cervical cancer (hpv) vaccination?",
-        "a": "[Dummy] Answer 1. This placeholder will be replaced with the reviewed text from the Google Sheet. It is."
+        "q": "Is the HPV vaccine safe?",
+        "a": "Yes. Millions of doses have been given worldwide. Side effects are usually mild, such as a sore arm."
       },
       {
-        "q": "[Dummy] Frequently asked question 2 about cervical cancer (hpv) vaccination?",
-        "a": "[Dummy] Answer 2. This placeholder will be replaced with the reviewed text."
+        "q": "Does the vaccine replace Pap smears?",
+        "a": "No. Regular screening is still needed from age 25 or 30."
       },
       {
-        "q": "[Dummy] Frequently asked question 3 about cervical cancer (hpv) vaccination?",
-        "a": "[Dummy] Answer 3. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so the."
+        "q": "Is it too late if I am already sexually active?",
+        "a": "The vaccine can still help, though it is most effective before exposure. We can discuss whether it is worthwhile for you."
       },
       {
-        "q": "[Dummy] Frequently asked question 4 about cervical cancer (hpv) vaccination?",
-        "a": "[Dummy] Answer 4. This placeholder will be replaced with the reviewed text from the."
+        "q": "How many doses are needed?",
+        "a": "Two doses for girls aged 9 to 14, and three doses from age 15."
       }
     ],
     "related": [
@@ -2329,7 +2436,12 @@
       "adolescent-gynaecology",
       "well-woman-health-check"
     ],
-    "keywords": []
+    "keywords": [
+      "HPV vaccine Mumbai",
+      "cervical cancer vaccine age",
+      "HPV vaccine for girls"
+    ],
+    "reviewed": true
   },
   {
     "slug": "safe-confidential-mtp",
@@ -2337,59 +2449,59 @@
     "category": "womens-health",
     "schemaType": "MedicalTherapy",
     "online": "Partly",
-    "onlineNote": "[Dummy] Note on what can be done by phone for safe and confidential mtp (abortion care).",
-    "title": "Safe and confidential MTP (abortion care) | Dr. Sanchari Pal",
-    "meta": "[Dummy] Meta description for Safe and confidential MTP (abortion care). This placeholder will be replaced with the reviewed text from the Google.",
-    "h1": "Safe and confidential MTP (abortion care)",
-    "intro": "[Dummy] Intro for Safe and confidential MTP (abortion care). This placeholder will be replaced with the.",
-    "what_h": "[Dummy] What is safe and confidential mtp (abortion care)?",
-    "what": "[Dummy] What it is. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so the layout, spacing and line length can be checked with a realistic amount of text. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so the layout, spacing and line length can be checked with a realistic amount of text. This placeholder will be replaced with.",
-    "signs_h": "[Dummy] Who this is for",
+    "onlineNote": "Counselling only by phone. Under India's telemedicine rules, abortion medicines cannot be prescribed in a teleconsultation, so treatment is in person.",
+    "title": "Safe & Confidential MTP in Mumbai | Dr. Sanchari Pal",
+    "meta": "Safe, legal and confidential medical termination of pregnancy (MTP) under the MTP Act, with counselling and follow-up. Dr. Sanchari Pal, Mumbai.",
+    "h1": "Safe and confidential MTP",
+    "intro": "If you are facing an unplanned pregnancy, you deserve accurate information, respectful care and complete confidentiality.",
+    "what_h": "Abortion care in India",
+    "what": "Medical termination of pregnancy (MTP) is legal in India under the MTP Act. Termination is permitted up to 20 weeks on the opinion of one registered doctor, and up to 24 weeks for certain categories of women with the opinion of two doctors. It applies to both married and unmarried women. In early pregnancy it can be done with medicines; later, or if preferred, with a short procedure. Your identity is protected by law.",
+    "signs_h": "What I offer",
     "signs": [
-      "[Dummy] Bullet point 1. This placeholder will be replaced with the reviewed.",
-      "[Dummy] Bullet point 2. This placeholder will be replaced with the reviewed.",
-      "[Dummy] Bullet point 3. This placeholder will be replaced with the reviewed.",
-      "[Dummy] Bullet point 4. This placeholder will be replaced with the reviewed.",
-      "[Dummy] Bullet point 5. This placeholder will be replaced with the reviewed."
+      "Confidential counselling on all your options",
+      "Medical abortion with tablets in early pregnancy",
+      "Surgical abortion (vacuum aspiration) when needed",
+      "Follow-up to make sure the process is complete",
+      "Contraception advice afterwards"
     ],
-    "approach_h": "[Dummy] My approach",
-    "approach": "[Dummy] Approach. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so the layout, spacing and line length can be checked with a realistic amount of text. This placeholder.",
+    "approach_h": "My approach",
+    "approach": "I provide care in line with the MTP Act and its rules. I confirm the pregnancy and its duration with a scan, explain the options and their safety, and support you through the process without judgement.",
     "approach_points": [
-      "[Dummy] Treatment option 1. This placeholder will be replaced with the reviewed.",
-      "[Dummy] Treatment option 2. This placeholder will be replaced with the reviewed.",
-      "[Dummy] Treatment option 3. This placeholder will be replaced with the reviewed.",
-      "[Dummy] Treatment option 4. This placeholder will be replaced with the reviewed.",
-      "[Dummy] Treatment option 5. This placeholder will be replaced with the reviewed."
+      "Confirmation of pregnancy and duration by ultrasound",
+      "Discussion of medical and surgical options",
+      "Consent taken privately",
+      "Follow-up visit",
+      "Contraception planning"
     ],
     "expect_h": "What to expect",
     "expect": [
-      "[Dummy] Step 1. This placeholder will be replaced with the reviewed text.",
-      "[Dummy] Step 2. This placeholder will be replaced with the reviewed text.",
-      "[Dummy] Step 3. This placeholder will be replaced with the reviewed text.",
-      "[Dummy] Step 4. This placeholder will be replaced with the reviewed text."
+      "Consultation and ultrasound.",
+      "Choice of method and consent.",
+      "Treatment: medicines over 1 to 2 days, or a short procedure.",
+      "Follow-up after about 2 weeks."
     ],
     "online_h": "Phone consultation or clinic visit?",
-    "online_text": "[Dummy] Phone or clinic. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so the layout, spacing and line length can.",
+    "online_text": "You can call for confidential counselling and information. Under India's Telemedicine Practice Guidelines, medicines for abortion cannot be prescribed through a teleconsultation, so treatment requires an in-person visit.",
     "faqs": [
       {
-        "q": "[Dummy] Frequently asked question 1 about safe and confidential mtp (abortion care)?",
-        "a": "[Dummy] Answer 1. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so."
+        "q": "Is abortion legal in India?",
+        "a": "Yes. Under the MTP Act, termination is legal up to 20 weeks, and up to 24 weeks in certain circumstances."
       },
       {
-        "q": "[Dummy] Frequently asked question 2 about safe and confidential mtp (abortion care)?",
-        "a": "[Dummy] Answer 2. This placeholder will be replaced with the reviewed text from the Google Sheet."
+        "q": "Do I need my husband's or parents' consent?",
+        "a": "An adult woman's own consent is enough. For girls under 18, a guardian's consent is needed, and under the POCSO Act the doctor must inform the police. If the girl and her guardian ask, her name and identity are not included in that report (Supreme Court ruling, 2022)."
       },
       {
-        "q": "[Dummy] Frequently asked question 3 about safe and confidential mtp (abortion care)?",
-        "a": "[Dummy] Answer 3. This placeholder will be replaced with the reviewed text."
+        "q": "Will my information be kept private?",
+        "a": "Yes. The law requires that your details are kept confidential."
       },
       {
-        "q": "[Dummy] Frequently asked question 4 about safe and confidential mtp (abortion care)?",
-        "a": "[Dummy] Answer 4. This placeholder will be replaced with the reviewed text."
+        "q": "Will abortion affect my future fertility?",
+        "a": "A safe, legal abortion done properly does not affect future fertility."
       },
       {
-        "q": "[Dummy] Frequently asked question 5 about safe and confidential mtp (abortion care)?",
-        "a": "[Dummy] Answer 5. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so the layout."
+        "q": "Can I buy abortion pills from a chemist?",
+        "a": "Taking them without medical supervision can be dangerous. Pills should only be used after a doctor confirms the pregnancy and its duration."
       }
     ],
     "related": [
@@ -2397,7 +2509,12 @@
       "copper-t-insertion",
       "well-woman-health-check"
     ],
-    "keywords": []
+    "keywords": [
+      "safe abortion Mumbai",
+      "MTP clinic Mumbai",
+      "confidential abortion doctor"
+    ],
+    "reviewed": true
   },
   {
     "slug": "well-woman-health-check",
@@ -2405,49 +2522,49 @@
     "category": "womens-health",
     "schemaType": "MedicalTherapy",
     "online": "Partly",
-    "onlineNote": "[Dummy] Note on what can be done by phone for women's health check-up.",
-    "title": "Women's health check-up | Dr. Sanchari Pal",
-    "meta": "[Dummy] Meta description for Women's health check-up. This placeholder will be replaced with the reviewed text from the Google Sheet. It is.",
+    "onlineNote": "Planning and results review by phone. Examination and screening tests in person.",
+    "title": "Women's Health Check-Up in Mumbai | Dr. Sanchari Pal",
+    "meta": "A yearly women's health check-up: breast and pelvic exam, Pap smear, BP, sugar, thyroid, bone health and vaccines, planned for your age. Mumbai clinic.",
     "h1": "Women's health check-up",
-    "intro": "[Dummy] Intro for Women's health check-up. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so the layout, spacing.",
-    "what_h": "[Dummy] What is women's health check-up?",
-    "what": "[Dummy] What it is. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so the layout, spacing and line length can be checked with a realistic amount of text. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so the layout, spacing and line length can be checked with a realistic.",
-    "signs_h": "[Dummy] Who this is for",
+    "intro": "A regular check-up catches problems early, often before you notice any symptoms. It is also a chance to ask questions you may have been putting off.",
+    "what_h": "What a check-up includes",
+    "what": "A women's health check-up is planned around your age and history. It usually includes a discussion of periods, contraception and any symptoms, a breast and pelvic examination, cervical screening when due, and tests for blood pressure, sugar, thyroid, cholesterol and anaemia. From the 40s, mammography and, later, bone density are added. It is also a good time to update vaccines such as HPV and rubella.",
+    "signs_h": "A check-up is useful",
     "signs": [
-      "[Dummy] Bullet point 1. This placeholder will be replaced with the reviewed.",
-      "[Dummy] Bullet point 2. This placeholder will be replaced with the reviewed.",
-      "[Dummy] Bullet point 3. This placeholder will be replaced with the reviewed.",
-      "[Dummy] Bullet point 4. This placeholder will be replaced with the reviewed."
+      "Once a year from your early 20s",
+      "Before planning a pregnancy",
+      "Around perimenopause and menopause",
+      "If you have a family history of breast, ovarian or bowel cancer"
     ],
-    "approach_h": "[Dummy] My approach",
-    "approach": "[Dummy] Approach. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here so the layout.",
+    "approach_h": "My approach",
+    "approach": "I tailor the check-up to your age and risk factors, so you have the tests you need and not unnecessary ones.",
     "approach_points": [
-      "[Dummy] Treatment option 1. This placeholder will be replaced with the reviewed.",
-      "[Dummy] Treatment option 2. This placeholder will be replaced with the reviewed.",
-      "[Dummy] Treatment option 3. This placeholder will be replaced with the reviewed.",
-      "[Dummy] Treatment option 4. This placeholder will be replaced with the reviewed.",
-      "[Dummy] Treatment option 5. This placeholder will be replaced with the reviewed."
+      "Breast and pelvic examination",
+      "Pap smear and HPV testing when due",
+      "Blood tests: haemoglobin, sugar, thyroid, lipid profile (cholesterol), liver and kidney function, vitamin D, and heart-risk markers when age-appropriate",
+      "Mammogram and bone density when age-appropriate",
+      "Vaccination review"
     ],
     "expect_h": "What to expect",
     "expect": [
-      "[Dummy] Step 1. This placeholder will be replaced with the reviewed text.",
-      "[Dummy] Step 2. This placeholder will be replaced with the reviewed text.",
-      "[Dummy] Step 3. This placeholder will be replaced with the reviewed text."
+      "A consultation and examination.",
+      "Tests on the same day or soon after.",
+      "A results review and a simple plan for the next year."
     ],
     "online_h": "Phone consultation or clinic visit?",
-    "online_text": "[Dummy] Phone or clinic. This placeholder will be replaced with the reviewed text from the Google Sheet. It is.",
+    "online_text": "You can plan the check-up or review results by phone. The examination and screening tests are done in person.",
     "faqs": [
       {
-        "q": "[Dummy] Frequently asked question 1 about women's health check-up?",
-        "a": "[Dummy] Answer 1. This placeholder will be replaced with the reviewed text from."
+        "q": "How often should I have a check-up?",
+        "a": "Once a year for most women, or as advised based on your history."
       },
       {
-        "q": "[Dummy] Frequently asked question 2 about women's health check-up?",
-        "a": "[Dummy] Answer 2. This placeholder will be replaced with the reviewed text from the Google Sheet. It is here."
+        "q": "Do I need a check-up if I feel healthy?",
+        "a": "Yes. Many conditions, such as high BP, diabetes, thyroid problems and early cervical changes, have no symptoms at first."
       },
       {
-        "q": "[Dummy] Frequently asked question 3 about women's health check-up?",
-        "a": "[Dummy] Answer 3. This placeholder will be replaced with the reviewed text."
+        "q": "At what age should I start mammograms?",
+        "a": "Usually from 40, or earlier if you have a strong family history."
       }
     ],
     "related": [
@@ -2456,6 +2573,11 @@
       "hpv-vaccination",
       "preconception-counselling"
     ],
-    "keywords": []
+    "keywords": [
+      "women health check up Mumbai",
+      "annual gynaecology check up",
+      "well woman check"
+    ],
+    "reviewed": true
   }
 ]

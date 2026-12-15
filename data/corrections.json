@@ -67,5 +67,153 @@
   "repeated-ivf-failure.faq3_a": {
     "from": "Many are not supported by good evidence and can be costly. I recommend only tests and treatments with a clear reason.If at all, there is an immunological mismatch, relevat treatments may be advised.",
     "to": "Many are not supported by good evidence and can be costly. I recommend only tests and treatments with a clear reason. If an immunological cause is found, specific treatment may be advised."
+  },
+  "laparoscopic-surgery.faq1_a": {
+    "from": "Most women go home within a day and return to light work in one to two weeks. Recovery after hysteroscopy is usually within a few hours or one day at most. Rarely, may take more than a day. Most patients get the procedure done under Dr. Pal's care and are discharged within 1/2 hours follwing the procedure.",
+    "to": "After laparoscopy, most women go home within a day and return to light work in one to two weeks. After hysteroscopy, most women go home within a few hours of the procedure; rarely, recovery takes more than a day."
+  },
+  "laparoscopic-surgery.faq5_a": {
+    "from": "It depends on the operation. After hysteroscopy, often in the next cycle. After a myomectomy, usually after a 3-4 months.",
+    "to": "It depends on the operation. After hysteroscopy, often in the next cycle. After a myomectomy, usually after 3 to 4 months."
+  },
+  "endometriosis-treatment.what": {
+    "from": "Endometriosis is a condition in which tissue similar to the lining of the womb grows outside it, on the ovaries, tubes, pelvic lining or bowel. It causes inflammation, scarring and pain, and can affect fertility. Ovarian cysts filled with old blood, called endometriomas or chocolate cysts, are one form of it. Often, the endometriosis extends to organs outside the ovaries wherein pelvic ligaments, intestines and even bladder and ureters might be involved. This is called Grade 4 endometriosis.",
+    "to": "Endometriosis is a condition in which tissue similar to the lining of the womb grows outside it, on the ovaries, tubes, pelvic lining or bowel. It causes inflammation, scarring and pain, and can affect fertility. Ovarian cysts filled with old blood, called endometriomas or chocolate cysts, are one form of it. Often, endometriosis spreads beyond the ovaries to the pelvic ligaments, the bowel, and even the bladder and ureters. This is called deep endometriosis; the most advanced form is stage 4 endometriosis."
+  },
+  "endometriosis-treatment.approach_points": {
+    "from": "• Detailed history, examination and ultrasound particularly endometriosis mapping with a 3D ultrasound.\n• Pain relief and hormonal treatment to control symptoms\n• Laparoscopic excision of endometriosis and cysts when needed\n• Fertility-focused care, including IVF when appropriate\n• Long-term follow-up, since endometriosis can come back",
+    "to": "• Detailed history, examination and ultrasound, including endometriosis mapping with a 3D ultrasound\n• Pain relief and hormonal treatment to control symptoms\n• Laparoscopic excision of endometriosis and cysts when needed\n• Fertility-focused care, including IVF when appropriate\n• Long-term follow-up, since endometriosis can come back"
+  },
+  "endometriosis-treatment.faq1_a": {
+    "from": "Complete excision of endometriotic deposits by an experienced endometriosis surgeon in cases of deep endometriosis often result in long term relief. There is no permanent cure, but symptoms can be well controlled with medicines and, when needed, surgery.",
+    "to": "There is no permanent cure, but symptoms can be well controlled with medicines and, when needed, surgery. In deep endometriosis, complete removal of all endometriosis deposits by an experienced endometriosis surgeon often gives long-term relief."
+  },
+  "endometriosis-treatment.faq3_a": {
+    "from": "Not always. A diagnosis can often be made from symptoms, examination and ultrasound particularly 3D endometriosis mapping, and treatment can start without surgery.",
+    "to": "Not always. A diagnosis can often be made from symptoms, examination and ultrasound, particularly 3D endometriosis mapping, and treatment can start without surgery."
+  },
+  "adenomyosis-treatment.approach_points": {
+    "from": "• Pain relief and medicines to reduce bleeding\n• Hormonal tablets that shrink the lining and reduce pain\n• The Mirena IUD, which is often very effective\n• Fertility planning, since adenomyosis can affect implantation\nI have published the FIRST INDIAN STUDY on a novel uterus preserving procedure called MICROWAVE ABLATION OF ADENOMYOSIS where I use thermal energy to burn the actve adenomyotic tissue without causing any damage to the normal uterine tissue. I have published a study where this procedure and its beneficial outcomes have benefitted over 500 patients.\nAdenomyomectomy, which means cutting out the diseased adenomyotic tissue from the normal uterus.\n• Hysterectomy for severe symptoms when family is complete",
+    "to": "• Pain relief and medicines to reduce bleeding\n• Hormonal tablets that shrink the lining and reduce pain\n• The Mirena IUD, which is often very effective\n• Fertility planning, since adenomyosis can affect implantation\n• Microwave ablation of adenomyosis: a uterus-preserving procedure that uses heat to destroy the affected adenomyosis tissue without damaging the normal uterine muscle. I published the first Indian study on this procedure, and more than 500 patients have benefited from it.\n• Adenomyomectomy: surgically removing the diseased adenomyosis tissue while keeping the uterus\n• Hysterectomy for severe symptoms when family is complete"
+  },
+  "adenomyosis-treatment.expect": {
+    "from": "1. Review of symptoms and scan with adenomyosis mapping or MRI.\n2. Blood test for anaemia.\n3. A treatment plan and follow-up after 3 months.",
+    "to": "1. Review of your symptoms, and a scan with adenomyosis mapping or an MRI.\n2. Blood test for anaemia.\n3. A treatment plan and follow-up after 3 months."
+  },
+  "adenomyosis-treatment.faq4_a": {
+    "from": "Not usually as a first step. Many women do well with medicines or the Mirena IUD. For those requiring surgery, microwave ablation and adenomyomectomy works very well when done by an experienced surgeon.",
+    "to": "Not usually as a first step. Many women do well with medicines or the Mirena IUD. For women who need surgery, microwave ablation and adenomyomectomy work very well in experienced hands, and both keep the uterus."
+  },
+  "pcos-management.what": {
+    "from": "Polycystic ovary syndrome (PCOS, also called PCOD, recently termed as polyendocrine metabolic ovarian syndrome or PMOS) is diagnosed when a woman has at least two of three features: irregular or absent ovulation, signs of high male hormones such as acne or excess hair, and ovaries with many small follicles on ultrasound. It is often linked to insulin resistance, which raises the long-term risk of diabetes, high cholesterol and heart disease. PCOS looks different in each woman, so treatment should be individualised.",
+    "to": "Polycystic ovary syndrome (PCOS, also called PCOD, and recently renamed polyendocrine metabolic ovarian syndrome, or PMOS) is diagnosed when a woman has at least two of three features: irregular or absent ovulation, signs of high male hormones such as acne or excess hair, and ovaries with many small follicles on ultrasound. It is often linked to insulin resistance, which raises the long-term risk of diabetes, high cholesterol and heart disease. PCOS looks different in each woman, so treatment should be individualised."
+  },
+  "pcos-management.approach_points": {
+    "from": "• Realistic diet and activity changes that fit Indian lifestyles\nOptimising the insulin resistance with the help of medications like Metformin, low glycemic index food, additionally 10% weight loss.\n• Hormonal treatment to regulate periods and improve acne and hair growth\n• Metformin where insulin resistance is significant\n• Ovulation induction (such as letrozole) when you want to conceive\n• Screening for diabetes, cholesterol and thyroid",
+    "to": "• Realistic diet and activity changes that fit Indian lifestyles\n• Improving insulin resistance with medicines such as metformin, low glycaemic index food and, where needed, losing about 10% of body weight\n• Hormonal treatment to regulate periods and improve acne and hair growth\n• Ovulation induction (such as letrozole) when you want to conceive\n• Screening for diabetes, cholesterol and thyroid"
+  },
+  "pcos-management.faq5_a": {
+    "from": "New terminology: PMOS, mention the same. ",
+    "to": "Yes, the two names are used for the same condition in India. In 2026 an international consensus renamed it polyendocrine metabolic ovarian syndrome (PMOS), because it affects hormones and metabolism throughout the body, not just the ovaries. You may see all three names."
+  },
+  "3d-4d-ultrasound.signs": {
+    "from": "• A closer look at a finding on a routine pregnancy scan\n• Suspected uterine anomalies, such as a septum, unicornuate and bicornuate uterus.\n• Fibroid and adenomyosis assessment before treatment.\nAdenomyosis and endometriosis mapping on ultrasound.\n• Recurrent miscarriage or infertility evaluation\n• Complex ovarian cysts",
+    "to": "• A closer look at a finding on a routine pregnancy scan\n• Suspected uterine anomalies, such as a septate, unicornuate or bicornuate uterus\n• Fibroid and adenomyosis assessment before treatment\n• Adenomyosis and endometriosis mapping\n• Recurrent miscarriage or infertility evaluation\n• Complex ovarian cysts"
+  },
+  "3d-4d-ultrasound.approach_points": {
+    "from": "• Detailed scans by experienced pelvic sonologists.\n• Results explained in clear language\n• A treatment plan based on what the scan shows",
+    "to": "• Detailed scans by experienced pelvic sonologists\n• Results explained in clear language\n• A treatment plan based on what the scan shows"
+  },
+  "3d-4d-ultrasound.expect": {
+    "from": "1. No special preparation for most pregnancy or gynecological scans.\n2. The scan takes about 20 to 40 minutes, can take more if it involves an extensive .\n3. Images and a report on the same day.",
+    "to": "1. No special preparation for most pregnancy or gynaecological scans.\n2. The scan takes about 20 to 40 minutes, or longer for detailed endometriosis or adenomyosis mapping.\n3. Images and a report on the same day."
+  },
+  "transvaginal-ultrasound.signs": {
+    "from": "• Confirming and dating early pregnancy\n• Follicle monitoring during fertility treatment\n• Checking the uterine lining and polyps\n• Assessing ovarian cysts and PCOS\n• Abnormal bleeding or pelvic pain\nAssessing endometriosis and adenomyosis, fibroids, complex uterine anomalies, MRKH syndrome.\n• Checking the position of an IUD",
+    "to": "• Confirming and dating early pregnancy\n• Follicle monitoring during fertility treatment\n• Checking the uterine lining and polyps\n• Assessing ovarian cysts and PCOS\n• Abnormal bleeding or pelvic pain\n• Assessing endometriosis, adenomyosis, fibroids and complex uterine anomalies, including MRKH syndrome\n• Checking the position of an IUD"
+  },
+  "transvaginal-ultrasound.approach_points": {
+    "from": "• Done with an empty bladder\n• Takes 10 to 15 minutes, if I am doing a complete and thorough pelvic mapping for endometriosis and adenomyosis, it might take upto 30 minutes.\n• Findings explained straight away",
+    "to": "• Done with an empty bladder\n• Takes 10 to 15 minutes, or up to 30 minutes for complete pelvic mapping for endometriosis and adenomyosis\n• Findings explained straight away"
+  },
+  "transvaginal-ultrasound.faq3_a": {
+    "from": "We discuss this first. /it can be done and is the best modality to diagnose problems in the female pelvis. however, if you are uncomfortable, an abdominal or other scan can be used instead.",
+    "to": "We discuss this first. A transvaginal scan can be done and is the best way to see problems in the pelvis clearly. If you are not comfortable with it, an abdominal or other scan can be used instead."
+  },
+  "3d-pelvic-scan-fibroid-mapping.what": {
+    "from": "A 3D pelvic ultrasound creates a three-dimensional image of the uterus, showing the outline of the cavity and the outer surface together. Fibroid mapping records the number, size and position of each fibroid, including how far it reaches into the cavity or the wall. This guides the choice between medicines, hysteroscopic removal and laparoscopic myomectomy. It also helps tell a septate uterus from other shape differences, and assess adenomyosis. Helps to diagnose unicornuate, bicornuate uterus.",
+    "to": "A 3D pelvic ultrasound creates a three-dimensional image of the uterus, showing the outline of the cavity and the outer surface together. Fibroid mapping records the number, size and position of each fibroid, including how far it reaches into the cavity or the wall. This guides the choice between medicines, hysteroscopic removal and laparoscopic myomectomy. It also helps tell a septate uterus from other shape differences, such as a unicornuate or bicornuate uterus, and assess adenomyosis."
+  },
+  "3d-pelvic-scan-fibroid-mapping.faq2_a": {
+    "from": "Fibroids inside the cavity often cause heavy bleeding and fertility problems and can be removed hysteroscopically. Others may need laparoscopic removal or a combination of both hysteroscopy and laparoscopy. Smaller fibroids located outside the uterine cavity mostly require no treatment, only observation suffices.",
+    "to": "Fibroids inside the cavity often cause heavy bleeding and fertility problems and can be removed hysteroscopically. Others may need laparoscopic removal, or a combination of hysteroscopy and laparoscopy. Smaller fibroids outside the cavity usually need no treatment, only regular check-ups."
+  },
+  "contraception-family-planning.meta": {
+    "from": "Find the right birth control for you: barrier methods like condoms, pills, IUDs, injections, emergency contraception and permanent options. Confidential phone consults across India.",
+    "to": "Find the right birth control for you: condoms, pills, IUDs, injections, emergency contraception and permanent options. Confidential phone consults."
+  },
+  "contraception-family-planning.signs": {
+    "from": "• Want to start or change contraception\n• Have side effects from your current method\n• Have a medical condition and are unsure what is safe\n• Need emergency contraception\n• Have completed your family and are considering permanent options\n• Want to space pregnancies after delivery\nGynecological conditions like PCOS which is often wel controlled with COC pills, progesterone therapy for adenomyosis, thick endometrium etc.",
+    "to": "• Want to start or change contraception\n• Have side effects from your current method\n• Have a medical condition and are unsure what is safe\n• Need emergency contraception\n• Have completed your family and are considering permanent options\n• Want to space pregnancies after delivery\n• Have a condition such as PCOS, adenomyosis or a thickened womb lining, where the pill or progesterone is also used as treatment"
+  },
+  "contraception-family-planning.approach_points": {
+    "from": "• Combined and progestogen-only pills\n• Copper T and the Mirena hormonal IUD\n• Contraceptive injections\n• Emergency contraception\n• Tubal ligation and information on vasectomy\n• Contraception after childbirth and while breastfeeding\nBarrier methods like condoms and female condoms.",
+    "to": "• Combined and progestogen-only pills\n• Copper T and the Mirena hormonal IUD\n• Contraceptive injections\n• Emergency contraception\n• Tubal ligation and information on vasectomy\n• Contraception after childbirth and while breastfeeding\n• Barrier methods, such as male and female condoms"
+  },
+  "mirena-insertion.signs": {
+    "from": "• Long-term, low-maintenance contraception\n• Lighter, less painful periods\n• Treatment for adenomyosis or heavy bleeding without surgery\n• Womb protection while on hormone therapy for menopause\nThickened endometrium linin causing heavy bleeding and you want to avoid the side effects of oral hormones, particularly Progesterone.",
+    "to": "• Long-term, low-maintenance contraception\n• Lighter, less painful periods\n• Treatment for adenomyosis or heavy bleeding without surgery\n• Womb protection while on hormone therapy for menopause\n• A thickened womb lining causing heavy bleeding, when you want to avoid the side effects of progesterone tablets\n• Hormonal suppression after surgery for endometriosis or adenomyosis"
+  },
+  "adolescent-gynaecology.what": {
+    "from": "Adolescent gynaecology focuses on girls from their first period through their late teens. Common concerns include periods that have not started, irregular or very heavy periods, painful periods, PCOS, acne and excess hair, weight changes, vaginal discharge, and questions about puberty and body changes. It also includes prevention, such as HPV vaccination and healthy habits, and age-appropriate information about relationships and safety.",
+    "to": "Adolescent gynaecology focuses on girls from their first period through their late teens. Common concerns include periods that have not started, irregular or very heavy periods, painful periods, PCOS, acne and excess hair, weight changes, vaginal discharge, and questions about puberty and body changes. It also includes prevention, such as HPV vaccination and healthy habits, and age-appropriate information about relationships and safety. Very heavy periods in a young girl are sometimes the first sign of a bleeding disorder, such as von Willebrand disease, that has not been diagnosed yet."
+  },
+  "adolescent-gynaecology.signs": {
+    "from": "• Has not had a period by age 15\n• Has periods that are very heavy, last more than 7 days or come too often\n• Misses school because of period pain\n• Has irregular periods two years after starting\n• Has acne, excess hair or rapid weight gain\n• Has questions she is not comfortable asking at home",
+    "to": "• Has not had a period by age 15\n• Has periods that are very heavy, last more than 7 days or come too often\n• Has very heavy periods from her first period, or bruises or bleeds easily, which can point to an undiagnosed bleeding disorder\n• Misses school because of period pain\n• Has irregular periods two years after starting\n• Has acne, excess hair or rapid weight gain\n• Has questions she is not comfortable asking at home"
+  },
+  "adolescent-gynaecology.faq3_a": {
+    "from": "Much more elaboartion required on the HPV vaccination. First dose, timing of the total of 3 dose. the different injection tupes and which works best. Gardasil vs octaalent vs the new nonavalent",
+    "to": "Ideally between 9 and 14, before any sexual contact. At this age, two doses given 6 to 12 months apart are enough. From 15 years, three doses are needed, at 0, 2 and 6 months. The government programme now also offers a free single dose to girls aged 14. My HPV vaccination page explains the different vaccines."
+  },
+  "adolescent-gynaecology.faq4_a": {
+    "from": "Mention menstruation problems in young girls due to undiagnosed bleeding disorders.",
+    "to": "Yes, for part of the consultation, while keeping parents involved as appropriate."
+  },
+  "menopause-care.what": {
+    "from": "Mention evidence backed exat Indian range of menopause",
+    "to": "Menopause is your last period, confirmed after 12 months without one. In India it happens earlier than in Western countries: studies put the average age at about 46 years (46.2 in the Indian Menopause Society's nationwide survey), compared with about 51 in the West. The years before, called perimenopause, often bring irregular periods and the first symptoms. Falling oestrogen can cause hot flushes, night sweats, poor sleep, mood changes, vaginal dryness and bladder symptoms, and increases the long-term risk of osteoporosis and heart disease. Menopause before 40 needs specific evaluation."
+  },
+  "menopause-care.signs": {
+    "from": "• Hot flushes and night sweats\n• Sleep problems, low mood or anxiety\n• Irregular or heavy periods in perimenopause\nWeight gain, particularly in increased belly fat.\n• Vaginal dryness and pain during sex\n• Joint aches\n• Frequent urination or urine leaks",
+    "to": "• Hot flushes and night sweats\n• Sleep problems, low mood or anxiety\n• Irregular or heavy periods in perimenopause\n• Weight gain, especially around the belly\n• Vaginal dryness and pain during sex\n• Joint aches\n• Frequent urination or urine leaks"
+  },
+  "hpv-vaccination.signs": {
+    "from": "Mention dose of vaccine: 0,2 and 6 months.",
+    "to": "• Girls aged 9 to 14: two doses, 6 to 12 months apart\n• Girls and young women aged 15 to 26: three doses, at 0, 2 and 6 months\n• Some women up to 45, after discussion\n• Boys, who can also be vaccinated to protect against other HPV cancers"
+  },
+  "hpv-vaccination.approach_h": {
+    "from": "Mention vacccine types quadravalent, octavalent, nonavalent. Explian the same in simpler terms.",
+    "to": "My approach"
+  },
+  "hpv-vaccination.approach": {
+    "from": "I explain the vaccine and answer questions from both parents and girls, and keep a record of the dose schedule.",
+    "to": "HPV vaccines differ in how many types of HPV they protect against. I explain the options available in India, help you choose, and keep a record of the dose schedule."
+  },
+  "hpv-vaccination.approach_points": {
+    "from": "• Advice on the right vaccine and schedule\n• Vaccination in the clinic\n• A reminder for the next dose",
+    "to": "• Quadrivalent vaccines protect against 4 HPV types (6, 11, 16 and 18). Types 16 and 18 cause most cervical cancers, and 6 and 11 cause genital warts. Examples are Gardasil and the Indian-made Cervavac.\n• The nonavalent vaccine, Gardasil 9, protects against 9 types: the same 4, plus 5 more cancer-causing types (31, 33, 45, 52 and 58). It covers a larger share of cervical cancers.\n• Vaccination in the clinic\n• A reminder for the next dose"
+  },
+  "safe-confidential-mtp.faq2_a": {
+    "from": "An adult woman's own consent is enough. For girls under 18, a guardian's consent is required. Girls under 18 who get pregnant, POCSO has to be informed.",
+    "to": "An adult woman's own consent is enough. For girls under 18, a guardian's consent is needed, and under the POCSO Act the doctor must inform the police. If the girl and her guardian ask, her name and identity are not included in that report (Supreme Court ruling, 2022)."
+  },
+  "well-woman-health-check.approach_points": {
+    "from": "• Breast and pelvic examination\n• Pap smear and HPV testing when due\n• Blood tests: haemoglobin, sugar, thyroid, cholesterol, liver and kidney function tests, lipid profile, cardiac risk markers in the appropriate age group, vitamin D\n• Mammogram and bone density when age-appropriate\n• Vaccination review",
+    "to": "• Breast and pelvic examination\n• Pap smear and HPV testing when due\n• Blood tests: haemoglobin, sugar, thyroid, lipid profile (cholesterol), liver and kidney function, vitamin D, and heart-risk markers when age-appropriate\n• Mammogram and bone density when age-appropriate\n• Vaccination review"
+  },
+  "shared.byline": {
+    "from": "Medically reviewed by Dr. Sanchari Pal, MS (OBGY, KEM Mumbai), DNB · Last updated: [month year]",
+    "to": "Medically reviewed by Dr. Sanchari Pal, MS (OBGY, KEM Mumbai), DNB"
   }
 }
