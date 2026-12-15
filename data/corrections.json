@@ -222,7 +222,7 @@
   },
   "shared.languages": {
     "from": "[Please confirm] I consult in English and Hindi.",
-    "to": ""
+    "to": "I consult in English, Hindi, Bengali, Marathi and Gujarati."
   },
   "shared.in_person_note": {
     "from": "Examinations, ultrasound scans, IUD insertion, procedures, surgery, IVF steps and delivery are done in person, at my clinic or hospital in Mumbai, or locally if you prefer.",
@@ -271,5 +271,13 @@
   "hub-treatments.intro": {
     "from": "I care for women at every stage of life, from the first period to menopause. Below are the treatments and consultations I offer. Many can start with a phone consultation from anywhere in India; others need a visit to my clinic in Mumbai.",
     "to": "I care for women at every stage of life, from the first period to menopause. Below are the treatments and consultations I offer. Many can start with a phone consultation from anywhere in India; procedures, scans and deliveries happen at my clinic or hospital in Mumbai."
+  },
+  "city-kolkata.faq2_a": {
+    "from": "[Please confirm] Yes, I can consult in Bengali as well as English and Hindi.",
+    "to": "Yes. I consult in Bengali, as well as English, Hindi, Marathi and Gujarati."
+  },
+  "city-chennai.faq2_a": {
+    "from": "[Please confirm] Consultations are in English and Hindi.",
+    "to": "I consult in English, Hindi, Bengali, Marathi and Gujarati."
   }
 }
