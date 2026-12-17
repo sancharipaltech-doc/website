@@ -278,7 +278,7 @@
   },
   "city-chennai.faq2_a": {
     "from": "[Please confirm] Consultations are in English and Hindi.",
-    "to": "I consult in English, Hindi, Bengali, Marathi and Gujarati."
+    "to": "Yes. Send me your reports and scans, and I will explain whether the operation is needed and what the alternatives are."
   },
   "high-risk-pregnancy.approach_points": {
     "from": "• A detailed review of your medical and pregnancy history and reports\n• A personalised schedule of visits, blood tests and growth and Doppler scans\n• Close control of blood pressure, sugar and thyroid levels, together with your physician where needed\n• Clear instructions on warning signs and when to come in straight away\n• Planning the timing and mode of delivery, with access to a hospital that has neonatal intensive care",
@@ -331,5 +331,569 @@
   "shared.telemedicine_note": {
     "from": "Phone consultations follow India's Telemedicine Practice Guidelines. Some medicines can only be prescribed after a video or in-person consultation, and some conditions need an examination. I will always tell you when that is the case.",
     "to": "Phone consultations follow India's Telemedicine Practice Guidelines. Some medicines cannot be prescribed after a phone consultation alone, and some conditions need an examination. I will always tell you when that is the case."
+  },
+  "city-mumbai.intro": {
+    "from": "For women in Mumbai, a phone consultation is a quick way to get advice without taking time off work or travelling across the city in traffic. When you need an examination, scan or procedure, you can visit my clinic.",
+    "to": "My clinic is in Sion, so women across Mumbai can see me in person, or start with a phone consultation when getting across the city in traffic is hard. Questions about periods, PCOS, fertility, pregnancy or menopause can often be handled on a call, and you come to the clinic only when an examination, scan or procedure is needed."
+  },
+  "city-mumbai.in_person": {
+    "from": "Examinations, scans, IUD insertion, procedures, surgery and delivery are done at my clinic or hospital in Mumbai.",
+    "to": "My clinic is in Sion, Mumbai, and is open from 7 am to 11 pm. Examinations, scans, IUD insertion, procedures, surgery and delivery are done at the clinic or at a leading Mumbai hospital."
+  },
+  "city-mumbai.faq1_a": {
+    "from": "Yes. Book a phone consultation on Topmate, choose a time that suits you, and I will call you. Share your reports before the call if you have them.",
+    "to": "Yes. Book a phone consultation on Topmate, choose a time that suits you, and I will call you. Send your reports on WhatsApp or by email before the call if you have them."
+  },
+  "city-mumbai.faq2_q": {
+    "from": "Can I start with a phone call and then visit the clinic?",
+    "to": "Can I start with a phone call and then visit the clinic in Sion?"
+  },
+  "city-mumbai.faq3_a": {
+    "from": "Examinations, ultrasound scans, IUD insertion, procedures, surgery, IVF steps and delivery need an in-person visit.",
+    "to": "Examinations, ultrasound scans, IUD insertion, procedures, surgery, egg retrieval, embryo transfer and delivery need an in-person visit."
+  },
+  "city-thane.intro": {
+    "from": "Women in Thane can consult me by phone for most questions and visit my Mumbai clinic when an examination, scan or procedure is needed.",
+    "to": "Thane is a short drive from my clinic in Sion, so you can visit in person when it is needed and handle everything else by phone. I consult in Marathi as well as English and Hindi."
+  },
+  "city-thane.in_person": {
+    "from": "Thane is close to my Mumbai clinic, so in-person visits are easy to combine with phone follow-ups. Examinations, scans, IUD insertion, procedures, surgery and delivery are done at my clinic or hospital in Mumbai.",
+    "to": "Thane is a short drive from my clinic in Sion, so in-person visits are easy to combine with phone follow-ups. Examinations, scans, IUD insertion, procedures, surgery and delivery are done at the clinic or at a leading Mumbai hospital."
+  },
+  "city-thane.faq1_a": {
+    "from": "Yes. Book a phone consultation on Topmate, choose a time that suits you, and I will call you. Share your reports before the call if you have them.",
+    "to": "Yes. Book a phone consultation on Topmate, choose a time that suits you, and I will call you. Send your reports on WhatsApp or by email before the call if you have them."
+  },
+  "city-thane.faq2_q": {
+    "from": "Do I need to come to Mumbai for every follow-up?",
+    "to": "Do I need to come to Sion for every follow-up?"
+  },
+  "city-thane.faq3_a": {
+    "from": "Examinations, ultrasound scans, IUD insertion, procedures, surgery, IVF steps and delivery need an in-person visit.",
+    "to": "Examinations, ultrasound scans, IUD insertion, procedures, surgery, egg retrieval, embryo transfer and delivery need an in-person visit."
+  },
+  "city-navi-mumbai.intro": {
+    "from": "If you live in Navi Mumbai, phone consultations save you the commute for advice and follow-ups, and you can visit the clinic in Mumbai for anything that needs an examination.",
+    "to": "If you live in Navi Mumbai, phone consultations save you the commute for advice and follow-ups. When you need an examination, a scan or a procedure, my clinic in Sion is within easy reach."
+  },
+  "city-navi-mumbai.in_person": {
+    "from": "Navi Mumbai is within easy reach of my Mumbai clinic for in-person visits. Examinations, scans, IUD insertion, procedures, surgery and delivery are done at my clinic or hospital in Mumbai.",
+    "to": "Navi Mumbai is within easy reach of my clinic in Sion for in-person visits. Examinations, scans, IUD insertion, procedures, surgery and delivery are done at the clinic or at a leading Mumbai hospital."
+  },
+  "city-navi-mumbai.faq1_a": {
+    "from": "Yes. Book a phone consultation on Topmate, choose a time that suits you, and I will call you. Share your reports before the call if you have them.",
+    "to": "Yes. Book a phone consultation on Topmate, choose a time that suits you, and I will call you. Send your reports on WhatsApp or by email before the call if you have them."
+  },
+  "city-navi-mumbai.faq2_q": {
+    "from": "Can I do IVF monitoring from Navi Mumbai?",
+    "to": "Can I have IVF monitoring scans near home?"
+  },
+  "city-navi-mumbai.faq2_a": {
+    "from": "Monitoring scans need to be done in person. Many patients from Navi Mumbai travel in for scans and handle the rest of their follow-up by phone.",
+    "to": "Yes. Monitoring scans can be done at a centre near you and the reports sent to me. You come in only for the egg retrieval and the embryo transfer."
+  },
+  "city-navi-mumbai.faq3_a": {
+    "from": "Examinations, ultrasound scans, IUD insertion, procedures, surgery, IVF steps and delivery need an in-person visit.",
+    "to": "Examinations, ultrasound scans, IUD insertion, procedures, surgery, egg retrieval, embryo transfer and delivery need an in-person visit."
+  },
+  "city-pune.intro": {
+    "from": "Many women in Pune balance demanding work schedules with health concerns they keep postponing. A phone consultation lets you get specialist advice on periods, PCOS, fertility or pregnancy without taking a day off.",
+    "to": "Many women in Pune juggle demanding jobs and keep postponing a gynaecology visit. A phone consultation lets you get specialist advice on periods, PCOS, fertility or pregnancy without taking a day off, and I consult in Marathi as well as English and Hindi."
+  },
+  "city-pune.in_person": {
+    "from": "Pune is about 3 to 4 hours from Mumbai by road or train, so planned visits to my Mumbai clinic are practical when needed. Examinations, scans, IUD insertion, procedures, surgery, IVF steps and delivery need an in-person visit. You can have tests and scans done in Pune and share the reports with me, or visit my clinic in Mumbai.",
+    "to": "Pune is about 3 to 4 hours from Mumbai by road or train, so a planned visit to my clinic is practical when it is needed. Examinations, scans, IUD insertion, procedures, surgery, egg retrieval, embryo transfer and delivery need an in-person visit. Many tests and scans can be done in Pune; send the reports to me on WhatsApp or by email, and visit my clinic in Mumbai when needed."
+  },
+  "city-pune.faq1_a": {
+    "from": "Yes. Book a phone consultation on Topmate, choose a time that suits you, and I will call you. Share your reports before the call if you have them.",
+    "to": "Yes. Book a phone consultation on Topmate, choose a time that suits you, and I will call you. Send your reports on WhatsApp or by email before the call if you have them."
+  },
+  "city-pune.faq2_a": {
+    "from": "Yes. We can plan everything by phone, and you travel to Mumbai only for the scan, procedure or surgery.",
+    "to": "Yes. We plan everything by phone, and you travel to Mumbai only for the scan, procedure or surgery."
+  },
+  "city-pune.faq3_a": {
+    "from": "Examinations, ultrasound scans, IUD insertion, procedures, surgery, IVF steps and delivery need an in-person visit.",
+    "to": "Examinations, ultrasound scans, IUD insertion, procedures, surgery, egg retrieval, embryo transfer and delivery need an in-person visit."
+  },
+  "city-nashik.intro": {
+    "from": "Women in Nashik can consult me by phone for fertility, pregnancy and gynaecology questions, and plan a visit to Mumbai only when it is needed.",
+    "to": "Women in Nashik can consult me by phone, in Marathi, Hindi or English, for fertility, pregnancy and gynaecology questions, and plan a trip to Mumbai only when it is really needed."
+  },
+  "city-nashik.in_person": {
+    "from": "Nashik is about 4 hours from Mumbai by road, so a planned visit is possible when needed. Examinations, scans, IUD insertion, procedures, surgery, IVF steps and delivery need an in-person visit. You can have tests and scans done in Nashik and share the reports with me, or visit my clinic in Mumbai.",
+    "to": "Nashik is about 4 hours from Mumbai by road, so a planned visit is possible when needed. Examinations, scans, IUD insertion, procedures, surgery, egg retrieval, embryo transfer and delivery need an in-person visit. Many tests and scans can be done in Nashik; send the reports to me on WhatsApp or by email, and visit my clinic in Mumbai when needed."
+  },
+  "city-nashik.faq1_a": {
+    "from": "Yes. Book a phone consultation on Topmate, choose a time that suits you, and I will call you. Share your reports before the call if you have them.",
+    "to": "Yes. Book a phone consultation on Topmate, choose a time that suits you, and I will call you. Send your reports on WhatsApp or by email before the call if you have them."
+  },
+  "city-nashik.faq3_a": {
+    "from": "Examinations, ultrasound scans, IUD insertion, procedures, surgery, IVF steps and delivery need an in-person visit.",
+    "to": "Examinations, ultrasound scans, IUD insertion, procedures, surgery, egg retrieval, embryo transfer and delivery need an in-person visit."
+  },
+  "city-nagpur.intro": {
+    "from": "For women in Nagpur and Vidarbha, a phone consultation is an easy way to get a specialist opinion on infertility, repeated IVF failure, high-risk pregnancy or PCOS.",
+    "to": "For women in Nagpur and across Vidarbha, a phone consultation is an easy way to get a specialist opinion on infertility, repeated IVF failure, high-risk pregnancy or PCOS, without the long journey to Mumbai."
+  },
+  "city-nagpur.in_person": {
+    "from": "Nagpur is about an hour and a half from Mumbai by air. Examinations, scans, IUD insertion, procedures, surgery, IVF steps and delivery need an in-person visit. You can have tests and scans done in Nagpur and share the reports with me, or visit my clinic in Mumbai.",
+    "to": "Nagpur is about an hour and a half from Mumbai by air. Examinations, scans, IUD insertion, procedures, surgery, egg retrieval, embryo transfer and delivery need an in-person visit. Many tests and scans can be done in Nagpur; send the reports to me on WhatsApp or by email, and visit my clinic in Mumbai when needed."
+  },
+  "city-nagpur.faq1_a": {
+    "from": "Yes. Book a phone consultation on Topmate, choose a time that suits you, and I will call you. Share your reports before the call if you have them.",
+    "to": "Yes. Book a phone consultation on Topmate, choose a time that suits you, and I will call you. Send your reports on WhatsApp or by email before the call if you have them."
+  },
+  "city-nagpur.faq3_a": {
+    "from": "Examinations, ultrasound scans, IUD insertion, procedures, surgery, IVF steps and delivery need an in-person visit.",
+    "to": "Examinations, ultrasound scans, IUD insertion, procedures, surgery, egg retrieval, embryo transfer and delivery need an in-person visit."
+  },
+  "city-delhi.in_person": {
+    "from": "Delhi is about 2 hours from Mumbai by air. Examinations, scans, IUD insertion, procedures, surgery, IVF steps and delivery need an in-person visit. You can have tests and scans done in Delhi and share the reports with me, or visit my clinic in Mumbai.",
+    "to": "Delhi is about 2 hours from Mumbai by air. Examinations, scans, IUD insertion, procedures, surgery, egg retrieval, embryo transfer and delivery need an in-person visit. Many tests and scans can be done in Delhi; send the reports to me on WhatsApp or by email, and visit my clinic in Mumbai when needed."
+  },
+  "city-delhi.faq1_a": {
+    "from": "Yes. Book a phone consultation on Topmate, choose a time that suits you, and I will call you. Share your reports before the call if you have them.",
+    "to": "Yes. Book a phone consultation on Topmate, choose a time that suits you, and I will call you. Send your reports on WhatsApp or by email before the call if you have them."
+  },
+  "city-delhi.faq2_a": {
+    "from": "Some women want a second opinion, or prefer a specific doctor's approach. A phone consultation makes that possible without travel.",
+    "to": "Some women want a second opinion, or prefer a particular doctor's approach. A phone consultation makes that possible without travelling."
+  },
+  "city-delhi.faq3_a": {
+    "from": "Examinations, ultrasound scans, IUD insertion, procedures, surgery, IVF steps and delivery need an in-person visit.",
+    "to": "Examinations, ultrasound scans, IUD insertion, procedures, surgery, egg retrieval, embryo transfer and delivery need an in-person visit."
+  },
+  "city-noida.intro": {
+    "from": "If you live in Noida, a phone consultation gives you specialist advice on fertility, pregnancy and women's health without the travel, at a time that fits your day.",
+    "to": "If you live in Noida, a phone consultation gives you specialist advice on fertility, pregnancy and women's health at a time that fits your day, without travelling across the city."
+  },
+  "city-noida.in_person": {
+    "from": "Noida is about 2 hours from Mumbai by air, via Delhi. Examinations, scans, IUD insertion, procedures, surgery, IVF steps and delivery need an in-person visit. You can have tests and scans done in Noida and share the reports with me, or visit my clinic in Mumbai.",
+    "to": "Noida is about 2 hours from Mumbai by air, via Delhi. Examinations, scans, IUD insertion, procedures, surgery, egg retrieval, embryo transfer and delivery need an in-person visit. Many tests and scans can be done in Noida; send the reports to me on WhatsApp or by email, and visit my clinic in Mumbai when needed."
+  },
+  "city-noida.faq1_a": {
+    "from": "Yes. Book a phone consultation on Topmate, choose a time that suits you, and I will call you. Share your reports before the call if you have them.",
+    "to": "Yes. Book a phone consultation on Topmate, choose a time that suits you, and I will call you. Send your reports on WhatsApp or by email before the call if you have them."
+  },
+  "city-noida.faq2_q": {
+    "from": "What do I need for the call?",
+    "to": "What should I keep ready for the call?"
+  },
+  "city-noida.faq2_a": {
+    "from": "Your recent reports, scans, a list of medicines and your questions. Sharing them before the call helps me prepare.",
+    "to": "Your recent reports, scans, a list of your medicines and your questions. Sending the reports on WhatsApp or by email before the call helps me prepare."
+  },
+  "city-noida.faq3_a": {
+    "from": "Examinations, ultrasound scans, IUD insertion, procedures, surgery, IVF steps and delivery need an in-person visit.",
+    "to": "Examinations, ultrasound scans, IUD insertion, procedures, surgery, egg retrieval, embryo transfer and delivery need an in-person visit."
+  },
+  "city-gurugram.intro": {
+    "from": "Women in Gurugram with busy work schedules can book a phone consultation for PCOS, fertility, contraception or pregnancy questions, without fitting a clinic visit into the day.",
+    "to": "Women in Gurugram with busy work schedules can book a phone consultation for PCOS, fertility, contraception or pregnancy questions, without fitting a clinic visit into the working day."
+  },
+  "city-gurugram.in_person": {
+    "from": "Gurugram is about 2 hours from Mumbai by air, via Delhi. Examinations, scans, IUD insertion, procedures, surgery, IVF steps and delivery need an in-person visit. You can have tests and scans done in Gurugram and share the reports with me, or visit my clinic in Mumbai.",
+    "to": "Gurugram is about 2 hours from Mumbai by air, via Delhi. Examinations, scans, IUD insertion, procedures, surgery, egg retrieval, embryo transfer and delivery need an in-person visit. Many tests and scans can be done in Gurugram; send the reports to me on WhatsApp or by email, and visit my clinic in Mumbai when needed."
+  },
+  "city-gurugram.faq1_a": {
+    "from": "Yes. Book a phone consultation on Topmate, choose a time that suits you, and I will call you. Share your reports before the call if you have them.",
+    "to": "Yes. Book a phone consultation on Topmate, choose a time that suits you, and I will call you. Send your reports on WhatsApp or by email before the call if you have them."
+  },
+  "city-gurugram.faq2_a": {
+    "from": "Topmate shows the available slots. Choose the one that suits you.",
+    "to": "Topmate shows all the available slots, including early mornings and evenings. Choose the one that suits you."
+  },
+  "city-gurugram.faq3_a": {
+    "from": "Examinations, ultrasound scans, IUD insertion, procedures, surgery, IVF steps and delivery need an in-person visit.",
+    "to": "Examinations, ultrasound scans, IUD insertion, procedures, surgery, egg retrieval, embryo transfer and delivery need an in-person visit."
+  },
+  "city-jaipur.in_person": {
+    "from": "Jaipur is about an hour and 45 minutes from Mumbai by air. Examinations, scans, IUD insertion, procedures, surgery, IVF steps and delivery need an in-person visit. You can have tests and scans done in Jaipur and share the reports with me, or visit my clinic in Mumbai.",
+    "to": "Jaipur is about an hour and 45 minutes from Mumbai by air. Examinations, scans, IUD insertion, procedures, surgery, egg retrieval, embryo transfer and delivery need an in-person visit. Many tests and scans can be done in Jaipur; send the reports to me on WhatsApp or by email, and visit my clinic in Mumbai when needed."
+  },
+  "city-jaipur.faq1_a": {
+    "from": "Yes. Book a phone consultation on Topmate, choose a time that suits you, and I will call you. Share your reports before the call if you have them.",
+    "to": "Yes. Book a phone consultation on Topmate, choose a time that suits you, and I will call you. Send your reports on WhatsApp or by email before the call if you have them."
+  },
+  "city-jaipur.faq3_a": {
+    "from": "Examinations, ultrasound scans, IUD insertion, procedures, surgery, IVF steps and delivery need an in-person visit.",
+    "to": "Examinations, ultrasound scans, IUD insertion, procedures, surgery, egg retrieval, embryo transfer and delivery need an in-person visit."
+  },
+  "city-chandigarh.intro": {
+    "from": "For women in Chandigarh and the Tricity area, a phone consultation offers a specialist opinion on infertility, IVF, PCOS, endometriosis and pregnancy.",
+    "to": "For women in Chandigarh and the Tricity area, a phone consultation offers a specialist opinion on infertility, IVF, PCOS, endometriosis and pregnancy, with a plan you can follow locally."
+  },
+  "city-chandigarh.in_person": {
+    "from": "Chandigarh is a little over 2 hours from Mumbai by air. Examinations, scans, IUD insertion, procedures, surgery, IVF steps and delivery need an in-person visit. You can have tests and scans done in Chandigarh and share the reports with me, or visit my clinic in Mumbai.",
+    "to": "Chandigarh is a little over 2 hours from Mumbai by air. Examinations, scans, IUD insertion, procedures, surgery, egg retrieval, embryo transfer and delivery need an in-person visit. Many tests and scans can be done in Chandigarh; send the reports to me on WhatsApp or by email, and visit my clinic in Mumbai when needed."
+  },
+  "city-chandigarh.faq1_a": {
+    "from": "Yes. Book a phone consultation on Topmate, choose a time that suits you, and I will call you. Share your reports before the call if you have them.",
+    "to": "Yes. Book a phone consultation on Topmate, choose a time that suits you, and I will call you. Send your reports on WhatsApp or by email before the call if you have them."
+  },
+  "city-chandigarh.faq2_a": {
+    "from": "Yes. Share the cycle records and I will go through them in detail.",
+    "to": "Yes. Send me the cycle records and I will go through them in detail before we speak."
+  },
+  "city-chandigarh.faq3_a": {
+    "from": "Examinations, ultrasound scans, IUD insertion, procedures, surgery, IVF steps and delivery need an in-person visit.",
+    "to": "Examinations, ultrasound scans, IUD insertion, procedures, surgery, egg retrieval, embryo transfer and delivery need an in-person visit."
+  },
+  "city-dehradun.intro": {
+    "from": "Women in Dehradun can get specialist advice by phone on fertility, pregnancy, PCOS and menopause, without travelling to a larger city for every question.",
+    "to": "Women in Dehradun can get specialist advice by phone on fertility, pregnancy, PCOS and menopause, without travelling to a bigger city for every question."
+  },
+  "city-dehradun.in_person": {
+    "from": "Dehradun is a little over 2 hours from Mumbai by air. Examinations, scans, IUD insertion, procedures, surgery, IVF steps and delivery need an in-person visit. You can have tests and scans done in Dehradun and share the reports with me, or visit my clinic in Mumbai.",
+    "to": "Dehradun is a little over 2 hours from Mumbai by air. Examinations, scans, IUD insertion, procedures, surgery, egg retrieval, embryo transfer and delivery need an in-person visit. Many tests and scans can be done in Dehradun; send the reports to me on WhatsApp or by email, and visit my clinic in Mumbai when needed."
+  },
+  "city-dehradun.faq1_a": {
+    "from": "Yes. Book a phone consultation on Topmate, choose a time that suits you, and I will call you. Share your reports before the call if you have them.",
+    "to": "Yes. Book a phone consultation on Topmate, choose a time that suits you, and I will call you. Send your reports on WhatsApp or by email before the call if you have them."
+  },
+  "city-dehradun.faq2_a": {
+    "from": "I will tell you which scan to get done locally, and we review the report together.",
+    "to": "I will tell you which scan to get done locally, and we go through the report together."
+  },
+  "city-dehradun.faq3_a": {
+    "from": "Examinations, ultrasound scans, IUD insertion, procedures, surgery, IVF steps and delivery need an in-person visit.",
+    "to": "Examinations, ultrasound scans, IUD insertion, procedures, surgery, egg retrieval, embryo transfer and delivery need an in-person visit."
+  },
+  "city-lucknow.intro": {
+    "from": "Women in Lucknow can consult me by phone for infertility, recurrent miscarriage, high-risk pregnancy and other concerns, and get a plan to follow locally.",
+    "to": "Women in Lucknow can consult me by phone for infertility, repeated miscarriage, high-risk pregnancy and other concerns, and get a clear plan to follow locally."
+  },
+  "city-lucknow.in_person": {
+    "from": "Lucknow is about 2 hours from Mumbai by air. Examinations, scans, IUD insertion, procedures, surgery, IVF steps and delivery need an in-person visit. You can have tests and scans done in Lucknow and share the reports with me, or visit my clinic in Mumbai.",
+    "to": "Lucknow is about 2 hours from Mumbai by air. Examinations, scans, IUD insertion, procedures, surgery, egg retrieval, embryo transfer and delivery need an in-person visit. Many tests and scans can be done in Lucknow; send the reports to me on WhatsApp or by email, and visit my clinic in Mumbai when needed."
+  },
+  "city-lucknow.faq1_a": {
+    "from": "Yes. Book a phone consultation on Topmate, choose a time that suits you, and I will call you. Share your reports before the call if you have them.",
+    "to": "Yes. Book a phone consultation on Topmate, choose a time that suits you, and I will call you. Send your reports on WhatsApp or by email before the call if you have them."
+  },
+  "city-lucknow.faq2_a": {
+    "from": "Yes. I can review your history, suggest the right tests and plan care for your next pregnancy.",
+    "to": "Yes. I review your history, suggest the right tests and plan care for your next pregnancy."
+  },
+  "city-lucknow.faq3_a": {
+    "from": "Examinations, ultrasound scans, IUD insertion, procedures, surgery, IVF steps and delivery need an in-person visit.",
+    "to": "Examinations, ultrasound scans, IUD insertion, procedures, surgery, egg retrieval, embryo transfer and delivery need an in-person visit."
+  },
+  "city-patna.intro": {
+    "from": "For women in Patna, a phone consultation brings specialist advice on fertility, IVF, pregnancy and gynaecology closer to home.",
+    "to": "For women in Patna and across Bihar, a phone consultation brings specialist advice on fertility, IVF, pregnancy and gynaecology closer to home."
+  },
+  "city-patna.in_person": {
+    "from": "Patna is about 2 and a half hours from Mumbai by air. Examinations, scans, IUD insertion, procedures, surgery, IVF steps and delivery need an in-person visit. You can have tests and scans done in Patna and share the reports with me, or visit my clinic in Mumbai.",
+    "to": "Patna is about 2 and a half hours from Mumbai by air. Examinations, scans, IUD insertion, procedures, surgery, egg retrieval, embryo transfer and delivery need an in-person visit. Many tests and scans can be done in Patna; send the reports to me on WhatsApp or by email, and visit my clinic in Mumbai when needed."
+  },
+  "city-patna.faq1_a": {
+    "from": "Yes. Book a phone consultation on Topmate, choose a time that suits you, and I will call you. Share your reports before the call if you have them.",
+    "to": "Yes. Book a phone consultation on Topmate, choose a time that suits you, and I will call you. Send your reports on WhatsApp or by email before the call if you have them."
+  },
+  "city-patna.faq2_q": {
+    "from": "Do I need to travel to Mumbai for IVF?",
+    "to": "Do I need to stay in Mumbai for IVF?"
+  },
+  "city-patna.faq2_a": {
+    "from": "Counselling and planning can be done by phone. For an IVF cycle, you need to be in Mumbai for about two to three weeks.",
+    "to": "Only for a few days. Counselling and planning are done by phone, monitoring scans can be done near you, and you need to be in Mumbai for about two to three days for the egg retrieval and the embryo transfer."
+  },
+  "city-patna.faq3_a": {
+    "from": "Examinations, ultrasound scans, IUD insertion, procedures, surgery, IVF steps and delivery need an in-person visit.",
+    "to": "Examinations, ultrasound scans, IUD insertion, procedures, surgery, egg retrieval, embryo transfer and delivery need an in-person visit."
+  },
+  "city-kolkata.intro": {
+    "from": "I studied medicine at NRS Medical College, Kolkata, so the city has a special place for me. Women in Kolkata can consult me by phone on fertility, pregnancy, PCOS, menopause and other gynaecological concerns.",
+    "to": "I studied medicine at NRS Medical College in Kolkata, so the city has a special place for me. Women in Kolkata can consult me by phone, in Bengali, Hindi or English, about fertility, pregnancy, PCOS, menopause and other gynaecological concerns."
+  },
+  "city-kolkata.in_person": {
+    "from": "Kolkata is about 2 and a half to 3 hours from Mumbai by air. Examinations, scans, IUD insertion, procedures, surgery, IVF steps and delivery need an in-person visit. You can have tests and scans done in Kolkata and share the reports with me, or visit my clinic in Mumbai.",
+    "to": "Kolkata is about 2 and a half to 3 hours from Mumbai by air. Examinations, scans, IUD insertion, procedures, surgery, egg retrieval, embryo transfer and delivery need an in-person visit. Many tests and scans can be done in Kolkata; send the reports to me on WhatsApp or by email, and visit my clinic in Mumbai when needed."
+  },
+  "city-kolkata.faq1_a": {
+    "from": "Yes. Book a phone consultation on Topmate, choose a time that suits you, and I will call you. Share your reports before the call if you have them.",
+    "to": "Yes. Book a phone consultation on Topmate, choose a time that suits you, and I will call you. Send your reports on WhatsApp or by email before the call if you have them."
+  },
+  "city-kolkata.faq3_a": {
+    "from": "Examinations, ultrasound scans, IUD insertion, procedures, surgery, IVF steps and delivery need an in-person visit.",
+    "to": "Examinations, ultrasound scans, IUD insertion, procedures, surgery, egg retrieval, embryo transfer and delivery need an in-person visit."
+  },
+  "city-bhubaneswar.in_person": {
+    "from": "Bhubaneswar is about 2 hours and 20 minutes from Mumbai by air. Examinations, scans, IUD insertion, procedures, surgery, IVF steps and delivery need an in-person visit. You can have tests and scans done in Bhubaneswar and share the reports with me, or visit my clinic in Mumbai.",
+    "to": "Bhubaneswar is about 2 hours and 20 minutes from Mumbai by air. Examinations, scans, IUD insertion, procedures, surgery, egg retrieval, embryo transfer and delivery need an in-person visit. Many tests and scans can be done in Bhubaneswar; send the reports to me on WhatsApp or by email, and visit my clinic in Mumbai when needed."
+  },
+  "city-bhubaneswar.faq1_a": {
+    "from": "Yes. Book a phone consultation on Topmate, choose a time that suits you, and I will call you. Share your reports before the call if you have them.",
+    "to": "Yes. Book a phone consultation on Topmate, choose a time that suits you, and I will call you. Send your reports on WhatsApp or by email before the call if you have them."
+  },
+  "city-bhubaneswar.faq3_a": {
+    "from": "Examinations, ultrasound scans, IUD insertion, procedures, surgery, IVF steps and delivery need an in-person visit.",
+    "to": "Examinations, ultrasound scans, IUD insertion, procedures, surgery, egg retrieval, embryo transfer and delivery need an in-person visit."
+  },
+  "city-ranchi.intro": {
+    "from": "Women in Ranchi can consult me by phone for fertility, pregnancy and gynaecology concerns, and get a clear plan for next steps.",
+    "to": "Women in Ranchi can consult me by phone for fertility, pregnancy and gynaecology concerns, and get a clear plan for the next steps."
+  },
+  "city-ranchi.in_person": {
+    "from": "Ranchi is a little over 2 hours from Mumbai by air. Examinations, scans, IUD insertion, procedures, surgery, IVF steps and delivery need an in-person visit. You can have tests and scans done in Ranchi and share the reports with me, or visit my clinic in Mumbai.",
+    "to": "Ranchi is a little over 2 hours from Mumbai by air. Examinations, scans, IUD insertion, procedures, surgery, egg retrieval, embryo transfer and delivery need an in-person visit. Many tests and scans can be done in Ranchi; send the reports to me on WhatsApp or by email, and visit my clinic in Mumbai when needed."
+  },
+  "city-ranchi.faq1_a": {
+    "from": "Yes. Book a phone consultation on Topmate, choose a time that suits you, and I will call you. Share your reports before the call if you have them.",
+    "to": "Yes. Book a phone consultation on Topmate, choose a time that suits you, and I will call you. Send your reports on WhatsApp or by email before the call if you have them."
+  },
+  "city-ranchi.faq2_a": {
+    "from": "Yes. Your consultation and reports are kept confidential.",
+    "to": "Yes. Your consultation and your reports are kept confidential."
+  },
+  "city-ranchi.faq3_a": {
+    "from": "Examinations, ultrasound scans, IUD insertion, procedures, surgery, IVF steps and delivery need an in-person visit.",
+    "to": "Examinations, ultrasound scans, IUD insertion, procedures, surgery, egg retrieval, embryo transfer and delivery need an in-person visit."
+  },
+  "city-guwahati.intro": {
+    "from": "For women in Guwahati and the North East, travelling for a specialist opinion can be a big commitment. A phone consultation is a practical first step for fertility, IVF, pregnancy and gynaecology concerns.",
+    "to": "For women in Guwahati and the North East, travelling for a specialist opinion is a big commitment. A phone consultation is a practical first step for fertility, IVF, pregnancy and gynaecology concerns."
+  },
+  "city-guwahati.in_person": {
+    "from": "Guwahati is about 3 hours from Mumbai by air. Examinations, scans, IUD insertion, procedures, surgery, IVF steps and delivery need an in-person visit. You can have tests and scans done in Guwahati and share the reports with me, or visit my clinic in Mumbai.",
+    "to": "Guwahati is about 3 hours from Mumbai by air. Examinations, scans, IUD insertion, procedures, surgery, egg retrieval, embryo transfer and delivery need an in-person visit. Many tests and scans can be done in Guwahati; send the reports to me on WhatsApp or by email, and visit my clinic in Mumbai when needed."
+  },
+  "city-guwahati.faq1_a": {
+    "from": "Yes. Book a phone consultation on Topmate, choose a time that suits you, and I will call you. Share your reports before the call if you have them.",
+    "to": "Yes. Book a phone consultation on Topmate, choose a time that suits you, and I will call you. Send your reports on WhatsApp or by email before the call if you have them."
+  },
+  "city-guwahati.faq2_a": {
+    "from": "Yes. Most of the planning can be done by phone. You travel only for procedures that must be done in person.",
+    "to": "Yes. Most of the planning can be done by phone, and you travel only for procedures that must be done in person."
+  },
+  "city-guwahati.faq3_a": {
+    "from": "Examinations, ultrasound scans, IUD insertion, procedures, surgery, IVF steps and delivery need an in-person visit.",
+    "to": "Examinations, ultrasound scans, IUD insertion, procedures, surgery, egg retrieval, embryo transfer and delivery need an in-person visit."
+  },
+  "city-ahmedabad.intro": {
+    "from": "Women in Ahmedabad can consult me by phone for infertility, PCOS, pregnancy and gynaecology concerns, and visit Mumbai for procedures when needed.",
+    "to": "Women in Ahmedabad can consult me by phone, in Gujarati, Hindi or English, for infertility, PCOS, pregnancy and gynaecology concerns, and visit Mumbai for procedures when they are needed."
+  },
+  "city-ahmedabad.in_person": {
+    "from": "Ahmedabad is just over an hour from Mumbai by air. Examinations, scans, IUD insertion, procedures, surgery, IVF steps and delivery need an in-person visit. You can have tests and scans done in Ahmedabad and share the reports with me, or visit my clinic in Mumbai.",
+    "to": "Ahmedabad is just over an hour from Mumbai by air. Examinations, scans, IUD insertion, procedures, surgery, egg retrieval, embryo transfer and delivery need an in-person visit. Many tests and scans can be done in Ahmedabad; send the reports to me on WhatsApp or by email, and visit my clinic in Mumbai when needed."
+  },
+  "city-ahmedabad.faq1_a": {
+    "from": "Yes. Book a phone consultation on Topmate, choose a time that suits you, and I will call you. Share your reports before the call if you have them.",
+    "to": "Yes. Book a phone consultation on Topmate, choose a time that suits you, and I will call you. Send your reports on WhatsApp or by email before the call if you have them."
+  },
+  "city-ahmedabad.faq2_a": {
+    "from": "Yes. I will tell you which tests to do at a good local lab, and we review the results together.",
+    "to": "Yes. I will tell you which tests to do at a good local lab, and we go through the results together."
+  },
+  "city-ahmedabad.faq3_a": {
+    "from": "Examinations, ultrasound scans, IUD insertion, procedures, surgery, IVF steps and delivery need an in-person visit.",
+    "to": "Examinations, ultrasound scans, IUD insertion, procedures, surgery, egg retrieval, embryo transfer and delivery need an in-person visit."
+  },
+  "city-surat.intro": {
+    "from": "Surat is close enough to Mumbai for a planned visit, and for everything else, a phone consultation saves you the trip.",
+    "to": "Surat is close enough to Mumbai for a planned visit, and for everything else a phone consultation saves you the trip. I consult in Gujarati as well as English and Hindi."
+  },
+  "city-surat.in_person": {
+    "from": "Surat is about 3 hours from Mumbai by train, or an hour by air. Examinations, scans, IUD insertion, procedures, surgery, IVF steps and delivery need an in-person visit. You can have tests and scans done in Surat and share the reports with me, or visit my clinic in Mumbai.",
+    "to": "Surat is about 3 hours from Mumbai by train, or an hour by air. Examinations, scans, IUD insertion, procedures, surgery, egg retrieval, embryo transfer and delivery need an in-person visit. Many tests and scans can be done in Surat; send the reports to me on WhatsApp or by email, and visit my clinic in Mumbai when needed."
+  },
+  "city-surat.faq1_a": {
+    "from": "Yes. Book a phone consultation on Topmate, choose a time that suits you, and I will call you. Share your reports before the call if you have them.",
+    "to": "Yes. Book a phone consultation on Topmate, choose a time that suits you, and I will call you. Send your reports on WhatsApp or by email before the call if you have them."
+  },
+  "city-surat.faq2_q": {
+    "from": "Can I come to Mumbai on the same day for a scan?",
+    "to": "Can I come to Mumbai and go back on the same day?"
+  },
+  "city-surat.faq2_a": {
+    "from": "Often, yes. We can plan the visit so you can travel and return the same day for scans or short procedures.",
+    "to": "Often, yes. Scans and short procedures can usually be planned so you travel and return the same day."
+  },
+  "city-surat.faq3_a": {
+    "from": "Examinations, ultrasound scans, IUD insertion, procedures, surgery, IVF steps and delivery need an in-person visit.",
+    "to": "Examinations, ultrasound scans, IUD insertion, procedures, surgery, egg retrieval, embryo transfer and delivery need an in-person visit."
+  },
+  "city-vadodara.intro": {
+    "from": "Women in Vadodara can get specialist advice by phone on fertility, pregnancy, PCOS and menopause, with a plan to follow locally.",
+    "to": "Women in Vadodara can get specialist advice by phone, in Gujarati, Hindi or English, on fertility, pregnancy, PCOS and menopause, with a plan to follow locally."
+  },
+  "city-vadodara.in_person": {
+    "from": "Vadodara is about an hour from Mumbai by air. Examinations, scans, IUD insertion, procedures, surgery, IVF steps and delivery need an in-person visit. You can have tests and scans done in Vadodara and share the reports with me, or visit my clinic in Mumbai.",
+    "to": "Vadodara is about an hour from Mumbai by air. Examinations, scans, IUD insertion, procedures, surgery, egg retrieval, embryo transfer and delivery need an in-person visit. Many tests and scans can be done in Vadodara; send the reports to me on WhatsApp or by email, and visit my clinic in Mumbai when needed."
+  },
+  "city-vadodara.faq1_a": {
+    "from": "Yes. Book a phone consultation on Topmate, choose a time that suits you, and I will call you. Share your reports before the call if you have them.",
+    "to": "Yes. Book a phone consultation on Topmate, choose a time that suits you, and I will call you. Send your reports on WhatsApp or by email before the call if you have them."
+  },
+  "city-vadodara.faq2_a": {
+    "from": "That is fine. Share whatever you have, and I will tell you if anything needs repeating.",
+    "to": "That is fine. Send whatever you have, and I will tell you if anything needs repeating."
+  },
+  "city-vadodara.faq3_a": {
+    "from": "Examinations, ultrasound scans, IUD insertion, procedures, surgery, IVF steps and delivery need an in-person visit.",
+    "to": "Examinations, ultrasound scans, IUD insertion, procedures, surgery, egg retrieval, embryo transfer and delivery need an in-person visit."
+  },
+  "city-indore.in_person": {
+    "from": "Indore is about an hour and 20 minutes from Mumbai by air. Examinations, scans, IUD insertion, procedures, surgery, IVF steps and delivery need an in-person visit. You can have tests and scans done in Indore and share the reports with me, or visit my clinic in Mumbai.",
+    "to": "Indore is about an hour and 20 minutes from Mumbai by air. Examinations, scans, IUD insertion, procedures, surgery, egg retrieval, embryo transfer and delivery need an in-person visit. Many tests and scans can be done in Indore; send the reports to me on WhatsApp or by email, and visit my clinic in Mumbai when needed."
+  },
+  "city-indore.faq1_a": {
+    "from": "Yes. Book a phone consultation on Topmate, choose a time that suits you, and I will call you. Share your reports before the call if you have them.",
+    "to": "Yes. Book a phone consultation on Topmate, choose a time that suits you, and I will call you. Send your reports on WhatsApp or by email before the call if you have them."
+  },
+  "city-indore.faq3_a": {
+    "from": "Examinations, ultrasound scans, IUD insertion, procedures, surgery, IVF steps and delivery need an in-person visit.",
+    "to": "Examinations, ultrasound scans, IUD insertion, procedures, surgery, egg retrieval, embryo transfer and delivery need an in-person visit."
+  },
+  "city-bhopal.intro": {
+    "from": "Women in Bhopal can consult me by phone for fertility, pregnancy, PCOS and other women's health concerns.",
+    "to": "Women in Bhopal can consult me by phone for fertility, pregnancy, PCOS and other women's health concerns, and get a clear plan to follow."
+  },
+  "city-bhopal.in_person": {
+    "from": "Bhopal is about an hour and a half from Mumbai by air. Examinations, scans, IUD insertion, procedures, surgery, IVF steps and delivery need an in-person visit. You can have tests and scans done in Bhopal and share the reports with me, or visit my clinic in Mumbai.",
+    "to": "Bhopal is about an hour and a half from Mumbai by air. Examinations, scans, IUD insertion, procedures, surgery, egg retrieval, embryo transfer and delivery need an in-person visit. Many tests and scans can be done in Bhopal; send the reports to me on WhatsApp or by email, and visit my clinic in Mumbai when needed."
+  },
+  "city-bhopal.faq1_a": {
+    "from": "Yes. Book a phone consultation on Topmate, choose a time that suits you, and I will call you. Share your reports before the call if you have them.",
+    "to": "Yes. Book a phone consultation on Topmate, choose a time that suits you, and I will call you. Send your reports on WhatsApp or by email before the call if you have them."
+  },
+  "city-bhopal.faq2_a": {
+    "from": "It depends on the consultation type you book on Topmate. Each slot allows time for your questions.",
+    "to": "It depends on the consultation type you book on Topmate. Each slot gives time to go through your history and questions."
+  },
+  "city-bhopal.faq3_a": {
+    "from": "Examinations, ultrasound scans, IUD insertion, procedures, surgery, IVF steps and delivery need an in-person visit.",
+    "to": "Examinations, ultrasound scans, IUD insertion, procedures, surgery, egg retrieval, embryo transfer and delivery need an in-person visit."
+  },
+  "city-raipur.in_person": {
+    "from": "Raipur is about an hour and 40 minutes from Mumbai by air. Examinations, scans, IUD insertion, procedures, surgery, IVF steps and delivery need an in-person visit. You can have tests and scans done in Raipur and share the reports with me, or visit my clinic in Mumbai.",
+    "to": "Raipur is about an hour and 40 minutes from Mumbai by air. Examinations, scans, IUD insertion, procedures, surgery, egg retrieval, embryo transfer and delivery need an in-person visit. Many tests and scans can be done in Raipur; send the reports to me on WhatsApp or by email, and visit my clinic in Mumbai when needed."
+  },
+  "city-raipur.faq1_a": {
+    "from": "Yes. Book a phone consultation on Topmate, choose a time that suits you, and I will call you. Share your reports before the call if you have them.",
+    "to": "Yes. Book a phone consultation on Topmate, choose a time that suits you, and I will call you. Send your reports on WhatsApp or by email before the call if you have them."
+  },
+  "city-raipur.faq2_a": {
+    "from": "Yes. Share your reports and I will explain whether surgery is needed and what the alternatives are.",
+    "to": "Yes. Send your reports and I will explain whether surgery is needed and what the alternatives are."
+  },
+  "city-raipur.faq3_a": {
+    "from": "Examinations, ultrasound scans, IUD insertion, procedures, surgery, IVF steps and delivery need an in-person visit.",
+    "to": "Examinations, ultrasound scans, IUD insertion, procedures, surgery, egg retrieval, embryo transfer and delivery need an in-person visit."
+  },
+  "city-bengaluru.in_person": {
+    "from": "Bengaluru is about an hour and 45 minutes from Mumbai by air. Examinations, scans, IUD insertion, procedures, surgery, IVF steps and delivery need an in-person visit. You can have tests and scans done in Bengaluru and share the reports with me, or visit my clinic in Mumbai.",
+    "to": "Bengaluru is about an hour and 45 minutes from Mumbai by air. Examinations, scans, IUD insertion, procedures, surgery, egg retrieval, embryo transfer and delivery need an in-person visit. Many tests and scans can be done in Bengaluru; send the reports to me on WhatsApp or by email, and visit my clinic in Mumbai when needed."
+  },
+  "city-bengaluru.faq1_a": {
+    "from": "Yes. Book a phone consultation on Topmate, choose a time that suits you, and I will call you. Share your reports before the call if you have them.",
+    "to": "Yes. Book a phone consultation on Topmate, choose a time that suits you, and I will call you. Send your reports on WhatsApp or by email before the call if you have them."
+  },
+  "city-bengaluru.faq2_a": {
+    "from": "Yes. We can go through your AMH and scan reports and discuss whether egg freezing makes sense for you.",
+    "to": "Yes. We go through your AMH and scan reports and discuss whether egg freezing makes sense for you."
+  },
+  "city-bengaluru.faq3_a": {
+    "from": "Examinations, ultrasound scans, IUD insertion, procedures, surgery, IVF steps and delivery need an in-person visit.",
+    "to": "Examinations, ultrasound scans, IUD insertion, procedures, surgery, egg retrieval, embryo transfer and delivery need an in-person visit."
+  },
+  "city-hyderabad.in_person": {
+    "from": "Hyderabad is about an hour and a half from Mumbai by air. Examinations, scans, IUD insertion, procedures, surgery, IVF steps and delivery need an in-person visit. You can have tests and scans done in Hyderabad and share the reports with me, or visit my clinic in Mumbai.",
+    "to": "Hyderabad is about an hour and a half from Mumbai by air. Examinations, scans, IUD insertion, procedures, surgery, egg retrieval, embryo transfer and delivery need an in-person visit. Many tests and scans can be done in Hyderabad; send the reports to me on WhatsApp or by email, and visit my clinic in Mumbai when needed."
+  },
+  "city-hyderabad.faq1_a": {
+    "from": "Yes. Book a phone consultation on Topmate, choose a time that suits you, and I will call you. Share your reports before the call if you have them.",
+    "to": "Yes. Book a phone consultation on Topmate, choose a time that suits you, and I will call you. Send your reports on WhatsApp or by email before the call if you have them."
+  },
+  "city-hyderabad.faq2_q": {
+    "from": "Can you review previous IVF cycles?",
+    "to": "Can you review my previous IVF cycles?"
+  },
+  "city-hyderabad.faq3_a": {
+    "from": "Examinations, ultrasound scans, IUD insertion, procedures, surgery, IVF steps and delivery need an in-person visit.",
+    "to": "Examinations, ultrasound scans, IUD insertion, procedures, surgery, egg retrieval, embryo transfer and delivery need an in-person visit."
+  },
+  "city-chennai.in_person": {
+    "from": "Chennai is about 2 hours from Mumbai by air. Examinations, scans, IUD insertion, procedures, surgery, IVF steps and delivery need an in-person visit. You can have tests and scans done in Chennai and share the reports with me, or visit my clinic in Mumbai.",
+    "to": "Chennai is about 2 hours from Mumbai by air. Examinations, scans, IUD insertion, procedures, surgery, egg retrieval, embryo transfer and delivery need an in-person visit. Many tests and scans can be done in Chennai; send the reports to me on WhatsApp or by email, and visit my clinic in Mumbai when needed."
+  },
+  "city-chennai.faq1_a": {
+    "from": "Yes. Book a phone consultation on Topmate, choose a time that suits you, and I will call you. Share your reports before the call if you have them.",
+    "to": "Yes. Book a phone consultation on Topmate, choose a time that suits you, and I will call you. Send your reports on WhatsApp or by email before the call if you have them."
+  },
+  "city-chennai.faq2_q": {
+    "from": "Which languages do you consult in?",
+    "to": "Can I get a second opinion on a C-section or hysterectomy recommendation?"
+  },
+  "city-chennai.faq3_a": {
+    "from": "Examinations, ultrasound scans, IUD insertion, procedures, surgery, IVF steps and delivery need an in-person visit.",
+    "to": "Examinations, ultrasound scans, IUD insertion, procedures, surgery, egg retrieval, embryo transfer and delivery need an in-person visit."
+  },
+  "city-kochi.intro": {
+    "from": "Women in Kochi, and those from Kerala living elsewhere, can consult me by phone on fertility, pregnancy, PCOS and other gynaecological concerns.",
+    "to": "Women in Kochi, and families from Kerala living elsewhere, can consult me by phone on fertility, pregnancy, PCOS and other gynaecological concerns."
+  },
+  "city-kochi.in_person": {
+    "from": "Kochi is about 2 hours from Mumbai by air. Examinations, scans, IUD insertion, procedures, surgery, IVF steps and delivery need an in-person visit. You can have tests and scans done in Kochi and share the reports with me, or visit my clinic in Mumbai.",
+    "to": "Kochi is about 2 hours from Mumbai by air. Examinations, scans, IUD insertion, procedures, surgery, egg retrieval, embryo transfer and delivery need an in-person visit. Many tests and scans can be done in Kochi; send the reports to me on WhatsApp or by email, and visit my clinic in Mumbai when needed."
+  },
+  "city-kochi.faq1_a": {
+    "from": "Yes. Book a phone consultation on Topmate, choose a time that suits you, and I will call you. Share your reports before the call if you have them.",
+    "to": "Yes. Book a phone consultation on Topmate, choose a time that suits you, and I will call you. Send your reports on WhatsApp or by email before the call if you have them."
+  },
+  "city-kochi.faq3_a": {
+    "from": "Examinations, ultrasound scans, IUD insertion, procedures, surgery, IVF steps and delivery need an in-person visit.",
+    "to": "Examinations, ultrasound scans, IUD insertion, procedures, surgery, egg retrieval, embryo transfer and delivery need an in-person visit."
+  },
+  "city-coimbatore.in_person": {
+    "from": "Coimbatore is about 2 hours from Mumbai by air. Examinations, scans, IUD insertion, procedures, surgery, IVF steps and delivery need an in-person visit. You can have tests and scans done in Coimbatore and share the reports with me, or visit my clinic in Mumbai.",
+    "to": "Coimbatore is about 2 hours from Mumbai by air. Examinations, scans, IUD insertion, procedures, surgery, egg retrieval, embryo transfer and delivery need an in-person visit. Many tests and scans can be done in Coimbatore; send the reports to me on WhatsApp or by email, and visit my clinic in Mumbai when needed."
+  },
+  "city-coimbatore.faq1_a": {
+    "from": "Yes. Book a phone consultation on Topmate, choose a time that suits you, and I will call you. Share your reports before the call if you have them.",
+    "to": "Yes. Book a phone consultation on Topmate, choose a time that suits you, and I will call you. Send your reports on WhatsApp or by email before the call if you have them."
+  },
+  "city-coimbatore.faq2_a": {
+    "from": "Yes. Images help, but the written report is usually enough.",
+    "to": "Yes. Images help, but the written report is usually enough. Send them on WhatsApp or by email before the call."
+  },
+  "city-coimbatore.faq3_a": {
+    "from": "Examinations, ultrasound scans, IUD insertion, procedures, surgery, IVF steps and delivery need an in-person visit.",
+    "to": "Examinations, ultrasound scans, IUD insertion, procedures, surgery, egg retrieval, embryo transfer and delivery need an in-person visit."
+  },
+  "city-visakhapatnam.in_person": {
+    "from": "Visakhapatnam is about 2 hours from Mumbai by air. Examinations, scans, IUD insertion, procedures, surgery, IVF steps and delivery need an in-person visit. You can have tests and scans done in Visakhapatnam and share the reports with me, or visit my clinic in Mumbai.",
+    "to": "Visakhapatnam is about 2 hours from Mumbai by air. Examinations, scans, IUD insertion, procedures, surgery, egg retrieval, embryo transfer and delivery need an in-person visit. Many tests and scans can be done in Visakhapatnam; send the reports to me on WhatsApp or by email, and visit my clinic in Mumbai when needed."
+  },
+  "city-visakhapatnam.faq1_a": {
+    "from": "Yes. Book a phone consultation on Topmate, choose a time that suits you, and I will call you. Share your reports before the call if you have them.",
+    "to": "Yes. Book a phone consultation on Topmate, choose a time that suits you, and I will call you. Send your reports on WhatsApp or by email before the call if you have them."
+  },
+  "city-visakhapatnam.faq2_a": {
+    "from": "Some medicines can be prescribed after a teleconsultation, within India's Telemedicine Practice Guidelines. Others need a video or in-person visit. I will tell you which apply.",
+    "to": "Some medicines can be prescribed after a phone consultation, within India's Telemedicine Practice Guidelines. Others need an in-person visit. I will tell you which apply."
+  },
+  "city-visakhapatnam.faq3_a": {
+    "from": "Examinations, ultrasound scans, IUD insertion, procedures, surgery, IVF steps and delivery need an in-person visit.",
+    "to": "Examinations, ultrasound scans, IUD insertion, procedures, surgery, egg retrieval, embryo transfer and delivery need an in-person visit."
+  },
+  "hub-online.intro": {
+    "from": "Wherever you live in India, you can consult me by phone. Many concerns, such as PCOS, fertility planning, second opinions on IVF, pregnancy questions, contraception and menopause, can be handled well without a clinic visit.",
+    "to": "Wherever you live in India, you can consult me by phone. Many concerns, such as PCOS, fertility planning, second opinions on IVF or surgery, pregnancy questions, contraception and menopause, can be handled well without a clinic visit. I consult in English, Hindi, Bengali, Marathi and Gujarati."
+  },
+  "hub-online.faq2_a": {
+    "from": "[Please confirm] Consultations are by phone. A video call can be arranged when it helps, for example for a breastfeeding latch check.",
+    "to": "Consultations are by phone. I call you at the time you book."
+  },
+  "hub-online.faq3_a": {
+    "from": "[Please confirm how patients should share reports: WhatsApp, email or Topmate upload.]",
+    "to": "Send your reports, scans and a list of your medicines on WhatsApp or by email before the call."
+  },
+  "hub-online.faq4_a": {
+    "from": "Yes, where it is allowed under India's Telemedicine Practice Guidelines. Some medicines need a video or in-person consultation first.",
+    "to": "Yes, where it is allowed under India's Telemedicine Practice Guidelines. Some medicines need an in-person consultation first, and I will tell you when that is the case."
   }
 }
