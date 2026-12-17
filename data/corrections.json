@@ -70,7 +70,7 @@
   },
   "laparoscopic-surgery.faq1_a": {
     "from": "Most women go home within a day and return to light work in one to two weeks. Recovery after hysteroscopy is usually within a few hours or one day at most. Rarely, may take more than a day. Most patients get the procedure done under Dr. Pal's care and are discharged within 1/2 hours follwing the procedure.",
-    "to": "After laparoscopy, most women go home within a day and return to light work in one to two weeks. After hysteroscopy, most women go home within a few hours of the procedure; rarely, recovery takes more than a day."
+    "to": "After laparoscopic or robotic surgery, most women go home within a day and return to light work in one to two weeks. After hysteroscopy, most women go home within an hour or two of the procedure."
   },
   "laparoscopic-surgery.faq5_a": {
     "from": "It depends on the operation. After hysteroscopy, often in the next cycle. After a myomectomy, usually after a 3-4 months.",
@@ -94,7 +94,7 @@
   },
   "adenomyosis-treatment.approach_points": {
     "from": "• Pain relief and medicines to reduce bleeding\n• Hormonal tablets that shrink the lining and reduce pain\n• The Mirena IUD, which is often very effective\n• Fertility planning, since adenomyosis can affect implantation\nI have published the FIRST INDIAN STUDY on a novel uterus preserving procedure called MICROWAVE ABLATION OF ADENOMYOSIS where I use thermal energy to burn the actve adenomyotic tissue without causing any damage to the normal uterine tissue. I have published a study where this procedure and its beneficial outcomes have benefitted over 500 patients.\nAdenomyomectomy, which means cutting out the diseased adenomyotic tissue from the normal uterus.\n• Hysterectomy for severe symptoms when family is complete",
-    "to": "• Pain relief and medicines to reduce bleeding\n• Hormonal tablets that shrink the lining and reduce pain\n• The Mirena IUD, which is often very effective\n• Fertility planning, since adenomyosis can affect implantation\n• Microwave ablation of adenomyosis: a uterus-preserving procedure that uses heat to destroy the affected adenomyosis tissue without damaging the normal uterine muscle. I published the first Indian study on this procedure, and more than 500 patients have benefited from it.\n• Adenomyomectomy: surgically removing the diseased adenomyosis tissue while keeping the uterus\n• Hysterectomy for severe symptoms when family is complete"
+    "to": "• Pain relief and medicines to reduce bleeding\n• Hormonal tablets that shrink the lining and reduce pain\n• The Mirena IUD, which is often very effective\n• Fertility planning, since adenomyosis can affect implantation\n• Microwave ablation of adenomyosis: a uterus-preserving procedure that uses heat to destroy the affected adenomyosis tissue without damaging the normal uterine muscle. I have published research on this procedure and have wide experience with it.\n• Adenomyomectomy: surgically removing the diseased adenomyosis tissue while keeping the uterus\n• Hysterectomy for severe symptoms when family is complete"
   },
   "adenomyosis-treatment.expect": {
     "from": "1. Review of symptoms and scan with adenomyosis mapping or MRI.\n2. Blood test for anaemia.\n3. A treatment plan and follow-up after 3 months.",
@@ -218,7 +218,7 @@
   },
   "shared.how_it_works": {
     "from": "1. Book a slot on Topmate and pay securely online.\n2. Share your reports, scans and a list of your medicines before the call, if you have them.\n3. I call you at the booked time. We go through your history and questions.\n4. You get a clear plan: tests to do, treatment to start, and whether you need to be seen in person.",
-    "to": "1. Book a slot on Topmate and pay securely online.\n2. Keep your reports, scans and a list of your medicines ready for the call.\n3. I call you at the booked time. We go through your history and your questions.\n4. You get a clear plan: tests to do, treatment to start, and whether you need to be seen in person."
+    "to": "1. Book a slot on Topmate and pay securely online.\n2. Send your reports, scans and a list of your medicines on WhatsApp or by email before the call.\n3. I call you at the booked time. We go through your history and your questions.\n4. You get a clear plan: tests to do, treatment to start, and whether you need to be seen in person."
   },
   "shared.languages": {
     "from": "[Please confirm] I consult in English and Hindi.",
@@ -279,5 +279,57 @@
   "city-chennai.faq2_a": {
     "from": "[Please confirm] Consultations are in English and Hindi.",
     "to": "I consult in English, Hindi, Bengali, Marathi and Gujarati."
+  },
+  "high-risk-pregnancy.approach_points": {
+    "from": "• A detailed review of your medical and pregnancy history and reports\n• A personalised schedule of visits, blood tests and growth and Doppler scans\n• Close control of blood pressure, sugar and thyroid levels, together with your physician where needed\n• Clear instructions on warning signs and when to come in straight away\n• Planning the timing and mode of delivery, with access to a hospital that has neonatal intensive care",
+    "to": "• A detailed review of your medical and pregnancy history and reports\n• A personalised schedule of visits, blood tests and growth and Doppler scans\n• Close control of blood pressure, sugar and thyroid levels, together with your physician where needed\n• Clear instructions on warning signs and when to come in straight away\n• Planning the timing and mode of delivery at a leading Mumbai hospital with a neonatal intensive care unit (NICU)"
+  },
+  "natural-birth.online_text": {
+    "from": "Birth planning, questions about VBAC and second opinions can be done by phone. Labour and delivery take place in person at the hospital where I deliver in Mumbai.",
+    "to": "Birth planning, questions about VBAC and second opinions can be done by phone. Labour and delivery take place in person at a leading hospital in Mumbai with a neonatal intensive care unit (NICU)."
+  },
+  "lactation-consultation.expect": {
+    "from": "1. We discuss how feeding is going and any concerns.\n2. If useful, you can show me a feed on a video call so I can see the latch.\n3. You get a step-by-step plan and a follow-up if needed.",
+    "to": "1. We discuss how feeding is going and any concerns.\n2. You get a step-by-step plan and a follow-up if needed."
+  },
+  "laparoscopic-surgery.title": {
+    "from": "Laparoscopic Gynae Surgery in Mumbai | Dr. Sanchari Pal",
+    "to": "Laparoscopic & Robotic Gynae Surgery | Dr. Sanchari Pal"
+  },
+  "laparoscopic-surgery.meta": {
+    "from": "Keyhole (laparoscopic and hysteroscopic) surgery for fibroids, cysts, endometriosis, polyps and septum, with smaller cuts and faster recovery. Mumbai.",
+    "to": "Keyhole and robotic surgery for fibroids, cysts, endometriosis, adenomyosis, polyps and septum, with smaller cuts and faster recovery. Mumbai."
+  },
+  "laparoscopic-surgery.h1": {
+    "from": "Laparoscopic and hysteroscopic surgery",
+    "to": "Laparoscopic, robotic and hysteroscopic surgery"
+  },
+  "laparoscopic-surgery.what": {
+    "from": "In laparoscopy, a thin camera and fine instruments are passed through small cuts in the abdomen, usually 5 to 10 mm. It is used to remove fibroids and ovarian cysts, treat endometriosis, manage ectopic pregnancy, check and open the fallopian tubes, and perform hysterectomy. In hysteroscopy, a thin camera is passed through the cervix to look inside the uterus and remove polyps, fibroids, a septum or adhesions, with no cuts on the abdomen. I hold a fellowship in minimal access surgery.",
+    "to": "In laparoscopy, a thin camera and fine instruments are passed through small cuts in the abdomen, usually 5 to 10 mm. It is used to remove fibroids and ovarian cysts, treat endometriosis, manage ectopic pregnancy, check and open the fallopian tubes, and perform hysterectomy. In robotic surgery, the same keyhole approach is used, with the surgeon controlling robotic instruments that give a magnified 3D view and very precise movements, which helps in complex operations such as deep endometriosis or large fibroids. In hysteroscopy, a thin camera is passed through the cervix to look inside the uterus and remove polyps, fibroids, a septum or adhesions, with no cuts on the abdomen. I hold a fellowship in minimal access surgery."
+  },
+  "laparoscopic-surgery.approach_points": {
+    "from": "• Careful pre-operative assessment, including detailed scans\n• Fertility-preserving techniques where pregnancy is still planned\n• Day-care or short-stay surgery where possible\n• Clear pain relief and recovery instructions\n• Follow-up with results and next steps",
+    "to": "• Careful pre-operative assessment, including detailed scans\n• Robotic-assisted surgery for complex cases, where it offers an advantage\n• Fertility-preserving techniques where pregnancy is still planned\n• Day-care or short-stay surgery where possible\n• Clear pain relief and recovery instructions\n• Follow-up with results and next steps"
+  },
+  "hysterectomy.what": {
+    "from": "A hysterectomy is the removal of the uterus. It may be total (uterus and cervix) or subtotal, and the ovaries and tubes may or may not be removed, depending on your age and condition. In younger women I usually try to keep the ovaries, because they continue to make hormones. Most hysterectomies can be done laparoscopically or through the vagina, which means a faster recovery than open surgery.",
+    "to": "A hysterectomy is the removal of the uterus. It may be total (uterus and cervix) or subtotal, and the ovaries and tubes may or may not be removed, depending on your age and condition. In younger women I usually try to keep the ovaries, because they continue to make hormones. Most hysterectomies can be done laparoscopically, robotically or through the vagina, which means a faster recovery than open surgery."
+  },
+  "hysterectomy.approach_points": {
+    "from": "• Honest discussion of alternatives\n• Laparoscopic or vaginal hysterectomy where possible\n• Keeping the ovaries when appropriate\n• Early mobility and a short hospital stay\n• Advice on menopause symptoms if the ovaries are removed",
+    "to": "• Honest discussion of alternatives\n• Laparoscopic, robotic or vaginal hysterectomy where possible\n• Keeping the ovaries when appropriate\n• Early mobility and a short hospital stay\n• Advice on menopause symptoms if the ovaries are removed"
+  },
+  "copper-t-insertion.approach": {
+    "from": "I make sure the Copper T suits you, since it can make periods heavier for some women, and insert it gently in the clinic.",
+    "to": "I make sure the Copper T suits you and insert it gently in the clinic."
+  },
+  "copper-t-insertion.expect": {
+    "from": "1. Consultation.\n2. Insertion in about 5 to 10 minutes.\n3. Mild cramping for a day or two.\n4. Periods may be heavier for the first few months.\n5. Check-up after 4 to 6 weeks.",
+    "to": "1. Consultation.\n2. Insertion in about 5 to 10 minutes.\n3. Mild cramping for a day or two.\n4. Check-up after 4 to 6 weeks."
+  },
+  "shared.telemedicine_note": {
+    "from": "Phone consultations follow India's Telemedicine Practice Guidelines. Some medicines can only be prescribed after a video or in-person consultation, and some conditions need an examination. I will always tell you when that is the case.",
+    "to": "Phone consultations follow India's Telemedicine Practice Guidelines. Some medicines cannot be prescribed after a phone consultation alone, and some conditions need an examination. I will always tell you when that is the case."
   }
 }

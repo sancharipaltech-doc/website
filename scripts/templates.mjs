@@ -73,6 +73,7 @@ function physicianNode(site) {
     sameAs: [site.instagramUrl, site.linkedinUrl],
   };
   if (site.clinic.address) node.address.streetAddress = site.clinic.address;
+  if (site.clinic.openingHours) node.openingHours = site.clinic.openingHours;
   return node;
 }
 

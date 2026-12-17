@@ -1,6 +1,6 @@
 {
   "_readme": "Site-wide settings for the generated pages. While draft is true (previews), every page is built, marked noindex and shows a banner. With draft false, only pages marked \"reviewed\": true are published, and the build stops if any published page, the shared blocks or the treatments hub still has placeholder text or is not reviewed.",
-  "draft": true,
+  "draft": false,
   "domain": "https://www.drsancharipal.com",
   "name": "Dr. Sanchari Pal",
   "credentials": "MS (OBGY), DNB",
@@ -12,11 +12,12 @@
   "phone": "+918017405355",
   "clinic": {
     "name": "Dr. Sanchari Pal's Clinic",
-    "address": "",
+    "address": "Sion",
     "city": "Mumbai",
     "region": "Maharashtra",
-    "hours": "",
-    "mapsLink": "https://share.google/4KmeWMh4wgE3LYRk8"
+    "hours": "7:00 am – 11:00 pm",
+    "mapsLink": "https://share.google/4KmeWMh4wgE3LYRk8",
+    "openingHours": "Mo-Su 07:00-23:00"
   },
   "categories": [
     {

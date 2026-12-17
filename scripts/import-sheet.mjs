@@ -143,7 +143,8 @@ function apply(target, key, value, label) {
     target[key] = lines(value);
   } else if (key === "related") {
     target.related = lines(value).map((name) => {
-      const t = treatments.find((x) => x.name.toLowerCase() === name.toLowerCase() || x.slug === name);
+      const key = name.toLowerCase().trim();
+      const t = treatments.find((x) => x.name.toLowerCase() === key || x.slug === key || (x.aliases || []).some((a) => a.toLowerCase() === key));
       if (!t) stats.notes.push(`${label}: related topic "${name}" has no page, so it is not linked.`);
       return t?.slug;
     }).filter(Boolean);

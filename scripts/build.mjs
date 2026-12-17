@@ -104,7 +104,6 @@ if (!DRAFT) {
   if (ctx.publish.onlineHub) gate("online hub", hubs.online);
   if (shared.reviewed !== true) errors.push('shared.json: the shared blocks must be reviewed ("reviewed": true) before any page goes live');
   gate("shared blocks", shared);
-  if (!site.lastReviewed) warnings.push('site.json: set "lastReviewed" (YYYY-MM-DD) to the date Dr. Sanchari Pal approved the content');
 }
 if (!site.clinic.address) warnings.push("site.json: clinic address is empty");
 

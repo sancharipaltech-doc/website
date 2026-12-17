@@ -30,7 +30,7 @@
       "A personalised schedule of visits, blood tests and growth and Doppler scans",
       "Close control of blood pressure, sugar and thyroid levels, together with your physician where needed",
       "Clear instructions on warning signs and when to come in straight away",
-      "Planning the timing and mode of delivery, with access to a hospital that has neonatal intensive care"
+      "Planning the timing and mode of delivery at a leading Mumbai hospital with a neonatal intensive care unit (NICU)"
     ],
     "expect_h": "What to expect",
     "expect": [
@@ -67,7 +67,11 @@
       "hypertension-in-pregnancy",
       "diabetes-in-pregnancy",
       "recurrent-miscarriage",
-      "obstetric-intensive-care"
+      "obstetric-intensive-care",
+      "medical-disorders-in-pregnancy",
+      "pregnancy-after-35",
+      "bleeding-in-pregnancy",
+      "anaemia-in-pregnancy"
     ],
     "keywords": [
       "high risk pregnancy doctor Mumbai",
@@ -263,7 +267,7 @@
       "After birth: skin-to-skin contact, early breastfeeding and a check before you go home."
     ],
     "online_h": "Phone consultation or clinic visit?",
-    "online_text": "Birth planning, questions about VBAC and second opinions can be done by phone. Labour and delivery take place in person at the hospital where I deliver in Mumbai.",
+    "online_text": "Birth planning, questions about VBAC and second opinions can be done by phone. Labour and delivery take place in person at a leading hospital in Mumbai with a neonatal intensive care unit (NICU).",
     "faqs": [
       {
         "q": "Can I have a normal delivery after a C-section?",
@@ -616,7 +620,6 @@
     "expect_h": "What to expect",
     "expect": [
       "We discuss how feeding is going and any concerns.",
-      "If useful, you can show me a feed on a video call so I can see the latch.",
       "You get a step-by-step plan and a follow-up if needed."
     ],
     "online_h": "Phone consultation or clinic visit?",
@@ -650,6 +653,288 @@
       "low milk supply advice"
     ],
     "reviewed": true
+  },
+  {
+    "slug": "medical-disorders-in-pregnancy",
+    "name": "Medical conditions in pregnancy",
+    "category": "pregnancy",
+    "schemaType": "MedicalTherapy",
+    "aliases": [
+      "Other medical disorders complicating pregnacy",
+      "Other medical disorders complicating pregnancy",
+      "Medical disorders in pregnancy"
+    ],
+    "online": "Partly",
+    "onlineNote": "Planning, medicine review and follow-up by phone. Scans, examinations and delivery in person.",
+    "title": "Thyroid & Other Conditions in Pregnancy | Dr. Sanchari Pal",
+    "meta": "Pregnancy care for women with thyroid, heart, kidney, liver, epilepsy, asthma or autoimmune conditions: planning, safe medicines and close monitoring.",
+    "h1": "Medical conditions in pregnancy",
+    "intro": "Many women start pregnancy with a long-term condition such as thyroid disease, epilepsy or asthma, and some develop one during pregnancy. With planning and the right team, most go on to have a healthy pregnancy and baby.",
+    "what_h": "Which conditions need extra care?",
+    "what": "Pregnancy changes how the body handles many conditions and medicines. Thyroid disease, heart and kidney disease, epilepsy, asthma, autoimmune conditions such as lupus and antiphospholipid syndrome, liver problems and a history of blood clots all need a plan. Some conditions appear only in pregnancy, such as intrahepatic cholestasis of pregnancy, which causes itching, especially of the palms and soles, in the later months. I work together with your physician or specialist, so your condition and your pregnancy are managed as one plan.",
+    "signs_h": "Plan your pregnancy with a specialist if you have",
+    "signs": [
+      "Thyroid disease (an underactive or overactive thyroid)",
+      "Heart disease or kidney disease",
+      "Epilepsy or another neurological condition",
+      "Asthma or another lung condition",
+      "Lupus, antiphospholipid syndrome or another autoimmune condition",
+      "A past blood clot, or a clotting disorder",
+      "Itching in late pregnancy, especially of the palms and soles"
+    ],
+    "approach_h": "How I manage it",
+    "approach": "Ideally we meet before you conceive, so your condition is well controlled and your medicines are safe for pregnancy. During pregnancy I see you more often and coordinate with your other doctors.",
+    "approach_points": [
+      "Preconception review of your condition and medicines",
+      "Switching to pregnancy-safe medicines where needed, without stopping treatment abruptly",
+      "Joint care with your physician, cardiologist, neurologist or other specialist",
+      "Regular blood tests and growth scans",
+      "A delivery plan at a leading Mumbai hospital with a neonatal intensive care unit (NICU)"
+    ],
+    "expect_h": "What to expect",
+    "expect": [
+      "A detailed review of your condition, reports and medicines.",
+      "A written plan for each trimester, shared with your other doctors.",
+      "More frequent check-ups and tests than in a routine pregnancy.",
+      "A plan for delivery and for the weeks after birth."
+    ],
+    "online_h": "Phone consultation or clinic visit?",
+    "online_text": "Planning a pregnancy, reviewing medicines and follow-up questions work well by phone. Examinations, scans and delivery are done in person.",
+    "faqs": [
+      {
+        "q": "Is it safe to take thyroid medicine in pregnancy?",
+        "a": "Yes. Thyroid hormone tablets are safe and important for your baby's development. The dose often needs increasing in pregnancy, so your thyroid levels are checked regularly."
+      },
+      {
+        "q": "Should I stop my epilepsy medicine when I get pregnant?",
+        "a": "No. Stopping suddenly can cause seizures, which are risky for you and your baby. Some medicines are safer than others in pregnancy, so plan ahead with me and your neurologist, and take a higher dose of folic acid as advised."
+      },
+      {
+        "q": "Can I have a baby if I have heart disease?",
+        "a": "Many women with heart disease have successful pregnancies. It needs careful assessment before pregnancy and close care with a cardiologist throughout."
+      },
+      {
+        "q": "Why is itching in late pregnancy a concern?",
+        "a": "Itching, especially of the palms and soles, can be a sign of intrahepatic cholestasis of pregnancy, a liver condition that needs blood tests and monitoring. Tell your doctor promptly."
+      }
+    ],
+    "related": [
+      "high-risk-pregnancy",
+      "preconception-counselling",
+      "hypertension-in-pregnancy",
+      "diabetes-in-pregnancy"
+    ],
+    "keywords": [],
+    "reviewed": false
+  },
+  {
+    "slug": "pregnancy-after-35",
+    "name": "Pregnancy after 35",
+    "category": "pregnancy",
+    "schemaType": "MedicalTherapy",
+    "aliases": [
+      "Pregnancy over 35 years of age",
+      "Pregnancy over 35"
+    ],
+    "online": "Partly",
+    "onlineNote": "Planning, counselling and report review by phone. Scans and delivery in person.",
+    "title": "Pregnancy After 35: Planning & Care | Dr. Sanchari Pal",
+    "meta": "Planning or expecting a baby after 35 or 40? Fertility, screening tests, risks and care explained clearly. Phone consults and Mumbai clinic.",
+    "h1": "Pregnancy after 35",
+    "intro": "More women are having babies in their late 30s and 40s, and most have healthy pregnancies. Knowing what changes with age helps you plan well and get the right care at the right time.",
+    "what_h": "What changes after 35?",
+    "what": "Fertility falls gradually from the early 30s and more quickly after 35, so it can take longer to conceive. The chance of miscarriage and of chromosomal conditions such as Down syndrome rises with age. Older mothers are also more likely to develop high blood pressure, gestational diabetes and placenta problems, and to need a caesarean section. None of this means something will go wrong: it means we screen and monitor a little more closely.",
+    "signs_h": "This page is for you if you",
+    "signs": [
+      "Are 35 or older and planning a pregnancy",
+      "Are pregnant and 35 or older",
+      "Have been trying for 6 months without success and are over 35",
+      "Are thinking about egg freezing to keep options open"
+    ],
+    "approach_h": "How I care for you",
+    "approach": "I start with your overall health and fertility, then plan screening and monitoring through the pregnancy.",
+    "approach_points": [
+      "A preconception check: blood pressure, sugar, thyroid and medicines",
+      "A fertility assessment if you are trying, without waiting too long",
+      "First-trimester screening, with NIPT or diagnostic tests if you want them",
+      "Closer monitoring of blood pressure, sugar and the baby's growth",
+      "Planning the timing and mode of delivery together"
+    ],
+    "expect_h": "What to expect",
+    "expect": [
+      "A consultation about your health, history and plans.",
+      "Tests before or early in pregnancy.",
+      "Regular check-ups and scans, a little more often in the third trimester.",
+      "A clear birth plan."
+    ],
+    "online_h": "Phone consultation or clinic visit?",
+    "online_text": "Planning, counselling about tests, and report reviews can be done by phone. Scans, examinations and delivery are done in person.",
+    "faqs": [
+      {
+        "q": "How long should I try before seeing a doctor after 35?",
+        "a": "Six months. After 40, it is worth seeing a doctor straight away when you start trying."
+      },
+      {
+        "q": "Can I have a normal delivery after 35?",
+        "a": "Yes. Many women over 35 have a normal delivery. The plan depends on how your pregnancy goes."
+      },
+      {
+        "q": "Do I need extra tests for Down syndrome?",
+        "a": "Screening is offered to all pregnant women, but the chance rises with age. I explain the options, including NIPT and diagnostic tests, so you can decide."
+      },
+      {
+        "q": "Should I freeze my eggs?",
+        "a": "If you want to delay pregnancy, egg freezing before 35 gives the best chances. After 35 it is still possible, and we can discuss whether it makes sense for you."
+      }
+    ],
+    "related": [
+      "high-risk-pregnancy",
+      "preconception-counselling",
+      "genetic-counselling",
+      "egg-freezing"
+    ],
+    "keywords": [],
+    "reviewed": false
+  },
+  {
+    "slug": "bleeding-in-pregnancy",
+    "name": "Bleeding in pregnancy",
+    "category": "pregnancy",
+    "schemaType": "MedicalTherapy",
+    "aliases": [
+      "Bleeding in pregnancy",
+      "Bleeding during pregnancy"
+    ],
+    "online": "Clinic only",
+    "onlineNote": "Bleeding needs an examination and scan. Phone follow-up only after you have been seen.",
+    "title": "Bleeding in Pregnancy: When to Worry | Dr. Sanchari Pal",
+    "meta": "Bleeding or spotting in pregnancy: common causes in early and late pregnancy, warning signs, and when to go to hospital. Dr. Sanchari Pal, Mumbai.",
+    "h1": "Bleeding in pregnancy",
+    "intro": "Bleeding in pregnancy is frightening, but it does not always mean something is wrong. It always needs to be checked, and some bleeding needs urgent care.",
+    "what_h": "Why bleeding happens",
+    "what": "In early pregnancy, light spotting can happen when the pregnancy implants, after sex or after an internal examination. Bleeding can also be a sign of a threatened miscarriage, a miscarriage, or an ectopic pregnancy, where the pregnancy grows outside the womb. Later in pregnancy, bleeding can come from a low-lying placenta (placenta previa), the placenta separating early (placental abruption), or the start of labour. Women with an Rh-negative blood group may need an anti-D injection after bleeding.",
+    "signs_h": "Go to hospital straight away if you have",
+    "signs": [
+      "Heavy bleeding, or bleeding with clots",
+      "Bleeding with severe abdominal pain or shoulder-tip pain",
+      "Dizziness, fainting or a fast heartbeat",
+      "Bleeding in the second half of pregnancy",
+      "Bleeding with reduced baby movements"
+    ],
+    "approach_h": "How I assess and treat it",
+    "approach": "I find the cause first, with an examination and an ultrasound, and then plan treatment.",
+    "approach_points": [
+      "Ultrasound to check the pregnancy and the placenta",
+      "Blood tests, including blood group and pregnancy hormone levels",
+      "Anti-D injection for Rh-negative mothers when needed",
+      "Treatment of ectopic pregnancy, by medicine or keyhole surgery",
+      "Close monitoring, and delivery planning in later pregnancy"
+    ],
+    "expect_h": "What to expect",
+    "expect": [
+      "An examination and ultrasound.",
+      "Blood tests.",
+      "A clear explanation of the cause and the next steps.",
+      "Follow-up scans where needed."
+    ],
+    "online_h": "Phone consultation or clinic visit?",
+    "online_text": "Bleeding in pregnancy needs to be seen in person. If it is heavy or painful, go to the nearest hospital or call 108. Phone follow-up can help after you have been examined.",
+    "faqs": [
+      {
+        "q": "Is spotting in early pregnancy normal?",
+        "a": "Light spotting is common and often harmless, but it should always be checked with a scan to confirm the pregnancy is in the womb and developing."
+      },
+      {
+        "q": "Does bleeding mean I am having a miscarriage?",
+        "a": "Not necessarily. Many women who bleed in early pregnancy go on to have healthy babies. A scan helps find out."
+      },
+      {
+        "q": "What is an Rh-negative blood group and why does it matter?",
+        "a": "If your blood group is Rh-negative, bleeding in pregnancy can make your body produce antibodies that affect future pregnancies. An anti-D injection prevents this."
+      },
+      {
+        "q": "Is bleeding after sex in pregnancy dangerous?",
+        "a": "The cervix is more sensitive in pregnancy, so light bleeding after sex can happen. It should still be checked, especially if it is heavy or comes with pain."
+      }
+    ],
+    "related": [
+      "high-risk-pregnancy",
+      "recurrent-miscarriage",
+      "transvaginal-ultrasound",
+      "obstetric-intensive-care"
+    ],
+    "keywords": [],
+    "reviewed": false
+  },
+  {
+    "slug": "anaemia-in-pregnancy",
+    "name": "Anaemia in pregnancy",
+    "category": "pregnancy",
+    "schemaType": "MedicalTherapy",
+    "aliases": [
+      "Anemia in pregnancy",
+      "Anaemia in pregnancy"
+    ],
+    "online": "Partly",
+    "onlineNote": "Report review, diet and tablets by phone. IV iron and blood transfusion in person.",
+    "title": "Anaemia in Pregnancy: Causes & Treatment | Dr. Sanchari Pal",
+    "meta": "Low haemoglobin in pregnancy is common in India. Causes, symptoms, iron tablets, IV iron and diet, explained by Dr. Sanchari Pal. Phone or clinic.",
+    "h1": "Anaemia in pregnancy",
+    "intro": "Anaemia, or low haemoglobin, is one of the most common problems in pregnancy in India. It is easy to test for and usually easy to treat, and treating it early makes pregnancy and birth safer.",
+    "what_h": "What is anaemia in pregnancy?",
+    "what": "Anaemia means there is not enough haemoglobin in the blood to carry oxygen. In pregnancy, a haemoglobin level below 11 g/dL is considered anaemia. The most common cause is low iron, as the baby and the extra blood volume of pregnancy need more iron. Low folic acid or vitamin B12, and inherited conditions such as thalassaemia trait, can also cause it. Untreated anaemia increases tiredness, the risk of preterm birth and a small baby, and makes heavy bleeding at birth more dangerous.",
+    "signs_h": "Common signs",
+    "signs": [
+      "Tiredness and weakness",
+      "Breathlessness, especially on climbing stairs",
+      "Dizziness or headaches",
+      "Pale skin, lips or nails",
+      "A fast heartbeat",
+      "Craving to eat ice, clay or other non-food items"
+    ],
+    "approach_h": "How I treat it",
+    "approach": "Treatment depends on how low your haemoglobin is, the cause, and how far along you are.",
+    "approach_points": [
+      "Blood tests to find the cause, including iron studies and thalassaemia screening where needed",
+      "Iron tablets, with advice on taking them so they work and cause fewer side effects",
+      "Intravenous (IV) iron when tablets are not enough or time is short before delivery",
+      "Diet advice: iron-rich foods, vitamin C with meals, and no tea or coffee with meals",
+      "Blood transfusion only in severe cases"
+    ],
+    "expect_h": "What to expect",
+    "expect": [
+      "A blood test to confirm anaemia and find the cause.",
+      "A treatment plan, usually starting with tablets.",
+      "A repeat blood test after 3 to 4 weeks to check the response.",
+      "IV iron in the clinic if needed."
+    ],
+    "online_h": "Phone consultation or clinic visit?",
+    "online_text": "Reviewing your blood reports, starting iron tablets and diet advice can all be done by phone. IV iron and blood transfusion are given in person.",
+    "faqs": [
+      {
+        "q": "Why do iron tablets upset my stomach?",
+        "a": "Iron tablets can cause nausea, constipation or dark stools. Taking them with food, or a different type of iron, often helps. Do not stop them without advice."
+      },
+      {
+        "q": "Is IV iron safe in pregnancy?",
+        "a": "Yes, from the second trimester. It raises haemoglobin faster than tablets and is given in the clinic under supervision."
+      },
+      {
+        "q": "Which foods help?",
+        "a": "Green leafy vegetables, dals, jaggery, dates, eggs, meat and fish are good sources of iron. Vitamin C from lemon or amla helps absorption."
+      },
+      {
+        "q": "Do I need to be tested for thalassaemia?",
+        "a": "If your haemoglobin is low and does not improve with iron, or if there is a family history, thalassaemia screening is advised for you and your partner."
+      }
+    ],
+    "related": [
+      "high-risk-pregnancy",
+      "prenatal-counselling",
+      "genetic-counselling"
+    ],
+    "keywords": [],
+    "reviewed": false
   },
   {
     "slug": "infertility-treatment",
@@ -1239,17 +1524,17 @@
   },
   {
     "slug": "laparoscopic-surgery",
-    "name": "Laparoscopic and hysteroscopic surgery",
+    "name": "Laparoscopic, robotic and hysteroscopic surgery",
     "category": "gynae",
     "schemaType": "MedicalProcedure",
     "online": "Partly",
     "onlineNote": "Surgical opinions and report review by phone. Surgery and post-operative checks in Mumbai.",
-    "title": "Laparoscopic Gynae Surgery in Mumbai | Dr. Sanchari Pal",
-    "meta": "Keyhole (laparoscopic and hysteroscopic) surgery for fibroids, cysts, endometriosis, polyps and septum, with smaller cuts and faster recovery. Mumbai.",
-    "h1": "Laparoscopic and hysteroscopic surgery",
+    "title": "Laparoscopic & Robotic Gynae Surgery | Dr. Sanchari Pal",
+    "meta": "Keyhole and robotic surgery for fibroids, cysts, endometriosis, adenomyosis, polyps and septum, with smaller cuts and faster recovery. Mumbai.",
+    "h1": "Laparoscopic, robotic and hysteroscopic surgery",
     "intro": "Many gynaecological operations can now be done through small keyhole cuts, or through the vagina with no cuts at all. That usually means less pain, a shorter hospital stay and a quicker return to normal life.",
     "what_h": "What is minimal access surgery?",
-    "what": "In laparoscopy, a thin camera and fine instruments are passed through small cuts in the abdomen, usually 5 to 10 mm. It is used to remove fibroids and ovarian cysts, treat endometriosis, manage ectopic pregnancy, check and open the fallopian tubes, and perform hysterectomy. In hysteroscopy, a thin camera is passed through the cervix to look inside the uterus and remove polyps, fibroids, a septum or adhesions, with no cuts on the abdomen. I hold a fellowship in minimal access surgery.",
+    "what": "In laparoscopy, a thin camera and fine instruments are passed through small cuts in the abdomen, usually 5 to 10 mm. It is used to remove fibroids and ovarian cysts, treat endometriosis, manage ectopic pregnancy, check and open the fallopian tubes, and perform hysterectomy. In robotic surgery, the same keyhole approach is used, with the surgeon controlling robotic instruments that give a magnified 3D view and very precise movements, which helps in complex operations such as deep endometriosis or large fibroids. In hysteroscopy, a thin camera is passed through the cervix to look inside the uterus and remove polyps, fibroids, a septum or adhesions, with no cuts on the abdomen. I hold a fellowship in minimal access surgery.",
     "signs_h": "Keyhole surgery is used for",
     "signs": [
       "Fibroids (myomectomy) and ovarian cysts",
@@ -1264,6 +1549,7 @@
     "approach": "I recommend surgery only when it will help, and I choose the least invasive safe option. Before any operation, I explain what will be done, the risks, and what recovery looks like.",
     "approach_points": [
       "Careful pre-operative assessment, including detailed scans",
+      "Robotic-assisted surgery for complex cases, where it offers an advantage",
       "Fertility-preserving techniques where pregnancy is still planned",
       "Day-care or short-stay surgery where possible",
       "Clear pain relief and recovery instructions",
@@ -1282,7 +1568,7 @@
     "faqs": [
       {
         "q": "How long does recovery take after laparoscopy?",
-        "a": "After laparoscopy, most women go home within a day and return to light work in one to two weeks. After hysteroscopy, most women go home within a few hours of the procedure; rarely, recovery takes more than a day."
+        "a": "After laparoscopic or robotic surgery, most women go home within a day and return to light work in one to two weeks. After hysteroscopy, most women go home within an hour or two of the procedure."
       },
       {
         "q": "Will there be scars?",
@@ -1318,7 +1604,10 @@
       "keyhole surgery for fibroids cysts",
       "hysteroscopy Mumbai"
     ],
-    "reviewed": true
+    "reviewed": true,
+    "aliases": [
+      "Laparoscopic and hysteroscopic surgery"
+    ]
   },
   {
     "slug": "hysterectomy",
@@ -1332,7 +1621,7 @@
     "h1": "Hysterectomy",
     "intro": "A hysterectomy is a big decision. I make sure you understand why it is recommended, what the alternatives are, and how to recover well if you go ahead.",
     "what_h": "What is a hysterectomy?",
-    "what": "A hysterectomy is the removal of the uterus. It may be total (uterus and cervix) or subtotal, and the ovaries and tubes may or may not be removed, depending on your age and condition. In younger women I usually try to keep the ovaries, because they continue to make hormones. Most hysterectomies can be done laparoscopically or through the vagina, which means a faster recovery than open surgery.",
+    "what": "A hysterectomy is the removal of the uterus. It may be total (uterus and cervix) or subtotal, and the ovaries and tubes may or may not be removed, depending on your age and condition. In younger women I usually try to keep the ovaries, because they continue to make hormones. Most hysterectomies can be done laparoscopically, robotically or through the vagina, which means a faster recovery than open surgery.",
     "signs_h": "Hysterectomy may be considered for",
     "signs": [
       "Heavy bleeding that has not responded to other treatment",
@@ -1345,7 +1634,7 @@
     "approach": "For non-cancerous conditions, I first discuss alternatives such as medicines, the hormonal IUD (Mirena), or removing only the fibroids. If hysterectomy is the right choice, I plan the least invasive safe route.",
     "approach_points": [
       "Honest discussion of alternatives",
-      "Laparoscopic or vaginal hysterectomy where possible",
+      "Laparoscopic, robotic or vaginal hysterectomy where possible",
       "Keeping the ovaries when appropriate",
       "Early mobility and a short hospital stay",
       "Advice on menopause symptoms if the ovaries are removed"
@@ -1565,7 +1854,7 @@
       "Hormonal tablets that shrink the lining and reduce pain",
       "The Mirena IUD, which is often very effective",
       "Fertility planning, since adenomyosis can affect implantation",
-      "Microwave ablation of adenomyosis: a uterus-preserving procedure that uses heat to destroy the affected adenomyosis tissue without damaging the normal uterine muscle. I published the first Indian study on this procedure, and more than 500 patients have benefited from it.",
+      "Microwave ablation of adenomyosis: a uterus-preserving procedure that uses heat to destroy the affected adenomyosis tissue without damaging the normal uterine muscle. I have published research on this procedure and have wide experience with it.",
       "Adenomyomectomy: surgically removing the diseased adenomyosis tissue while keeping the uterus",
       "Hysterectomy for severe symptoms when family is complete"
     ],
@@ -1743,7 +2032,10 @@
     "related": [
       "transvaginal-ultrasound",
       "3d-pelvic-scan-fibroid-mapping",
-      "high-risk-pregnancy"
+      "high-risk-pregnancy",
+      "endometriosis-mapping",
+      "adenomyosis-mapping",
+      "sonosalpingography-ssg"
     ],
     "keywords": [
       "3D ultrasound Mumbai",
@@ -1887,6 +2179,199 @@
       "uterine anomaly scan"
     ],
     "reviewed": true
+  },
+  {
+    "slug": "endometriosis-mapping",
+    "name": "Endometriosis mapping scan",
+    "category": "scans",
+    "schemaType": "MedicalTest",
+    "aliases": [
+      "ENDOMETRIOSIS MAPPING",
+      "Endometriosis mapping"
+    ],
+    "online": "Clinic only",
+    "onlineNote": "The scan is done in person. Reports can be reviewed by phone afterwards.",
+    "title": "Endometriosis Mapping Scan in Mumbai | Dr. Sanchari Pal",
+    "meta": "A detailed ultrasound that maps endometriosis on the ovaries, bowel, ligaments and bladder before treatment or surgery. Dr. Sanchari Pal, Mumbai.",
+    "h1": "Endometriosis mapping scan",
+    "intro": "Endometriosis can be missed on a routine scan, especially when it grows deep in the pelvis. A mapping scan shows where it is and how far it has spread, so treatment can be planned properly.",
+    "what_h": "What is endometriosis mapping?",
+    "what": "Endometriosis mapping is a detailed transvaginal ultrasound, done in a structured way to look for endometriosis on the ovaries, the ligaments behind the uterus, the bowel, the bladder and the ureters. It also checks whether the organs move freely or are stuck together by adhesions. A map of the disease helps decide between medicines and surgery, and, if surgery is needed, helps plan it so that all the endometriosis can be removed in one operation.",
+    "signs_h": "A mapping scan is useful if you have",
+    "signs": [
+      "Severe or worsening period pain",
+      "Pain during sex or with bowel movements during periods",
+      "Endometriosis cysts (endometriomas) on a previous scan",
+      "Difficulty getting pregnant with suspected endometriosis",
+      "Surgery planned for endometriosis"
+    ],
+    "approach_h": "My approach",
+    "approach": "I perform the scan step by step, following international guidance for assessing deep endometriosis, and explain the findings in the same visit.",
+    "approach_points": [
+      "A structured transvaginal scan of the whole pelvis",
+      "A clear map of where the endometriosis is",
+      "Treatment or surgical planning based on the map"
+    ],
+    "expect_h": "What to expect",
+    "expect": [
+      "You may be asked to take a mild laxative the day before, so the bowel is easier to see.",
+      "The scan takes about 20 to 30 minutes.",
+      "Findings are explained straight away, with a written report."
+    ],
+    "online_h": "Phone consultation or clinic visit?",
+    "online_text": "The scan is done in person in Mumbai. If you have a report from elsewhere, I can review it by phone first.",
+    "faqs": [
+      {
+        "q": "Can a normal ultrasound miss endometriosis?",
+        "a": "Yes. Deep endometriosis is often missed on a routine scan. A mapping scan done by an experienced sonologist is much more accurate."
+      },
+      {
+        "q": "Do I need an MRI as well?",
+        "a": "Not usually. A mapping ultrasound gives enough detail for most women. MRI helps in some complex cases."
+      },
+      {
+        "q": "Is the scan painful?",
+        "a": "Most women feel some pressure, and areas with endometriosis can be tender. We go gently and you can ask to stop at any time."
+      }
+    ],
+    "related": [
+      "endometriosis-treatment",
+      "adenomyosis-mapping",
+      "laparoscopic-surgery",
+      "3d-4d-ultrasound"
+    ],
+    "keywords": [],
+    "reviewed": false
+  },
+  {
+    "slug": "adenomyosis-mapping",
+    "name": "Adenomyosis mapping scan",
+    "category": "scans",
+    "schemaType": "MedicalTest",
+    "aliases": [
+      "Adenomyosis mapping"
+    ],
+    "online": "Clinic only",
+    "onlineNote": "The scan is done in person. Reports can be reviewed by phone afterwards.",
+    "title": "Adenomyosis Mapping Scan in Mumbai | Dr. Sanchari Pal",
+    "meta": "A detailed 2D and 3D ultrasound that shows the type, position and extent of adenomyosis, to plan uterus-preserving treatment. Dr. Sanchari Pal, Mumbai.",
+    "h1": "Adenomyosis mapping scan",
+    "intro": "Adenomyosis can be spread through the whole wall of the uterus or limited to one area. Knowing which, and where, decides which treatment will work best.",
+    "what_h": "What is adenomyosis mapping?",
+    "what": "Adenomyosis mapping is a detailed transvaginal ultrasound, often with 3D imaging, that looks at the uterine wall in layers. It shows whether adenomyosis is diffuse or focal, which wall it affects, how deep it goes, and whether there are fibroids or endometriosis as well. This map guides the choice between medicines, the Mirena IUD, microwave ablation and surgery that keeps the uterus.",
+    "signs_h": "A mapping scan is useful if you have",
+    "signs": [
+      "Heavy, painful periods with a bulky uterus",
+      "Adenomyosis on a previous scan",
+      "Planned treatment for adenomyosis",
+      "Difficulty getting pregnant or failed IVF with suspected adenomyosis"
+    ],
+    "approach_h": "My approach",
+    "approach": "I map the adenomyosis in a structured way and use the map to explain your treatment options in the same visit.",
+    "approach_points": [
+      "A detailed 2D and 3D transvaginal scan",
+      "Assessment of the type, position and extent of adenomyosis",
+      "Checking for fibroids and endometriosis at the same time",
+      "A treatment plan based on the map"
+    ],
+    "expect_h": "What to expect",
+    "expect": [
+      "No special preparation, other than an empty bladder.",
+      "The scan takes about 20 to 30 minutes.",
+      "Findings are explained straight away, with a written report."
+    ],
+    "online_h": "Phone consultation or clinic visit?",
+    "online_text": "The scan is done in person in Mumbai. If you have a scan or MRI report from elsewhere, I can review it by phone first.",
+    "faqs": [
+      {
+        "q": "Can adenomyosis be seen on a normal ultrasound?",
+        "a": "Often it can, but a detailed mapping scan shows much more: the type, position and extent, which are needed to plan treatment."
+      },
+      {
+        "q": "Do I need an MRI?",
+        "a": "Usually not. MRI is helpful in some cases, for example when adenomyosis and fibroids are hard to tell apart."
+      },
+      {
+        "q": "Why does the type of adenomyosis matter?",
+        "a": "Focal adenomyosis can often be treated with uterus-preserving procedures, while diffuse adenomyosis may respond better to other treatments."
+      }
+    ],
+    "related": [
+      "adenomyosis-treatment",
+      "endometriosis-mapping",
+      "3d-pelvic-scan-fibroid-mapping",
+      "mirena-insertion"
+    ],
+    "keywords": [],
+    "reviewed": false
+  },
+  {
+    "slug": "sonosalpingography-ssg",
+    "name": "SSG (sonosalpingography) tubal test",
+    "category": "scans",
+    "schemaType": "MedicalTest",
+    "aliases": [
+      "SSG",
+      "Sonosalpingography"
+    ],
+    "online": "Clinic only",
+    "onlineNote": "The test is done in person. Results can be discussed by phone afterwards.",
+    "title": "SSG Test for Blocked Tubes in Mumbai | Dr. Sanchari Pal",
+    "meta": "Sonosalpingography (SSG) checks whether the fallopian tubes are open, using ultrasound instead of X-rays. Timing, procedure and results explained.",
+    "h1": "SSG (sonosalpingography) tubal test",
+    "intro": "Open fallopian tubes are needed for natural conception. An SSG checks the tubes with ultrasound, without X-rays, in a short clinic procedure.",
+    "what_h": "What is an SSG?",
+    "what": "Sonosalpingography (SSG) is an ultrasound test of the uterus and fallopian tubes. A thin tube is passed through the cervix and a small amount of sterile fluid is gently introduced while the uterus and tubes are watched on ultrasound. If the fluid passes through the tubes, they are open. The test also shows the shape of the uterine cavity and polyps or fibroids inside it. Unlike an HSG, it uses no X-rays or iodine dye.",
+    "signs_h": "An SSG may be advised if you",
+    "signs": [
+      "Are being tested for infertility",
+      "Had a pelvic infection, ectopic pregnancy or pelvic surgery in the past",
+      "Are planning IUI, which needs at least one open tube",
+      "Have had an HSG with unclear results"
+    ],
+    "approach_h": "My approach",
+    "approach": "I time the test to the right part of your cycle and explain each step as it happens.",
+    "approach_points": [
+      "Done in the clinic, after your period has stopped and before ovulation",
+      "Pain relief before the test",
+      "Results explained straight away",
+      "Next steps in your fertility plan"
+    ],
+    "expect_h": "What to expect",
+    "expect": [
+      "The test is booked between day 6 and day 10 of your cycle.",
+      "You may be advised to take a painkiller beforehand, and sometimes antibiotics.",
+      "The test takes about 15 to 20 minutes.",
+      "Mild cramps and light spotting for a day are common."
+    ],
+    "online_h": "Phone consultation or clinic visit?",
+    "online_text": "The test is done in person in Mumbai. Planning it, and discussing the results, can be done by phone.",
+    "faqs": [
+      {
+        "q": "Is SSG painful?",
+        "a": "Most women feel period-like cramps for a few minutes. Taking a painkiller beforehand helps."
+      },
+      {
+        "q": "How is SSG different from HSG?",
+        "a": "Both check whether the tubes are open. SSG uses ultrasound, while HSG uses X-rays and iodine dye. SSG also shows the uterine cavity at the same time."
+      },
+      {
+        "q": "What if my tubes are blocked?",
+        "a": "Depending on where the block is, options include keyhole surgery to open or remove a damaged tube, or IVF, which does not need the tubes."
+      },
+      {
+        "q": "Can I try to conceive in the same cycle?",
+        "a": "Yes, usually. I will tell you if there is any reason to wait."
+      }
+    ],
+    "related": [
+      "infertility-treatment",
+      "ivf-icsi",
+      "laparoscopic-surgery",
+      "transvaginal-ultrasound"
+    ],
+    "keywords": [],
+    "reviewed": false
   },
   {
     "slug": "contraception-family-planning",
@@ -2120,7 +2605,7 @@
       "A reversible alternative to sterilisation"
     ],
     "approach_h": "My approach",
-    "approach": "I make sure the Copper T suits you, since it can make periods heavier for some women, and insert it gently in the clinic.",
+    "approach": "I make sure the Copper T suits you and insert it gently in the clinic.",
     "approach_points": [
       "Counselling on benefits and side effects",
       "Insertion in a few minutes",
@@ -2132,7 +2617,6 @@
       "Consultation.",
       "Insertion in about 5 to 10 minutes.",
       "Mild cramping for a day or two.",
-      "Periods may be heavier for the first few months.",
       "Check-up after 4 to 6 weeks."
     ],
     "online_h": "Phone consultation or clinic visit?",
