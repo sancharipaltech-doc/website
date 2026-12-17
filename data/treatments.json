@@ -56,7 +56,7 @@
       },
       {
         "q": "Can I get a second opinion on my high-risk pregnancy by phone?",
-        "a": "Yes. Share your scans and reports before the call and I will review them and suggest a plan you can follow with your local doctor or at my clinic."
+        "a": "Yes. Keep your scans and reports ready for the call. I will go through them with you and suggest a plan you can follow with your local doctor or at my clinic."
       },
       {
         "q": "When should I go to hospital straight away?",
@@ -550,7 +550,7 @@
     ],
     "expect_h": "What to expect",
     "expect": [
-      "Before the call: share any reports or scans you have.",
+      "Before the call: keep any reports or scans you have ready.",
       "The consultation: we go through your questions one by one.",
       "Afterwards: a summary of the plan to follow with your local doctor or with me."
     ],
@@ -996,7 +996,7 @@
       },
       {
         "q": "Can I start with an online consultation?",
-        "a": "Yes. Share your reports and I will advise which tests are still needed and what the next step should be."
+        "a": "Yes. Keep your reports ready for the call, and I will advise which tests are still needed and what the next step should be."
       }
     ],
     "related": [
@@ -1268,7 +1268,7 @@
     ],
     "expect_h": "What to expect",
     "expect": [
-      "Before the call: share all your IVF records, embryo reports and test results.",
+      "Before the call: keep all your IVF records, embryo reports and test results ready.",
       "Consultation: we go through each cycle and what it shows.",
       "Plan: the tests still needed and the changes for the next cycle."
     ],
@@ -1486,7 +1486,7 @@
     ],
     "expect_h": "What to expect",
     "expect": [
-      "Before the call: share your reports and family history.",
+      "Before the call: keep your reports and family history ready.",
       "Consultation: your risk, the tests available and their limits.",
       "Next steps: tests to do and follow-up."
     ],
@@ -1719,7 +1719,7 @@
       "Treatment and follow-up."
     ],
     "online_h": "Phone consultation or clinic visit?",
-    "online_text": "You can share your ultrasound or MRI report for a phone consultation and get advice on whether treatment is needed. Scans for mapping and any surgery are done in person.",
+    "online_text": "You can discuss your ultrasound or MRI report in a phone consultation and get advice on whether treatment is needed. Scans for mapping and any surgery are done in person.",
     "faqs": [
       {
         "q": "Can fibroids turn into cancer?",

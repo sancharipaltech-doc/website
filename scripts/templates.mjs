@@ -32,7 +32,8 @@ function breadcrumbs(items) {
 function byline(ctx) {
   const { site, shared } = ctx;
   const date = site.lastReviewed ? new Date(site.lastReviewed + "T00:00:00Z").toLocaleDateString("en-IN", { day: "numeric", month: "long", year: "numeric", timeZone: "UTC" }) : "";
-  return `<p class="byline">${esc(shared.byline)}${date ? ` · Last reviewed ${esc(date)}` : ""}</p>`;
+  if (!shared.byline && !date) return "";
+  return `<p class="byline">${esc(shared.byline || "")}${shared.byline && date ? " · " : ""}${date ? `Last reviewed ${esc(date)}` : ""}</p>`;
 }
 
 function bookingBand(ctx) {
