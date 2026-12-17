@@ -4,10 +4,12 @@
 export const esc = (s = "") =>
   String(s).replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
 
+// Escape text, then turn any email address into a mailto link.
+const rich = (s = "") => esc(s).replace(/[\w.+-]+@[\w-]+\.[\w.]+[A-Za-z]/g, (m) => `<a href="mailto:${m}">${m}</a>`);
 // Plain text → paragraphs (blank line or single newline starts a new paragraph).
-const paras = (text = "") => String(text).split(/\n+/).filter((p) => p.trim()).map((p) => `<p>${esc(p.trim())}</p>`).join("\n");
-const list = (items = []) => `<ul>\n${items.map((i) => `  <li>${esc(i)}</li>`).join("\n")}\n</ul>`;
-const steps = (items = []) => `<ol class="steps">\n${items.map((i) => `  <li>${esc(i)}</li>`).join("\n")}\n</ol>`;
+const paras = (text = "") => String(text).split(/\n+/).filter((p) => p.trim()).map((p) => `<p>${rich(p.trim())}</p>`).join("\n");
+const list = (items = []) => `<ul>\n${items.map((i) => `  <li>${rich(i)}</li>`).join("\n")}\n</ul>`;
+const steps = (items = []) => `<ol class="steps">\n${items.map((i) => `  <li>${rich(i)}</li>`).join("\n")}\n</ol>`;
 const badgeClass = { Yes: "yes", Partly: "partly", "Clinic only": "clinic" };
 
 export const treatmentUrl = (t) => `/treatments/${t.slug}/`;
@@ -30,7 +32,8 @@ function breadcrumbs(items) {
 function byline(ctx) {
   const { site, shared } = ctx;
   const date = site.lastReviewed ? new Date(site.lastReviewed + "T00:00:00Z").toLocaleDateString("en-IN", { day: "numeric", month: "long", year: "numeric", timeZone: "UTC" }) : "";
-  return `<p class="byline">${esc(shared.byline)}${date ? ` · Last reviewed ${esc(date)}` : ""}</p>`;
+  if (!shared.byline && !date) return "";
+  return `<p class="byline">${esc(shared.byline || "")}${shared.byline && date ? " · " : ""}${date ? `Last reviewed ${esc(date)}` : ""}</p>`;
 }
 
 function bookingBand(ctx) {
@@ -70,8 +73,9 @@ function physicianNode(site) {
     telephone: site.phone,
     medicalSpecialty: ["Obstetric", "Gynecologic"],
     address: { "@type": "PostalAddress", addressLocality: site.clinic.city, addressRegion: site.clinic.region, addressCountry: "IN" },
-    sameAs: [site.instagramUrl, site.linkedinUrl],
+    sameAs: [site.instagramUrl, site.linkedinUrl, site.googleBusinessUrl].filter(Boolean),
   };
+  if (site.email) node.email = site.email;
   if (site.clinic.address) node.address.streetAddress = site.clinic.address;
   if (site.clinic.openingHours) node.openingHours = site.clinic.openingHours;
   return node;
