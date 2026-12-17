@@ -1,0 +1,12 @@
+{
+  "name": "drsancharipal-website",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=18" },
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "check": "node scripts/build.mjs --check",
+    "import-sheet": "node scripts/import-sheet.mjs",
+    "preview": "node scripts/build.mjs && python3 -m http.server 8080 --directory dist"
+  }
+}

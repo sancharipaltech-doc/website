@@ -1,0 +1,53 @@
+{
+  "treatments": {
+    "title": "Treatments & Consultations | Dr. Sanchari Pal, Mumbai",
+    "meta": "Pregnancy, fertility and IVF, keyhole gynae surgery, scans, contraception and women's health care by Dr. Sanchari Pal. Phone consults and Mumbai clinic.",
+    "h1": "Treatments and consultations",
+    "intro": "I care for women at every stage of life, from the first period to menopause. Below are the treatments and consultations I offer. Many can start with a phone consultation from anywhere in India; procedures, scans and deliveries happen at my clinic or hospital in Mumbai.",
+    "categories": {
+      "pregnancy": "Care through pregnancy and birth: high-risk pregnancies, high blood pressure and diabetes in pregnancy, normal and assisted deliveries, C-sections and breastfeeding support.",
+      "fertility": "Step-by-step fertility care for couples, from first tests to IUI, IVF and ICSI, egg freezing, male infertility, and second opinions after failed IVF cycles or repeated miscarriages.",
+      "gynae": "Treatment for fibroids, endometriosis, adenomyosis and PCOS (now called PMOS), including keyhole surgery, deep endometriosis surgery and uterus-preserving treatment for adenomyosis.",
+      "scans": "Transvaginal, 3D and 4D ultrasound, including fibroid, endometriosis and adenomyosis mapping, to diagnose and plan treatment precisely.",
+      "contraception": "Confidential advice on every method: condoms, pills, injections, Copper T, Mirena and permanent methods.",
+      "womens-health": "Teenage gynaecology, menopause care, Pap smears and colposcopy, HPV vaccination, safe and confidential MTP, and regular health check-ups."
+    },
+    "cta": "Not sure which consultation you need? Book a general phone consultation and we will work it out together.",
+    "reviewed": true
+  },
+  "online": {
+    "title": "Online Gynaecologist Consultation | Dr. Sanchari Pal",
+    "meta": "Consult gynaecologist and fertility specialist Dr. Sanchari Pal by phone from anywhere in India: PCOS, fertility, IVF second opinions, pregnancy, menopause.",
+    "h1": "Online gynaecologist consultation",
+    "intro": "Wherever you live in India, you can consult me by phone. Many concerns, such as PCOS, fertility planning, second opinions on IVF or surgery, pregnancy questions, contraception and menopause, can be handled well without a clinic visit. I consult in English, Hindi, Bengali, Marathi and Gujarati.",
+    "what_online_h": "What we can do in a phone consultation",
+    "what_online": [
+      "Review your reports and scans",
+      "Give a second opinion on a diagnosis or a recommended surgery",
+      "Plan tests you can do locally",
+      "Start or adjust treatment where the guidelines allow",
+      "Plan your pregnancy, fertility treatment or delivery",
+      "Follow up on ongoing treatment"
+    ],
+    "cities_h": "Consult from your city",
+    "faqs": [
+      {
+        "q": "Is an online gynaecologist consultation reliable?",
+        "a": "For many concerns, yes. A detailed history and your reports give most of the information I need. When an examination or scan is needed, I will tell you."
+      },
+      {
+        "q": "Is it a phone call or a video call?",
+        "a": "Consultations are by phone. I call you at the time you book."
+      },
+      {
+        "q": "How do I share my reports?",
+        "a": "Send your reports, scans and a list of your medicines on WhatsApp or by email before the call."
+      },
+      {
+        "q": "Will I get a prescription?",
+        "a": "Yes, where it is allowed under India's Telemedicine Practice Guidelines. Some medicines need an in-person consultation first, and I will tell you when that is the case."
+      }
+    ],
+    "reviewed": true
+  }
+}
